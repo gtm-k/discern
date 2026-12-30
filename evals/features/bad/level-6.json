@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "id": "20261224T154500Z-umbrella-for-a-windy-street",
+  "need": "Umbrella for a windy street",
+  "state": "ok",
+  "files": {
+    "report": "e77b986e4f758aba7126c59b3f9f9b03bbad497bf82a20f1259c7f0e9f077cec",
+    "compare": "17878c7454cd25af65fe33cfd50e91a4381c3149ea0d86f480b38068a086d4f6"
+  },
+  "check": { "version": "0.3.0", "rules": "1a2b3c4d", "line": "Check: no broken rule.", "broken": [] },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "Recommended with caveats" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "Fern Arc",
+  "confidence": 0.64,
+  "heading": "Pick: Fern Arc by Fern",
+  "labels": [
+    { "key": "p1", "product": "Fern Arc", "maker": "Fern", "label": "pick" },
+    { "key": "p2", "product": "Ginkgo Dome 2", "maker": "Ginkgo", "label": "runner-up" },
+    { "key": "p3", "product": "Heath Fold", "maker": "Heath", "label": "" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).",
+    "Sources: 2 counted as independent (site-a.example, site-b.example), 2 opened. Also 1 from the maker. Discern did not check who owns them.",
+    "Newest page about the pick: 2026-09-14.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Safety product: no.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": { "shown": 2, "opened": 2, "stated": 2, "paid": 0, "maker": 1 },
+  "price": "44 USD at Shop A (verify at checkout)",
+  "table": {
+    "known": "We know 8 of 9 answers. 1 of them rests on a search result only.",
+    "bar_key": "█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know  │ from here on it is enough",
+    "key": "[2+] two or more independent sources, page opened. [1] one such source. [paid] a paid page, no independent page opened. [maker] a page of the maker, no independent page opened. [search] seen only in a search result. ? Discern does not know.",
+    "more": "",
+    "features": [
+      { "name": "Stays up in wind", "mark": "must", "enough": "60 km/h without folding over" },
+      { "name": "Fits a small bag", "mark": "", "enough": "30 cm or less when it is folded" },
+      { "name": "Islak ağırlık", "mark": "added", "enough": "500 g or less when it is wet" }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "Fern Arc",
+        "maker": "Fern",
+        "label": "pick",
+        "cells": [
+          { "feature": "Stays up in wind", "level": 6, "word": "above", "tag": "2+", "text": "6 above [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Fern Arc, stays up in wind: 6 above [2+]. \"Stood up at 90 km/h.\" site-a.example, 2026-09-14, opened. site-b.example, 2026-08-20, opened." },
+          { "feature": "Fits a small bag", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Fern Arc, fits a small bag: 3 meets [1]. \"30 cm in the bag.\" site-b.example, 2026-08-20, opened." },
+          { "feature": "Islak ağırlık", "level": 4, "word": "above", "tag": "maker", "text": "4 above [maker]", "bar": 20, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒▒▒▒▒", "behind": "Fern Arc, ıslak ağırlık: 4 above [maker]. \"290 g after an hour of rain.\" fern.example, 2026-02-03, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "44 USD"
+      },
+      {
+        "key": "p2",
+        "product": "Ginkgo Dome 2",
+        "maker": "Ginkgo",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Stays up in wind", "level": 4, "word": "above", "tag": "search", "text": "4 above [search]", "bar": 20, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒▒▒▒▒", "behind": "Ginkgo Dome 2, stays up in wind: 4 above [search]. \"Holds in strong wind.\" site-c.example, 2026-07-05, seen only in a search result." },
+          { "feature": "Fits a small bag", "level": 2, "word": "below", "tag": "paid", "text": "2 below [paid]", "bar": 6, "strength": "weak", "glyphs": "▒▒▒▒▒▒░░░░░░│░░░░░░░░", "behind": "Ginkgo Dome 2, fits a small bag: 2 below [paid]. \"A little long for a small bag.\" site-e.example, 2026-04-11, opened." },
+          { "feature": "Islak ağırlık", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Ginkgo Dome 2, ıslak ağırlık: ? not found." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "31 USD"
+      },
+      {
+        "key": "p3",
+        "product": "Heath Fold",
+        "maker": "Heath",
+        "label": "",
+        "cells": [
+          { "feature": "Stays up in wind", "level": 0, "word": "below", "tag": "1", "text": "0 below [1]", "bar": 6, "strength": "solid", "glyphs": "██████░░░░░░│░░░░░░░░", "behind": "Heath Fold, stays up in wind: 0 below [1]. \"Folded over at 25 km/h.\" site-a.example, 2026-09-14, opened." },
+          { "feature": "Fits a small bag", "level": 4, "word": "above", "tag": "1", "text": "4 above [1]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Heath Fold, fits a small bag: 4 above [1]. \"Folds to 24 cm.\" site-b.example, 2026-08-20, opened." },
+          { "feature": "Islak ağırlık", "level": 1, "word": "below", "tag": "maker", "text": "1 below [maker]", "bar": 6, "strength": "weak", "glyphs": "▒▒▒▒▒▒░░░░░░│░░░░░░░░", "behind": "Heath Fold, ıslak ağırlık: 1 below [maker]. \"About 700 g when it is wet.\" heath.example, 2026-01-30, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "12 USD"
+      }
+    ],
+    "against": [
+      {
+        "rival": "p2",
+        "lines": [
+          "Fern Arc (pick) against Ginkgo Dome 2",
+          "  Maybe better: fits a small bag (Ginkgo Dome 2 has only a paid page)",
+          "  Cannot say:  ıslak ağırlık"
+        ]
+      }
+    ]
+  },
+  "removed": [],
+  "note": ""
+}

@@ -1,0 +1,33 @@
+{
+  "about": "Columns that a text takes in a terminal. Node and Go read this file and must give the same number.",
+  "cases": [
+    { "name": "plain letters", "text": "Quiet 5", "width": 7 },
+    { "name": "empty text", "text": "", "width": 0 },
+    { "name": "two Chinese letters", "text": "静音", "width": 4 },
+    { "name": "Chinese, a space and a digit", "text": "静音 5", "width": 6 },
+    { "name": "Japanese kana", "text": "かな", "width": 4 },
+    { "name": "Korean syllables", "text": "조용", "width": 4 },
+    { "name": "full-width letter", "text": "\uff21", "width": 2 },
+    { "name": "letter with a combining accent", "text": "e\u0301", "width": 1 },
+    { "name": "letter with its accent in one character", "text": "\u00e9", "width": 1 },
+    { "name": "Devanagari word with vowel signs", "text": "\u0915\u0940\u0932", "width": 2 },
+    { "name": "Devanagari joined letters", "text": "\u0915\u094d\u0937", "width": 1 },
+    { "name": "Thai letter with a mark above", "text": "\u0e01\u0e35", "width": 1 },
+    { "name": "Thai word with a tone mark", "text": "\u0e19\u0e49\u0e33", "width": 1 },
+    { "name": "half-width Japanese letter with its sound mark", "text": "\uff76\uff9e", "width": 1 },
+    { "name": "half-width Japanese word", "text": "\uff76\uff9e\uff72\uff84\uff9e", "width": 3 },
+    { "name": "Arabic", "text": "هادئة", "width": 5 },
+    { "name": "Hebrew with a direction mark", "text": "5\u200f שקט", "width": 5 },
+    { "name": "joined family emoji", "text": "\ud83d\udc68\u200d\ud83d\udc69\u200d\ud83d\udc67", "width": 2 },
+    { "name": "one emoji", "text": "\ud83c\udfa7", "width": 2 },
+    { "name": "emoji with a skin tone", "text": "\ud83d\udc4d\ud83c\udffd", "width": 2 },
+    { "name": "flag", "text": "\ud83c\udde8\ud83c\udde6", "width": 2 },
+    { "name": "trade mark sign", "text": "Quiet™", "width": 6 },
+    { "name": "full block", "text": "█", "width": 1 },
+    { "name": "medium shade", "text": "▒", "width": 1 },
+    { "name": "light shade", "text": "░", "width": 1 },
+    { "name": "middle dot", "text": "·", "width": 1 },
+    { "name": "box line", "text": "│", "width": 1 },
+    { "name": "whole bar", "text": "████████████│░░░░░░░░", "width": 21 }
+  ]
+}

@@ -6,9 +6,9 @@
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node: ESM](https://img.shields.io/badge/node-ESM-339933.svg?logo=node.js&logoColor=white)](package.json)
-[![Go: 1.25](https://img.shields.io/badge/go-1.25-00ADD8.svg?logo=go&logoColor=white)](viewer/go.mod)
+[![Go: 1.26](https://img.shields.io/badge/go-1.26-00ADD8.svg?logo=go&logoColor=white)](viewer/go.mod)
 [![CI](https://github.com/gtm-k/discern/actions/workflows/ci.yml/badge.svg)](https://github.com/gtm-k/discern/actions/workflows/ci.yml)
-[![Release: v0.2.0](https://img.shields.io/badge/release-v0.2.0-blue.svg)](#status--roadmap)
+[![Release: v0.2.0](https://img.shields.io/badge/release-v0.3.0-blue.svg)](#status--roadmap)
 [![Status: v2 · store + viewer](https://img.shields.io/badge/status-v2%20store%20%2B%20viewer-success.svg)](#status--roadmap)
 
 **🌐 [Live site — gtm-k.github.io/discern](https://gtm-k.github.io/discern/)**
@@ -85,13 +85,13 @@ flowchart TB
 Most shopping tools rank by price or star rating and have no taste. Discern encodes a real method:
 
 - **Independence over volume.** Syndicated/affiliate listicles that copy each other count as **one** signal, not
-  many — visibility can't masquerade as quality (union-find independence clustering, affiliate down-weighting).
+  many — visibility can't masquerade as quality (union-find independence clustering). A paid page does not count as an
+  independent source. It shows beside the number.
 - **Substance over marketing.** A teardown step weighs chips, materials, and genuine value propositions, not spin.
-- **Value ≠ price ≠ markup.** Handmade/local *is* value; "good enough" can beat "best." The price gate is applied
+- **Value ≠ price ≠ markup.** Handmade or local work counts as value if your profile says so; "good enough" can beat "best." The price gate is applied
   **last**, on value-per-dollar.
-- **Hard filters bite, structurally.** A dealbreaker (e.g. *"natural materials only"*, *"must have LDAC"*) marks the
-  offending option `DISQUALIFIED — dealbreaker` in the grid and removes it from contention — it can never win on
-  fundamentals alone.
+- **Hard filters bite, structurally.** A dealbreaker (e.g. *"natural materials only"*, *"must have LDAC"*) removes a product.
+  A product that breaks a hard limit is removed. The report lists it under "Removed products" with the reason.
 - **Explicit, calibrated outcomes.** Every recommendation states an outcome, per-claim/per-offer confidence on a
   0..1 scale, counterevidence, and a failed-source log. Scraped prices are flagged *verify-at-checkout*.
 - **You + a gift switch.** A persistent preference profile, with a beneficiary switch (self vs. recipient) that
@@ -103,7 +103,7 @@ Most shopping tools rank by price or star rating and have no taste. Discern enco
 |---|---|---|---|---|
 | **Ranks by** | commission / SEO | count of ratings | plausible recall | fundamentals, then independent recurrence |
 | **Duplicate sources** | counted many times | — | blended silently | collapsed to **one** signal |
-| **Dealbreakers** | ignored | filtered, then forgotten | soft-honored | structurally **disqualified** — can't win on merit |
+| **Dealbreakers** | ignored | filtered, then forgotten | soft-honored | removed, with the reason shown |
 | **Price** | often the whole point | a sort knob | ad hoc | value-per-dollar gate, applied **last** |
 | **"Not enough evidence"** | never | never | rarely | a first-class outcome |
 | **Shows its work** | no | partial | no | provenance · confidence · counterevidence · failed-source log |
@@ -111,52 +111,74 @@ Most shopping tools rank by price or star rating and have no taste. Discern enco
 ## Quickstart
 
 ```bash
+# 1) Get it, open the folder in your AI agent (Claude Code, Cursor, Codex, Gemini CLI, ...), and ask in plain language:
+#    "Find me the best noise-cancelling headphones under $300."
 git clone https://github.com/gtm-k/discern.git && cd discern
 
-# 1) Node tools + offline gate
+# 2) To save runs and check the data format
 npm install
-npm test                                   # validates schemas + all golden/eval fixtures
 
-# 2) Build the viewer (Go)
+# 3) Optional: the viewer for the terminal (needs Go)
 cd viewer && go build -o discern-view . && cd ..
-#    (Windows PowerShell/cmd: use `-o discern-view.exe` — extensionless binaries run only from bash-like shells)
-
-# 3) See it immediately on the bundled example run
-viewer/discern-view --store store/example  # ↑/↓ navigate · Enter compare grid (Enter again: report) · / filter · q quit
-
-# 4) Run a real recommendation — Discern is an agent *skill*, not a CLI binary, and it's AI-agnostic.
-#    Open this repo in any AI coding agent (Claude Code, Cursor, Codex, Gemini CLI, ...); it reads AGENTS.md
-#    automatically, so just ask in plain language:
-#    "Find me the best noise-cancelling headphones under $300."
+#    (Windows PowerShell/cmd: use `-o discern-view.exe`)
+viewer/discern-view --store store/example
 ```
 
-> **First run sets up your private profile by chatting** — or copy `profiles/self.example.md` →
-> `profiles/self.md` and edit it. Real profiles and live run history are git-ignored; only `*.example.md`
-> and `store/example/` ship.
+Your first run starts without questions and uses neutral settings. For a gift your agent asks one question, about things that the person cannot use. After the result it can ask you a few questions and keep the answers in profiles/self.md on your computer.
+
+Many agents read AGENTS.md, or a file of their own (for example GEMINI.md) that points to it. If yours answers a buying question without the method, tell it: Read AGENTS.md and follow it.
+
+The files of a run are saved on your computer. Your request goes to the AI service that runs your agent, and search words go
+to the sites that it searches.
 
 ## Example output
 
-A real run, rendered (`store/example/`):
+Sample data, rendered. The products, sources and prices are invented.
 
 ```text
-# Discern recommendation
-**Outcome:** RECOMMEND  ·  **Overall confidence:** high (0.82)
+We know 8 of 9 answers.
 
-## Pick — Sony WH-1000XM5 by Sony
-Recurs across the most independent clusters AND leads on fundamentals (ANC processor, comfort, multipoint).
-**Value:** Best value-per-dollar at ~$300 (value-per-dollar: high)
+Alder Quiet 5 (pick) against Birch Hush
+  Better:      noise cancelling, battery life
+  Worse:       comfort
 
-## The grid (ranked by fundamentals, then independent recurrence)
-1. Sony WH-1000XM5 by Sony — fundamentals 0.86 · independent clusters 2
-   - counterevidence (defect): Non-folding hinge reduces packability [ReviewOutletA]
-2. Bose QuietComfort Ultra by Bose — fundamentals 0.82 · independent clusters 1
+Noise cancelling (must). Enough: blocks steady engine noise
+  Alder Quiet 5 (pick)        ████████████│████████  5 great [1]
+  Birch Hush (runner-up)      ████████████│████░░░░  4 good [1]
+  Elm Drift (runner-up)       ████████░░░░│░░░░░░░░  2 weak [1]
+Battery life. Enough: 20 hours or more between charges
+  Alder Quiet 5 (pick)        ████████████│████░░░░  4 good [1]
+  Birch Hush (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+  Elm Drift (runner-up)       ████████████│████████  5 great [1]
+Comfort. Enough: no pressure after two hours
+  Alder Quiet 5 (pick)        ████████████│░░░░░░░░  3 meets [1]
+  Birch Hush (runner-up)      ████████████│████░░░░  4 good [1]
+  Elm Drift (runner-up)       ············│········  ? not looked up
 
-## Offers (where to buy)
-- ExampleStore — 298 USD · provenance: fetch · confidence: moderate (0.60) · ⚠ verify at checkout
+Hard limits and price seen
+  Alder Quiet 5 (pick)        1 of 1 met  298 USD
+  Birch Hush (runner-up)      1 of 1 met  199 USD
+  Elm Drift (runner-up)       1 of 1 met  149 USD
 
-## Search universe
-Angles swept: roundup, requirement, community   ·   Tiers unavailable: browser, api   ·   Fetches used: 7
+█ rests on independent pages that were opened  · Discern does not know
+│ from here on it is enough
+[1] one independent source, page opened. ? Discern does not know.
 ```
+
+The same run as a visual page: [`store/example/runs/20261230T100000Z-sample-data-quiet-headphones-for-the-tra.html`](store/example/runs/20261230T100000Z-sample-data-quiet-headphones-for-the-tra.html).
+The page is one file. It needs no network and holds no script. Open it in a browser.
+
+### How to read the first line of a report
+
+- Line 1 of each report is the Check line.
+- "Check:" means that no rule was broken.
+- "WARNING" means that a rule was broken, and the line names the most important one. "WARNING (record only)" means that no rule about the pick was broken.
+- "NOT CHECKED" means that the present rules did not test this result. The line says why.
+- A report whose first line starts with none of these words was not checked.
+- If the line names an id that has no file runs/<id>.json in your store, it proves nothing. A line with "Not saved" names no run, so you cannot look it up.
+- In the list of runs, "!" means that a rule about the pick is broken or could not be tested, "*" means that only rules about the record are broken, and "?" means not checked. No sign is no proof of a pass.
+- The check compares what the agent wrote with other things that the agent wrote. It does not prove that a claim is true, and it does not check for recalls.
+- Reports are in English.
 
 ## The Recommendation Object
 
@@ -169,46 +191,24 @@ checkout and, eventually, to buy via agentic-commerce rails.
 
 ## Durable run store + TUI viewer
 
-Every completed run can be persisted and browsed locally.
+Discern saves each finished run in `store/`:
 
-- **Writer** (`tools/store.mjs`, Node) — validates the object, renders it via the single renderer
-  (`tools/render.mjs`), and writes `store/runs/<id>.{json,md}` plus a navigable `index.json`. It refuses to store
-  a malformed object.
-- **Viewer** (`viewer/`, Go + [Bubble Tea](https://github.com/charmbracelet/bubbletea)) — a single binary that
-  lists, filters, and reads runs. It only *displays* the pre-rendered Markdown (no rendering logic is duplicated in
-  Go), and treats a shared/hand-edited store as untrusted (rejects path-escaping report references).
-- **Comparison view** (`Enter` or `c` on any run — it opens first; the prose report is `Enter` again from the
-  grid) — a scannable heatmap tableau over the *full considered set* on four derived
-  axes (fundamentals · consensus · evidence · clean), with an optional pick-vs-rival radar (`r`). Every item removed by
-  a dealbreaker stays visible — struck-through with its scores intact and the rule + reason shown — so nothing
-  considered is invisible. The Node writer computes it (`tools/compare.mjs`) into a validated `runs/<id>.compare.json`
-  sidecar; Go only plots.
+| File | What it is |
+|---|---|
+| `runs/<id>.json` | the run itself, the only source |
+| `runs/<id>.md` | the report |
+| `runs/<id>.html` | the visual page |
+| `runs/<id>.compare.json` and `runs/<id>.features.compare.json` | the data of the comparisons |
+| `runs/checks/<id>.json` | what you got at the save, and what changed before it |
 
-The compare view (`c`) over the bundled example run — every considered item on four derived axes, block-bars for
-glance-reading, `◄ PICK` / `▲ runner-up` markers (marker + word, never color alone):
+A run has only the files that its version of Discern made. To delete a run: delete its files (up to five in runs/, one in runs/checks/), then run reindex.
 
-```text
-Over-ear noise-cancelling headphones for travel and focus
-2 considered · 2 eligible · 0 removed
-
-             product                          Fundamentals Consensus    Evidence     Clean
-◄ PICK       Sony WH-1000XM5 · Sony           .86  ███░    2    ████    .77  ███░    .75  ███░
-▲ runner-up  Bose QuietComfort Ultra · Bose   .82  ███░    1    ██░░    .79  ███░    1.00 ████
-```
-
-A dealbreaker doesn't merely filter — it **disqualifies structurally**, and the cut stays visible with its scores
-intact and the rule + reason shown, so nothing considered is hidden *(illustrative row — the bundled run has none)*:
-
-```text
-             product                          Fundamentals Consensus    Evidence     Clean
-✗ REMOVED    Acme Studio 3 · Acme             .88  ████    3    ████    .80  ███░    .90  ████  [dealbreaker]
-      ↳ rule: must support LDAC
-      ↳ SBC/AAC only — no LDAC codec
-```
+The **viewer** (`viewer/`, Go + [Bubble Tea](https://github.com/charmbracelet/bubbletea)) lists, filters and reads runs in the
+terminal, with the same bars as the report. It treats a shared store as untrusted. [`docs/viewer.md`](docs/viewer.md) has its keys.
 
 ```bash
-node tools/store.mjs record <rec.json>     # archive a run   ·   reindex rebuilds the index
-viewer/discern-view --store store          # browse the live store
+node tools/store.mjs record evals/sample-run.json   # save a record   ·   node tools/store.mjs reindex makes all outputs again
+viewer/discern-view --store store                   # look at your runs
 ```
 
 See [`docs/store.md`](docs/store.md) for the layout, id scheme, and index contract.
@@ -217,11 +217,11 @@ See [`docs/store.md`](docs/store.md) for the layout, id scheme, and index contra
 
 | Path | What |
 |------|------|
-| `AGENTS.md` (+ `CLAUDE.md`·`CODEX.md`·`GEMINI.md`·`OPENCODE.md`·`QWEN.md`·`GROK.md`) | AI-agnostic entry point — any agent reads these and triggers Discern on buying intent |
+| `AGENTS.md` (+ `CLAUDE.md`·`CODEX.md`·`GEMINI.md`·`OPENCODE.md`·`QWEN.md`·`GROK.md`) | Entry point for agents; the other files point to `AGENTS.md` |
 | `skills/discern/SKILL.md` | The buying method — the portable skill (mirrored to `.claude/`·`.agents/`·`.qwen/`·`.grok/` `skills/` for native discovery) |
 | `schemas/` | Recommendation Object · Preference Profile · subagent-output · store-index JSON Schemas (the contracts) |
-| `docs/` | `triage`, `definitions`, `data-access`, `render`, `category-widening`, `live-smoke`, `store` — the normative specs |
-| `tools/` | Node ESM: `validate`, `cluster`, `grid`, `decision`, `render`, `compare`, `coverage`, `orchestration`, `category-gate`, `store` |
+| `docs/` | `checks`, `triage`, `definitions`, `data-access`, `render`, `category-widening`, `live-smoke`, `store`, `viewer` — the normative specs |
+| `tools/` | Node ESM: `discern` (check, save and print a result), `rules`, `chart`, `page`, `render`, `store` and their parts |
 | `agents/` | Capability-gated research subagents (harvester / teardown / sourcing) + their contract |
 | `profiles/` | `*.example.md` reference profiles (real profiles git-ignored) + `MIGRATIONS.md` (profile schema-version log) |
 | `evals/` | Offline golden fixtures + deliberately-invalid cases that the gate must reject |
@@ -241,12 +241,14 @@ cd viewer && go vet ./... && go test ./... && go build ./...   # Go: store parse
 ## Status & roadmap
 
 > **Versioning:** semver stays pre-1.0 (`0.x`) until purchasing ships. The `v1` / `v2` milestones below are
-> *feature* milestones, not release tags — `v0.2.0` is the current release.
+> *feature* milestones, not release tags — `v0.3.0` is the current release.
 
 - ✅ **v1 — research & recommend.** The full 8-step method, the Recommendation Object contract, independence
   clustering, the teardown decision engine, value/preference + gift switch, sourcing & rendering, and
   capability-gated orchestration. *No purchasing.*
 - ✅ **v2 — durable store + Go TUI viewer + multi-angle harvest coverage.**
+- ✅ **0.3 — a comparison for each feature you care about, as bars in the report, on a page and in the viewer; and a check
+  that tests each result before you see it.**
 - 🔜 **Phase 2 — checkout-prep** and **Phase 3 — agentic purchase**, both consuming the same Recommendation Object.
 
 ## Contributing
@@ -255,7 +257,7 @@ Issues and PRs welcome. Two rules keep the two-toolchain seam honest:
 
 1. **Both gates green before a PR** — `npm test` and `cd viewer && go vet ./... && go test ./... && go build ./...`.
 2. **Branch as `feat/<desc>` or `fix/<desc>`**, and keep decision logic single-sourced in the Node core — the Go
-   viewer only *displays*, it never re-derives a score or a disqualification.
+   viewer only *displays*, it never works out a score or a removal again.
 
 Found a security issue? Please don't open a public issue — see [`SECURITY.md`](SECURITY.md).
 

@@ -6,7 +6,7 @@
   },
   "SAFETY_OVERRIDE": {
     "desc": "safety_relevant disables the brand-as-proxy shortcut and requires independent fundamentals.",
-    "anchor": { "file": "tools/decision.mjs", "token": "SAFETY_FUNDAMENTALS_CLASSES" }
+    "anchor": { "file": "tools/rules.mjs", "token": "SAFETY_TEST_CLASSES" }
   },
   "R1": {
     "desc": "Ranking invariant R1: fundamentals OUTRANK raw frequency (substance over visibility).",
@@ -31,6 +31,10 @@
   "BENEFICIARY_SWITCH": {
     "desc": "self/gift beneficiary toggles the active profile and the gift method branches (returnability, applies_to_gifts transfer).",
     "anchor": { "file": "tools/decision.mjs", "token": "runBeneficiaryDecision" }
+  },
+  "COVERAGE_SWEEP": {
+    "desc": "Search coverage: each declared angle has its own query, and each searchable must-have stands in a query. A note, never a block.",
+    "anchor": { "file": "tools/coverage.mjs", "token": "coverageViolations" }
   },
   "OUTCOME_FAMILY": {
     "desc": "Outcome engine: RECOMMEND / RECOMMEND_WITH_CAVEATS / INSUFFICIENT_EVIDENCE with a reason_code.",

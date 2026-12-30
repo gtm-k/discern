@@ -1,0 +1,546 @@
+a tie with one unproven product
+
+===== 120 columns, page 1
+! Child seat for a bike
+WARNING: No page of an independent test of "Rowan Seat One" was opened.
+  - No page of an independent test of "Rowan Seat One" was opened.
+  - No independent page about "Rowan Seat One" was opened.
+
+Not recommended: Rowan Seat One by Rowan
+Price and shops are withheld.
+
+We know 7 of 9 answers. 1 of them rests on a search result only.
+
+Belt lock (must). Enough: 5 points that hold the child
+  Spruce Ride (tied)          ████████████│████░░░░  4 good [1]
+  Teak Rider (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+  Rowan Seat One (not         ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+  recommended)
+Foot guard. Enough: 2 guards that close
+  Spruce Ride (tied)          ████████████│░░░░░░░░  3 meets [1]
+  Teak Rider (runner-up)      ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Rowan Seat One (not         ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  recommended)
+Easy to mount. Enough: 10 minutes or less with one tool
+  Spruce Ride (tied)          ············│········  ? not looked up
+  Teak Rider (runner-up)      ████████████│████░░░░  4 good [1]
+  Rowan Seat One (not         ············│········  ? page blocked
+  recommended)
+
+Hard limits and price seen
+  Spruce Ride (tied)          1 of 1 met   withheld
+  Teak Rider (runner-up)      1 of 1 met   129 USD
+  Rowan Seat One (not         1 not known  withheld
+  recommended)
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[1] one independent source, page opened. [maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products),
+    www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Not known about "Rowan Seat One": must-have "holds a child of 22 kg".
+  - Sources of "Rowan Seat One": 1 counted as independent (site-c.example), 0 opened. Also 1 from the maker. Discern did
+    not check who owns them.
+  - Sources of "Spruce Ride": 1 counted as independent (site-a.example), 1 opened. Discern did not check who owns them.
+  - Newest page about "Rowan Seat One": 2026-03-28.
+  - Newest page about "Spruce Ride": 2026-05-10.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T131500Z-child-seat-for-a-bike.html
+
+All products
+3 considered · 3 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+                                         Fundamentals  Consensus  Evidence   Clean    
+not recommended  Rowan Seat One · Rowan  0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+tied             Spruce Ride · Spruce    0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+runner-up        Teak Rider · Teak       0.72 ███░     2    ███░  0.72 ███░  0.90 ████
+
+===== 100 columns, page 1
+! Child seat for a bike
+WARNING: No page of an independent test of "Rowan Seat One" was opened.
+  - No page of an independent test of "Rowan Seat One" was opened.
+  - No independent page about "Rowan Seat One" was opened.
+
+Not recommended: Rowan Seat One by Rowan
+Price and shops are withheld.
+
+We know 7 of 9 answers. 1 of them rests on a search result only.
+
+Belt lock (must). Enough: 5 points that hold the child
+  Spruce Ride (tied)          ████████████│████░░░░  4 good [1]
+  Teak Rider (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+  Rowan Seat One (not         ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+  recommended)
+Foot guard. Enough: 2 guards that close
+  Spruce Ride (tied)          ████████████│░░░░░░░░  3 meets [1]
+  Teak Rider (runner-up)      ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Rowan Seat One (not         ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  recommended)
+Easy to mount. Enough: 10 minutes or less with one tool
+  Spruce Ride (tied)          ············│········  ? not looked up
+  Teak Rider (runner-up)      ████████████│████░░░░  4 good [1]
+  Rowan Seat One (not         ············│········  ? page blocked
+  recommended)
+
+Hard limits and price seen
+  Spruce Ride (tied)          1 of 1 met   withheld
+  Teak Rider (runner-up)      1 of 1 met   129 USD
+  Rowan Seat One (not         1 not known  withheld
+  recommended)
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[1] one independent source, page opened. [maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls
+    (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars,
+    tires, child seats).
+  - Not known about "Rowan Seat One": must-have "holds a child of 22 kg".
+  - Sources of "Rowan Seat One": 1 counted as independent (site-c.example), 0 opened. Also 1 from
+    the maker. Discern did not check who owns them.
+  - Sources of "Spruce Ride": 1 counted as independent (site-a.example), 1 opened. Discern did not
+    check who owns them.
+  - Newest page about "Rowan Seat One": 2026-03-28.
+  - Newest page about "Spruce Ride": 2026-05-10.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T131500Z-child-seat-for-a-bike.html
+
+All products
+3 considered · 3 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+                                         Fundamentals  Consensus  Evidence   Clean    
+not recommended  Rowan Seat One · Rowan  0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+tied             Spruce Ride · Spruce    0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+runner-up        Teak Rider · Teak       0.72 ███░     2    ███░  0.72 ███░  0.90 ████
+
+===== 80 columns, page 1
+! Child seat for a bike
+WARNING: No page of an independent test of "Rowan Seat One" was opened.
+  - No page of an independent test of "Rowan Seat One" was opened.
+  - No independent page about "Rowan Seat One" was opened.
+
+Not recommended: Rowan Seat One by Rowan
+Price and shops are withheld.
+
+We know 7 of 9 answers. 1 of them rests on a search result only.
+
+Belt lock (must). Enough: 5 points that hold the child
+  Spruce Ride (tied)          ████████████│████░░░░  4 good [1]
+  Teak Rider (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+  Rowan Seat One (not         ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+  recommended)
+Foot guard. Enough: 2 guards that close
+  Spruce Ride (tied)          ████████████│░░░░░░░░  3 meets [1]
+  Teak Rider (runner-up)      ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Rowan Seat One (not         ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  recommended)
+Easy to mount. Enough: 10 minutes or less with one tool
+  Spruce Ride (tied)          ············│········  ? not looked up
+  Teak Rider (runner-up)      ████████████│████░░░░  4 good [1]
+  Rowan Seat One (not         ············│········  ? page blocked
+  recommended)
+
+Hard limits and price seen
+  Spruce Ride (tied)          1 of 1 met   withheld
+  Teak Rider (runner-up)      1 of 1 met   129 USD
+  Rowan Seat One (not         1 not known  withheld
+  recommended)
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[1] one independent source, page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Not known about "Rowan Seat One": must-have "holds a child of 22 kg".
+  - Sources of "Rowan Seat One": 1 counted as independent (site-c.example), 0
+    opened. Also 1 from the maker. Discern did not check who owns them.
+  - Sources of "Spruce Ride": 1 counted as independent (site-a.example), 1
+    opened. Discern did not check who owns them.
+  - Newest page about "Rowan Seat One": 2026-03-28.
+  - Newest page about "Spruce Ride": 2026-05-10.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T131500Z-child-seat-for-a-bike.html
+
+All products
+3 considered · 3 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Rowan Seat One · Rowan (not recommended)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Spruce Ride · Spruce (tied)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Teak Rider · Teak (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+
+===== 75 columns, page 1
+! Child seat for a bike
+WARNING: No page of an independent test of "Rowan Seat One" was opened.
+  - No page of an independent test of "Rowan Seat One" was opened.
+  - No independent page about "Rowan Seat One" was opened.
+
+Not recommended: Rowan Seat One by Rowan
+Price and shops are withheld.
+
+We know 7 of 9 answers. 1 of them rests on a search result only.
+
+Belt lock (must). Enough: 5 points that hold the child
+  Spruce Ride (tied)          ████████████│████░░░░  4 good [1]
+  Teak Rider (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+  Rowan Seat One (not         ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+  recommended)
+Foot guard. Enough: 2 guards that close
+  Spruce Ride (tied)          ████████████│░░░░░░░░  3 meets [1]
+  Teak Rider (runner-up)      ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Rowan Seat One (not         ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  recommended)
+Easy to mount. Enough: 10 minutes or less with one tool
+  Spruce Ride (tied)          ············│········  ? not looked up
+  Teak Rider (runner-up)      ████████████│████░░░░  4 good [1]
+  Rowan Seat One (not         ············│········  ? page blocked
+  recommended)
+
+Hard limits and price seen
+  Spruce Ride (tied)          1 of 1 met   withheld
+  Teak Rider (runner-up)      1 of 1 met   129 USD
+  Rowan Seat One (not         1 not known  withheld
+  recommended)
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[1] one independent source, page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Not known about "Rowan Seat One": must-have "holds a child of 22 kg".
+  - Sources of "Rowan Seat One": 1 counted as independent (site-c.example),
+    0 opened. Also 1 from the maker. Discern did not check who owns them.
+  - Sources of "Spruce Ride": 1 counted as independent (site-a.example), 1
+    opened. Discern did not check who owns them.
+  - Newest page about "Rowan Seat One": 2026-03-28.
+  - Newest page about "Spruce Ride": 2026-05-10.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T131500Z-child-seat-for-a-bike.html
+
+All products
+3 considered · 3 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Rowan Seat One · Rowan (not recommended)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Spruce Ride · Spruce (tied)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Teak Rider · Teak (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+
+===== 74 columns, page 1
+! Child seat for a bike
+WARNING: No page of an independent test of "Rowan Seat One" was opened.
+  - No page of an independent test of "Rowan Seat One" was opened.
+  - No independent page about "Rowan Seat One" was opened.
+
+Not recommended: Rowan Seat One by Rowan
+Price and shops are withheld.
+
+We know 7 of 9 answers. 1 of them rests on a search result only.
+
+Belt lock (must)
+Enough: 5 points that hold the child
+ Spruce Ride (tied)
+ ████████████│████░░░░  4 good [1]
+ Teak Rider (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ Rowan Seat One (not recommended)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+Foot guard
+Enough: 2 guards that close
+ Spruce Ride (tied)
+ ████████████│░░░░░░░░  3 meets [1]
+ Teak Rider (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Rowan Seat One (not recommended)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+Easy to mount
+Enough: 10 minutes or less with one tool
+ Spruce Ride (tied)
+ ············│········  ? not looked up
+ Teak Rider (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Rowan Seat One (not recommended)
+ ············│········  ? page blocked
+
+Hard limits and price seen
+ Spruce Ride (tied)
+ 1 of 1 met  withheld
+ Teak Rider (runner-up)
+ 1 of 1 met  129 USD
+ Rowan Seat One (not recommended)
+ 1 not known  withheld
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[1] one independent source, page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Not known about "Rowan Seat One": must-have "holds a child of 22 kg".
+  - Sources of "Rowan Seat One": 1 counted as independent
+    (site-c.example), 0 opened. Also 1 from the maker. Discern did not
+    check who owns them.
+  - Sources of "Spruce Ride": 1 counted as independent (site-a.example), 1
+    opened. Discern did not check who owns them.
+  - Newest page about "Rowan Seat One": 2026-03-28.
+  - Newest page about "Spruce Ride": 2026-05-10.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T131500Z-child-seat-for-a-bike.html
+
+All products
+3 considered · 3 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Rowan Seat One · Rowan (not recommended)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Spruce Ride · Spruce (tied)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Teak Rider · Teak (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+
+===== 60 columns, page 1
+! Child seat for a bike
+WARNING: No page of an independent test of "Rowan Seat One"
+was opened.
+  - No page of an independent test of "Rowan Seat One" was
+    opened.
+  - No independent page about "Rowan Seat One" was opened.
+
+Not recommended: Rowan Seat One by Rowan
+Price and shops are withheld.
+
+We know 7 of 9 answers. 1 of them rests on a search result
+only.
+
+Belt lock (must)
+Enough: 5 points that hold the child
+ Spruce Ride (tied)
+ ████████████│████░░░░  4 good [1]
+ Teak Rider (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ Rowan Seat One (not recommended)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+Foot guard
+Enough: 2 guards that close
+ Spruce Ride (tied)
+ ████████████│░░░░░░░░  3 meets [1]
+ Teak Rider (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Rowan Seat One (not recommended)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+Easy to mount
+Enough: 10 minutes or less with one tool
+ Spruce Ride (tied)
+ ············│········  ? not looked up
+ Teak Rider (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Rowan Seat One (not recommended)
+ ············│········  ? page blocked
+
+Hard limits and price seen
+ Spruce Ride (tied)
+ 1 of 1 met  withheld
+ Teak Rider (runner-up)
+ 1 of 1 met  129 USD
+ Rowan Seat One (not recommended)
+ 1 not known  withheld
+
+█ rests on independent pages that were opened
+▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[1] one independent source, page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself
+    before you buy: www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food, medicine, medical
+    devices), www.nhtsa.gov/recalls (cars, tires, child
+    seats).
+  - Not known about "Rowan Seat One": must-have "holds a
+    child of 22 kg".
+  - Sources of "Rowan Seat One": 1 counted as independent
+    (site-c.example), 0 opened. Also 1 from the maker.
+    Discern did not check who owns them.
+  - Sources of "Spruce Ride": 1 counted as independent
+    (site-a.example), 1 opened. Discern did not check who
+    owns them.
+  - Newest page about "Rowan Seat One": 2026-03-28.
+  - Newest page about "Spruce Ride": 2026-05-10.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T131500Z-child-seat-for-a-bike.html
+
+All products
+3 considered · 3 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Rowan Seat One · Rowan (not recommended)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Spruce Ride · Spruce (tied)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Teak Rider · Teak (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+
+===== 40 columns, page 1
+! Child seat for a bike
+WARNING: No page of an independent test
+of "Rowan Seat One" was opened.
+  - No page of an independent test of
+    "Rowan Seat One" was opened.
+  - No independent page about "Rowan
+    Seat One" was opened.
+
+Not recommended: Rowan Seat One by Rowan
+Price and shops are withheld.
+
+We know 7 of 9 answers. 1 of them rests
+on a search result only.
+
+Belt lock (must)
+Enough: 5 points that hold the child
+ Spruce Ride (tied)
+ ████████████│████░░░░  4 good [1]
+ Teak Rider (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ Rowan Seat One (not recommended)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+Foot guard
+Enough: 2 guards that close
+ Spruce Ride (tied)
+ ████████████│░░░░░░░░  3 meets [1]
+ Teak Rider (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Rowan Seat One (not recommended)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+Easy to mount
+Enough: 10 minutes or less with one tool
+ Spruce Ride (tied)
+ ············│········  ? not looked up
+ Teak Rider (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Rowan Seat One (not recommended)
+ ············│········  ? page blocked
+
+Hard limits and price seen
+ Spruce Ride (tied)
+ 1 of 1 met  withheld
+ Teak Rider (runner-up)
+ 1 of 1 met  129 USD
+ Rowan Seat One (not recommended)
+ 1 not known  withheld
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[1] one independent source, page opened.
+[maker] a page of the maker, no
+  independent page opened.
+[search] seen only in a search result.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Not known about "Rowan Seat One":
+    must-have "holds a child of 22 kg".
+  - Sources of "Rowan Seat One": 1
+    counted as independent
+    (site-c.example), 0 opened. Also 1
+    from the maker. Discern did not
+    check who owns them.
+  - Sources of "Spruce Ride": 1 counted
+    as independent (site-a.example), 1
+    opened. Discern did not check who
+    owns them.
+  - Newest page about "Rowan Seat One":
+    2026-03-28.
+  - Newest page about "Spruce Ride":
+    2026-05-10.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Limits from your profile: none
+    recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T131500Z-child-seat-for-a-bike.h
+tml
+
+All products
+3 considered · 3 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Rowan Seat One · Rowan (not recommended)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Spruce Ride · Spruce (tied)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+Teak Rider · Teak (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 ·
+  Clean 0.90

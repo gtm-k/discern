@@ -1,0 +1,266 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Features file of a run",
+  "description": "runs/<id>.features.compare.json. Node writes every sentence; the viewer and the visual page only print them. This schema holds the form. tools/features.mjs tests what the values must say together. A string with no enum, const or pattern is free text and passed through fileText. There is no limit of length: cleaning and a capital letter can make a name longer than it was in the record.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "id",
+    "need",
+    "state",
+    "files",
+    "check",
+    "outcome",
+    "policy",
+    "withheld",
+    "pick",
+    "confidence",
+    "heading",
+    "labels",
+    "facts",
+    "sources",
+    "price",
+    "table",
+    "removed",
+    "note"
+  ],
+  "properties": {
+    "format": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[^/\\\\]+$", "description": "Id of the run, the first part of the file name." },
+    "need": { "type": "string" },
+    "state": {
+      "enum": ["ok", "record", "warning", "old"],
+      "description": "ok: no broken rule. record: only parts about the record. warning: at least one part about the pick. old: saved before the check existed."
+    },
+    "files": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["report", "compare"],
+      "properties": {
+        "report": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "compare": { "type": ["string", "null"], "pattern": "^[0-9a-f]{64}$" }
+      },
+      "description": "SHA-256 of the report and of the comparison file that were written with this file. compare is null if there is no comparison file."
+    },
+    "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["version", "rules", "line", "broken"],
+      "properties": {
+        "version": {
+          "type": "string",
+          "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.]+)?$",
+          "description": "Version that saved the run."
+        },
+        "rules": {
+          "type": "string",
+          "pattern": "^([0-9a-f]{8})?$",
+          "description": "Revision mark of the rules. Empty for a run of 0.2.0."
+        },
+        "line": { "type": "string" },
+        "broken": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["part", "about", "text"],
+            "properties": {
+              "part": { "type": "string", "pattern": "^[a-z]+\\.[a-z-]+$" },
+              "about": { "enum": ["pick", "record"] },
+              "text": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "outcome": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "words"],
+      "properties": {
+        "code": { "enum": ["RECOMMEND", "RECOMMEND_WITH_CAVEATS", "INSUFFICIENT_EVIDENCE"] },
+        "words": { "type": "string" }
+      }
+    },
+    "policy": { "enum": ["failed", "insufficient", "removed", "unmatched", "unproven", "pick", "tie", "none"] },
+    "withheld": { "type": "boolean", "description": "True if the price and the shops of the finalists do not show." },
+    "pick": { "type": ["string", "null"], "description": "Null unless policy is pick." },
+    "confidence": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+    "heading": { "type": "string" },
+    "labels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["key", "product", "maker", "label"],
+        "properties": {
+          "key": {
+            "type": "string",
+            "pattern": "^p[1-9][0-9]*$",
+            "description": "p1, p2 and so on, by the order of the candidates in the record."
+          },
+          "product": { "type": "string" },
+          "maker": { "type": "string" },
+          "label": {
+            "enum": ["pick", "tied", "runner-up", "not recommended", ""],
+            "description": "Empty for a removed product and for a product with no label."
+          }
+        }
+      }
+    },
+    "facts": { "type": "array", "items": { "type": "string" } },
+    "sources": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["shown", "opened", "stated", "paid", "maker"],
+      "properties": {
+        "shown": { "type": "integer", "minimum": 0 },
+        "opened": { "type": "integer", "minimum": 0 },
+        "stated": { "type": "integer", "minimum": 0 },
+        "paid": { "type": "integer", "minimum": 0 },
+        "maker": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "price": { "type": ["string", "null"] },
+    "table": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["known", "bar_key", "key", "more", "features", "products", "against"],
+      "properties": {
+        "known": { "type": "string" },
+        "bar_key": { "type": "string", "description": "The one free text that may hold the signs of a bar." },
+        "key": { "type": "string" },
+        "more": {
+          "type": "string",
+          "description": "Names the products after the fifth one. Empty if there are five or fewer."
+        },
+        "features": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name", "mark", "enough"],
+            "properties": {
+              "name": { "type": "string" },
+              "mark": { "enum": ["must", "added", ""] },
+              "enough": { "type": "string" }
+            }
+          }
+        },
+        "products": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["key", "product", "maker", "label", "cells", "limits", "price"],
+            "properties": {
+              "key": {
+                "type": "string",
+                "pattern": "^p[1-9][0-9]*$",
+                "description": "p1, p2 and so on, by the order of the candidates in the record."
+              },
+              "product": { "type": "string" },
+              "maker": { "type": "string" },
+              "label": {
+                "enum": ["pick", "tied", "runner-up", "not recommended", ""],
+                "description": "Empty for a removed product and for a product with no label."
+              },
+              "cells": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["feature", "level", "word", "tag", "text", "bar", "strength", "glyphs", "behind"],
+                  "properties": {
+                    "feature": { "type": "string" },
+                    "level": {
+                      "type": ["integer", "null"],
+                      "minimum": 0,
+                      "maximum": 5,
+                      "description": "Null if Discern does not know. That is never 0."
+                    },
+                    "word": {
+                      "type": "string",
+                      "enum": [
+                        "none",
+                        "poor",
+                        "weak",
+                        "meets",
+                        "good",
+                        "great",
+                        "below",
+                        "above",
+                        "not found",
+                        "page blocked",
+                        "sources differ",
+                        "not looked up",
+                        "no source"
+                      ],
+                      "description": "The word for the level on the scale of the file, or why the level is not known."
+                    },
+                    "tag": { "enum": ["2+", "1", "paid", "maker", "search", ""] },
+                    "text": {
+                      "type": "string",
+                      "pattern": "^([0-5] (none|poor|weak|meets|good|great|below|above) \\[(2\\+|1|paid|maker|search)\\]|\\? (not found|page blocked|sources differ|not looked up|no source))$",
+                      "description": "<level> <word> [<tag>], or ? <word>."
+                    },
+                    "bar": { "enum": [0, 4, 6, 8, 12, 16, 20, null], "description": "Filled cells of 20." },
+                    "strength": { "enum": ["solid", "weak", "none"] },
+                    "glyphs": {
+                      "type": "string",
+                      "pattern": "^([█▒░]{12}│[█▒░]{8}|·{12}│·{8})$",
+                      "description": "The bar as text: 12 cells, the mark for enough, 8 cells."
+                    },
+                    "behind": {
+                      "type": "string",
+                      "description": "Begins with product, feature and text, so that the line can be read alone. After an answer that is not known nothing follows."
+                    }
+                  }
+                }
+              },
+              "limits": { "type": "string" },
+              "price": { "type": "string" }
+            }
+          }
+        },
+        "against": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["rival", "lines"],
+            "properties": {
+              "rival": {
+                "type": "string",
+                "pattern": "^p[1-9][0-9]*$",
+                "description": "p1, p2 and so on, by the order of the candidates in the record."
+              },
+              "lines": {
+                "type": "array",
+                "items": { "type": "string" },
+                "description": "One entry for each sentence. It is not wrapped, because each output has its own width."
+              }
+            }
+          }
+        }
+      }
+    },
+    "removed": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["product", "text", "confirmed"],
+        "properties": {
+          "product": { "type": "string" },
+          "text": { "type": "string" },
+          "confirmed": { "type": ["boolean", "null"], "description": "Null for a recall: Discern does not judge its page." }
+        }
+      }
+    },
+    "note": { "type": "string", "description": "Says why there is no table or no comparison file." }
+  }
+}

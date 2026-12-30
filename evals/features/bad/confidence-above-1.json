@@ -1,0 +1,78 @@
+{
+  "format": 1,
+  "id": "20261224T180000Z-fan-for-a-small-room",
+  "need": "Fan for a small room",
+  "state": "record",
+  "files": {
+    "report": "3aa476d208184de0eb3bfc046d5caf94cfbb327b3d2a05ebeac7b3534542eff3",
+    "compare": "7023285395166f2c6a3b3fce8ea4675437eeaeb9144b2d9c6c9794a91951a141"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "WARNING (record only): 1 offer names no product.",
+    "broken": [{ "part": "names.offer", "about": "record", "text": "1 offer names no product." }]
+  },
+  "outcome": { "code": "RECOMMEND", "words": "Recommended" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "Yarrow Breeze",
+  "confidence": 1.2,
+  "heading": "Pick: Yarrow Breeze by Yarrow",
+  "labels": [
+    { "key": "p1", "product": "Yarrow Breeze", "maker": "Yarrow", "label": "pick" },
+    { "key": "p2", "product": "Zinnia Fan", "maker": "Zinnia", "label": "runner-up" },
+    { "key": "p3", "product": "Thistle Air", "maker": "Thistle", "label": "" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).",
+    "Sources: 2 counted as independent (site-a.example, site-b.example), 1 opened. Discern did not check who owns them.",
+    "Newest page about the pick: 2026-10-05.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Safety product: no.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": { "shown": 2, "opened": 1, "stated": 2, "paid": 0, "maker": 0 },
+  "price": "39 USD at Shop A (verify at checkout)",
+  "table": {
+    "known": "We know 2 of 2 answers.",
+    "bar_key": "█ rests on independent pages that were opened  │ from here on it is enough",
+    "key": "[1] one independent source, page opened.",
+    "more": "",
+    "features": [{ "name": "Quiet at night", "mark": "must", "enough": "35 dB or less at 2 metres" }],
+    "products": [
+      {
+        "key": "p1",
+        "product": "Yarrow Breeze",
+        "maker": "Yarrow",
+        "label": "pick",
+        "cells": [
+          { "feature": "Quiet at night", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Yarrow Breeze, quiet at night: 4 good [1]. \"31 dB at 2 metres.\" site-a.example, 2026-10-05, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "39 USD"
+      },
+      {
+        "key": "p2",
+        "product": "Zinnia Fan",
+        "maker": "Zinnia",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Quiet at night", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Zinnia Fan, quiet at night: 3 meets [1]. \"35 dB at 2 metres.\" site-a.example, 2026-10-05, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "33 USD"
+      }
+    ],
+    "against": [{ "rival": "p2", "lines": ["Yarrow Breeze (pick) against Zinnia Fan", "  Better:      quiet at night"] }]
+  },
+  "removed": [
+    {
+      "product": "Thistle Air",
+      "text": "Breaks the dealbreaker \"no remote control\". Page: https://thistle.example/air",
+      "confirmed": true
+    }
+  ],
+  "note": ""
+}

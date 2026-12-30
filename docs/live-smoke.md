@@ -15,9 +15,10 @@ operator procedure, run before a release or whenever upstream sources change, an
 2. Execute the full Discern method (`skills/discern/SKILL.md`) against that category using **real** tools —
    web search for harvest, real fetch for teardown/sourcing. Portable core is sufficient (no browser/API
    required); enhancements may be on if available.
-3. Save the produced Recommendation Object to a JSON file.
-4. Check it: `node tools/live-smoke-check.mjs <path-to-rec.json>` (see "Checker" below). It must also pass
-   the schema: the object is a normal Recommendation Object, so `npm test`'s schema validator applies.
+3. Run the request as a normal one, with `check` and `finish` of `tools/discern.mjs`. `finish` tests the data format (code 2).
+4. Check the saved run: `node tools/live-smoke-check.mjs store/runs/<id>.json` (see "Checker" below). `npm test` does not read
+   the saved run. The checker trusts the typed flags for "independent". If its result and the source count in the report differ,
+   the source count decides.
 
 ## PASS / FAIL criteria
 

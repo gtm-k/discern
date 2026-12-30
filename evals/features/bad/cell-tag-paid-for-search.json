@@ -1,0 +1,106 @@
+{
+  "format": 1,
+  "id": "20261224T121500Z-reading-lamp-for-a-desk",
+  "need": "Reading lamp for a desk",
+  "state": "ok",
+  "files": {
+    "report": "dfaec29c71f49610ee086458a5ab133d9f896ec63d9f5823d2d20aa540b55b2e",
+    "compare": "50aaebaf5ef1af7ae5126ea2097257361081eb8002845befff6708f2039d2681"
+  },
+  "check": { "version": "0.3.0", "rules": "1a2b3c4d", "line": "Check: no broken rule.", "broken": [] },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "Recommended with caveats" },
+  "policy": "tie",
+  "withheld": false,
+  "pick": null,
+  "confidence": 0.66,
+  "heading": "Tie: Maple Glow 3 by Maple, Oak Lumen by Oak",
+  "labels": [
+    { "key": "p1", "product": "Maple Glow 3", "maker": "Maple", "label": "tied" },
+    { "key": "p2", "product": "Oak Lumen", "maker": "Oak", "label": "tied" },
+    { "key": "p3", "product": "Pine Beam", "maker": "Pine", "label": "runner-up" },
+    { "key": "p4", "product": "Quillwort Lamp", "maker": "Quillwort", "label": "" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).",
+    "Sources of \"Maple Glow 3\": 2 counted as independent (site-a.example, site-b.example), 2 opened. Discern did not check who owns them.",
+    "Sources of \"Oak Lumen\": 2 counted as independent (site-a.example, site-c.example), 1 opened. Discern did not check who owns them.",
+    "Newest page about \"Maple Glow 3\": 2026-10-02.",
+    "Newest page about \"Oak Lumen\": 2026-10-02.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Safety product: no.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": { "shown": 2, "opened": 2, "stated": 2, "paid": 0, "maker": 0 },
+  "price": "Prices: \"Maple Glow 3\" 48 USD at Shop A; \"Oak Lumen\" 48 USD at Shop D (verify at checkout).",
+  "table": {
+    "known": "We know 8 of 9 answers. 1 of them rests on a search result only. These products are tied. Choose by the row that matters most to you.",
+    "bar_key": "█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know  │ from here on it is enough",
+    "key": "[2+] two or more independent sources, page opened. [1] one such source. [paid] a paid page, no independent page opened. [search] seen only in a search result. ? Discern does not know.",
+    "more": "",
+    "features": [
+      { "name": "Bright", "mark": "must", "enough": "500 lux at 40 cm" },
+      { "name": "Warm light", "mark": "", "enough": "3000 K or less" },
+      { "name": "Small foot", "mark": "", "enough": "15 cm or less" }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "Maple Glow 3",
+        "maker": "Maple",
+        "label": "tied",
+        "cells": [
+          { "feature": "Bright", "level": 5, "word": "great", "tag": "2+", "text": "5 great [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Maple Glow 3, bright: 5 great [2+]. \"1100 lux at 40 cm.\" site-a.example, 2026-10-02, opened. site-b.example, 2026-09-21, opened." },
+          { "feature": "Warm light", "level": 3, "word": "meets", "tag": "paid", "text": "3 meets [search]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Maple Glow 3, warm light: 3 meets [search]. \"2900 K on the lowest step.\" site-a.example, 2026-10-02, opened." },
+          { "feature": "Small foot", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Maple Glow 3, small foot: 4 good [1]. \"The foot is 11 cm wide.\" site-b.example, 2026-09-21, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "48 USD"
+      },
+      {
+        "key": "p2",
+        "product": "Oak Lumen",
+        "maker": "Oak",
+        "label": "tied",
+        "cells": [
+          { "feature": "Bright", "level": 5, "word": "great", "tag": "1", "text": "5 great [1]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Oak Lumen, bright: 5 great [1]. \"1080 lux at 40 cm.\" site-a.example, 2026-10-02, opened." },
+          { "feature": "Warm light", "level": 4, "word": "good", "tag": "search", "text": "4 good [search]", "bar": 16, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░", "behind": "Oak Lumen, warm light: 4 good [search]. \"Goes down to 2200 K.\" site-c.example, 2026-07-30, seen only in a search result." },
+          { "feature": "Small foot", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Oak Lumen, small foot: 3 meets [1]. \"The foot is 15 cm wide.\" site-a.example, 2026-10-02, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "48 USD"
+      },
+      {
+        "key": "p3",
+        "product": "Pine Beam",
+        "maker": "Pine",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Bright", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Pine Beam, bright: 3 meets [1]. \"520 lux at 40 cm.\" site-a.example, 2026-10-02, opened." },
+          { "feature": "Warm light", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Pine Beam, warm light: ? not found." },
+          { "feature": "Small foot", "level": 2, "word": "weak", "tag": "paid", "text": "2 weak [paid]", "bar": 8, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒░░░░│░░░░░░░░", "behind": "Pine Beam, small foot: 2 weak [paid]. \"Needs some space on the desk.\" site-e.example, 2026-05-05, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "35 USD"
+      }
+    ],
+    "against": [
+      {
+        "rival": "p2",
+        "lines": [
+          "Maple Glow 3 (tied) against Oak Lumen",
+          "  Better:      small foot",
+          "  Maybe worse: warm light (Oak Lumen has only a search result)"
+        ]
+      }
+    ]
+  },
+  "removed": [
+    {
+      "product": "Quillwort Lamp",
+      "text": "Breaks the dealbreaker \"no plug\". Page: https://quillwort.example/lamp",
+      "confirmed": true
+    }
+  ],
+  "note": ""
+}

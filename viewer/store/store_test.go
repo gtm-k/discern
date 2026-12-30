@@ -1,7 +1,6 @@
 package store
 
 import (
-	"fmt"
 	"os"
 	"path/filepath"
 	"strings"
@@ -25,7 +24,7 @@ func TestLoadComparisonExample(t *testing.T) {
 		t.Fatalf("example entry missing compare sidecar reference")
 	}
 
-	c, err := LoadComparison(dir, *es[0].Compare)
+	c, err := LoadComparison(dir, es[0].ID, *es[0].Compare)
 	if err != nil {
 		t.Fatal(err)
 	}
@@ -100,25 +99,25 @@ func TestLoadComparisonRejectsTraversal(t *testing.T) {
 	safe := `{"id":"ok","need":"n","axes":["fundamentals","consensus","evidence","clean"],` +
 		`"dealbreaker_rules":[],"counts":{"considered":0,"eligible":0,"removed":0},` +
 		`"radar_default":{"series":[]},"items":[]}`
-	if err := os.WriteFile(filepath.Join(dir, "runs", "x.compare.json"), []byte(safe), 0o600); err != nil {
+	if err := os.WriteFile(filepath.Join(dir, "runs", "ok.compare.json"), []byte(safe), 0o600); err != nil {
 		t.Fatal(err)
 	}
 
 	// Relative traversal escape -> error, nil comparison.
-	if got, err := LoadComparison(dir, filepath.Join("..", "discern-secret.compare.json")); err == nil || got != nil {
+	if got, err := LoadComparison(dir, "discern-secret", filepath.Join("..", "discern-secret.compare.json")); err == nil || got != nil {
 		t.Fatalf("relative traversal: want error+nil, got %v err=%v", got, err)
 	}
 	// Backslash-style traversal (untrusted index could carry Windows separators).
-	if got, err := LoadComparison(dir, `..\discern-secret.compare.json`); err == nil || got != nil {
+	if got, err := LoadComparison(dir, "discern-secret", `..\discern-secret.compare.json`); err == nil || got != nil {
 		t.Fatalf("backslash traversal: want error+nil, got %v err=%v", got, err)
 	}
 	// Absolute path -> error, nil comparison.
-	if got, err := LoadComparison(dir, secret); err == nil || got != nil {
+	if got, err := LoadComparison(dir, "discern-secret", secret); err == nil || got != nil {
 		t.Fatalf("absolute path: want error+nil, got %v err=%v", got, err)
 	}
 
 	// Safe in-store path parses.
-	got, err := LoadComparison(dir, filepath.Join("runs", "x.compare.json"))
+	got, err := LoadComparison(dir, "ok", filepath.Join("runs", "ok.compare.json"))
 	if err != nil {
 		t.Fatalf("safe path: unexpected error: %v", err)
 	}
@@ -127,7 +126,7 @@ func TestLoadComparisonRejectsTraversal(t *testing.T) {
 	}
 
 	// Safe-but-missing path surfaces a read/resolve error (NOT the escape error) and nil.
-	if got, err := LoadComparison(dir, filepath.Join("runs", "nope.compare.json")); err == nil || got != nil {
+	if got, err := LoadComparison(dir, "nope", filepath.Join("runs", "nope.compare.json")); err == nil || got != nil {
 		t.Fatalf("safe-but-missing: want error+nil, got %v err=%v", got, err)
 	}
 }
@@ -147,11 +146,11 @@ func TestLoadComparisonRejectsSymlink(t *testing.T) {
 	}
 	link := filepath.Join(store, "runs", "evil.compare.json")
 	if err := os.Symlink(secret, link); err != nil {
-		t.Skip("symlinks unsupported on this platform")
+		skipOnWindows(t, err)
 	}
 
 	// The symlink escape must be blocked: non-nil error AND nil comparison.
-	if got, err := LoadComparison(store, filepath.Join("runs", "evil.compare.json")); err == nil || got != nil {
+	if got, err := LoadComparison(store, "evil", filepath.Join("runs", "evil.compare.json")); err == nil || got != nil {
 		t.Fatalf("symlink escape: want error+nil, got %v err=%v", got, err)
 	}
 
@@ -162,7 +161,7 @@ func TestLoadComparisonRejectsSymlink(t *testing.T) {
 	if err := os.WriteFile(filepath.Join(store, "runs", "ok.compare.json"), []byte(ok), 0o600); err != nil {
 		t.Fatal(err)
 	}
-	got, err := LoadComparison(store, filepath.Join("runs", "ok.compare.json"))
+	got, err := LoadComparison(store, "ok", filepath.Join("runs", "ok.compare.json"))
 	if err != nil || got == nil || got.ID != "ok" {
 		t.Fatalf("safe in-store path: want id=ok+nil err, got %v err=%v", got, err)
 	}
@@ -193,7 +192,7 @@ func TestLoadComparisonRejectsInvalid(t *testing.T) {
 		`"scores":{"fundamentals":0.5,"consensus_raw":1,"consensus_norm":1,"evidence":0.5,"clean":1}}]}`
 
 	// The base document is valid and loads.
-	if got, err := LoadComparison(dir, write("ok.compare.json", base)); err != nil || got == nil {
+	if got, err := LoadComparison(dir, "x", write("x.compare.json", base)); err != nil || got == nil {
 		t.Fatalf("valid sidecar: want load, got %v err=%v", got, err)
 	}
 
@@ -221,11 +220,10 @@ func TestLoadComparisonRejectsInvalid(t *testing.T) {
 		"fundamentals out of range":  strings.Replace(base, `"fundamentals":0.5`, `"fundamentals":2`, 1),
 		"negative consensus_raw":     strings.Replace(base, `"consensus_raw":1`, `"consensus_raw":-3`, 1),
 	}
-	i := 0
 	for name, body := range cases {
-		i++
-		rel := write(fmt.Sprintf("bad%d.compare.json", i), body)
-		if got, err := LoadComparison(dir, rel); err == nil || got != nil {
+		// The file has the name of the run in each case, so only the changed part can refuse it.
+		rel := write("x.compare.json", body)
+		if got, err := LoadComparison(dir, "x", rel); err == nil || got != nil {
 			t.Fatalf("%s: want error+nil comparison, got %v err=%v", name, got, err)
 		}
 	}
@@ -260,10 +258,8 @@ func TestLoadComparisonRejectsBadRadar(t *testing.T) {
 		"non-pick radar lead":    doc(`{"considered":2,"eligible":2,"removed":0}`, `["R","P"]`, runner+","+pick),
 		"duplicate item product": doc(`{"considered":2,"eligible":2,"removed":0}`, `[]`, pick+","+dupP),
 	}
-	i := 0
 	for name, body := range cases {
-		i++
-		if got, err := LoadComparison(dir, write(fmt.Sprintf("r%d.compare.json", i), body)); err == nil || got != nil {
+		if got, err := LoadComparison(dir, "x", write("x.compare.json", body)); err == nil || got != nil {
 			t.Fatalf("%s: want error+nil comparison, got %v err=%v", name, got, err)
 		}
 	}
@@ -337,20 +333,20 @@ func TestReadReportRejectsTraversal(t *testing.T) {
 	}
 
 	// Relative traversal escape -> error, no content.
-	if got, err := ReadReport(dir, filepath.Join("..", "discern-secret.txt")); err == nil || got != "" {
+	if got, err := ReadReport(dir, "discern-secret", filepath.Join("..", "discern-secret.txt")); err == nil || got != "" {
 		t.Fatalf("relative traversal: want error+empty, got content=%q err=%v", got, err)
 	}
 	// Backslash-style traversal (untrusted index could carry Windows separators).
-	if got, err := ReadReport(dir, `..\discern-secret.txt`); err == nil || got != "" {
+	if got, err := ReadReport(dir, "discern-secret", `..\discern-secret.txt`); err == nil || got != "" {
 		t.Fatalf("backslash traversal: want error+empty, got content=%q err=%v", got, err)
 	}
 	// Absolute path -> error, no content.
-	if got, err := ReadReport(dir, secret); err == nil || got != "" {
+	if got, err := ReadReport(dir, "discern-secret", secret); err == nil || got != "" {
 		t.Fatalf("absolute path: want error+empty, got content=%q err=%v", got, err)
 	}
 
 	// Safe in-store path still reads.
-	got, err := ReadReport(dir, filepath.Join("runs", "x.md"))
+	got, err := ReadReport(dir, "x", filepath.Join("runs", "x.md"))
 	if err != nil {
 		t.Fatalf("safe path: unexpected error: %v", err)
 	}
@@ -359,7 +355,7 @@ func TestReadReportRejectsTraversal(t *testing.T) {
 	}
 
 	// Safe-but-missing path surfaces a read error (NOT the escape error) and empty content.
-	if got, err := ReadReport(dir, filepath.Join("runs", "nope.md")); err == nil || got != "" {
+	if got, err := ReadReport(dir, "nope", filepath.Join("runs", "nope.md")); err == nil || got != "" {
 		t.Fatalf("safe-but-missing: want read error+empty, got content=%q err=%v", got, err)
 	}
 }
@@ -382,12 +378,11 @@ func TestReadReportRejectsSymlink(t *testing.T) {
 	}
 	link := filepath.Join(store, "runs", "evil.md")
 	if err := os.Symlink(secret, link); err != nil {
-		// Windows without privilege / unsupported FS — standard Go practice.
-		t.Skip("symlinks unsupported on this platform")
+		skipOnWindows(t, err)
 	}
 
 	// The symlink escape must be blocked: non-nil error AND empty content.
-	if got, err := ReadReport(store, filepath.Join("runs", "evil.md")); err == nil || got != "" {
+	if got, err := ReadReport(store, "evil", filepath.Join("runs", "evil.md")); err == nil || got != "" {
 		t.Fatalf("symlink escape: want error+empty, got content=%q err=%v", got, err)
 	}
 
@@ -395,7 +390,7 @@ func TestReadReportRejectsSymlink(t *testing.T) {
 	if err := os.WriteFile(filepath.Join(store, "runs", "ok.md"), []byte("# ok"), 0o600); err != nil {
 		t.Fatal(err)
 	}
-	got, err := ReadReport(store, filepath.Join("runs", "ok.md"))
+	got, err := ReadReport(store, "ok", filepath.Join("runs", "ok.md"))
 	if err != nil || got != "# ok" {
 		t.Fatalf("safe in-store path: want %q+nil, got content=%q err=%v", "# ok", got, err)
 	}

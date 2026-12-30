@@ -7,6 +7,7 @@ import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 import { categoryGateViolations, anchorResolves } from "./category-gate.mjs";
 import { coverageViolations } from "./coverage.mjs";
+import { evaluate } from "./rules.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const ajv = new Ajv2020({ allErrors: true, strict: false });
@@ -58,6 +59,8 @@ for (const f of profileFiles) {
 }
 
 // --- Golden fixtures: must VALIDATE + match their expected-outcome manifest entry -------------------
+// As a draft of the running version, a golden breaks no rule.
+const version = readFileSync(join(root, "VERSION"), "utf8").trim();
 const expected = JSON.parse(readFileSync(join(root, "evals/expected/manifest.json"), "utf8"));
 const goldenFiles = listFiles("evals/golden", ".json");
 const goldenOutcomes = {}; // basename -> observed {outcome, reason_code, pick} for the category-widening gate
@@ -89,6 +92,11 @@ for (const f of goldenFiles) {
     fail(f, `pick ${obj.pick?.product} != expected ${exp.pick}`);
   if (exp.beneficiary_type !== undefined && obj.beneficiary?.type !== exp.beneficiary_type)
     fail(f, `beneficiary.type ${obj.beneficiary?.type} != expected ${exp.beneficiary_type}`);
+
+  const result = evaluate(obj, { version });
+  for (const { part, text } of result.broken) fail(f, `breaks ${part}: ${text}`);
+  for (const field of ["state", "policy"])
+    if (result[field] !== exp[field]) fail(f, `${field} ${result[field]} != expected ${exp[field]}`);
 }
 // Every manifest entry must correspond to a real golden fixture (no orphan expectations).
 for (const name of Object.keys(expected)) {

@@ -5,16 +5,27 @@
     "must_haves": ["natural / non-synthetic fabric"],
     "dealbreakers": ["polyester", "acrylic"],
     "budget": { "currency": "USD", "max": 150 },
-    "region": "US"
+    "region": "US",
+    "country": "US",
+    "features": [
+      { "name": "materials", "from": "must_have", "enough_means": "natural fibres only" },
+      { "name": "durability", "from": "category", "enough_means": "keeps its shape for two years of weekly wear" },
+      { "name": "repairability", "from": "profile", "enough_means": "buttons and seams can be sewn by hand" }
+    ]
   },
-  "triage": { "stakes": "low", "reversibility": "easy", "commoditization": "mixed", "depth": "standard" },
+  "triage": { "stakes": "low", "reversibility": "easy", "commoditization": "mixed", "depth": "standard", "safety_relevant": false },
   "candidates": [
     {
       "product": "Linen Camp Shirt",
       "maker": "MakerLinen",
       "durable_ids": { "unresolved": true, "unresolved_reason": "no GTIN/UPC published by maker for this colorway" },
       "evidence": [
-        { "claim": "100% European flax linen, praised for durability", "source_cluster_id": "c1", "provenance": { "url": "https://example.com/linen", "owner": "OutletL", "access_tier": "fetch", "source_class": "professional_review" }, "independence_flag": true, "affiliate_or_sponsored_flag": false, "claim_confidence": 0.70 }
+        { "claim": "100% European flax linen, praised for durability", "source_cluster_id": "c1", "provenance": { "url": "https://example.com/linen", "owner": "OutletL", "access_tier": "fetch", "source_class": "professional_review" }, "independence_flag": true, "affiliate_or_sponsored_flag": false, "features": ["materials", "durability"], "claim_confidence": 0.70 }
+      ],
+      "filter_results": [
+        { "kind": "must_have", "rule": "natural / non-synthetic fabric", "result": "ok", "detail": "100% European flax linen.", "source_url": "https://example.com/linen", "access_tier": "fetch" },
+        { "kind": "dealbreaker", "rule": "polyester", "result": "ok", "detail": "100% European flax linen.", "source_url": "https://example.com/linen", "access_tier": "fetch" },
+        { "kind": "dealbreaker", "rule": "acrylic", "result": "ok", "detail": "100% European flax linen.", "source_url": "https://example.com/linen", "access_tier": "fetch" }
       ],
       "recurrence_over_clusters": 1
     },
@@ -23,7 +34,12 @@
       "maker": "MakerCotton",
       "durable_ids": { "model_no": "OXF-ORG-01" },
       "evidence": [
-        { "claim": "GOTS organic cotton, recurring pick in basics guides", "source_cluster_id": "c2", "provenance": { "url": "https://example.com/cotton", "owner": "OutletC", "access_tier": "fetch", "source_class": "editorial_roundup" }, "independence_flag": true, "affiliate_or_sponsored_flag": false, "claim_confidence": 0.75 }
+        { "claim": "GOTS organic cotton, recurring pick in basics guides", "source_cluster_id": "c2", "provenance": { "url": "https://example.com/cotton", "owner": "OutletC", "access_tier": "fetch", "source_class": "editorial_roundup" }, "independence_flag": true, "affiliate_or_sponsored_flag": false, "features": ["materials"], "claim_confidence": 0.75 }
+      ],
+      "filter_results": [
+        { "kind": "must_have", "rule": "natural / non-synthetic fabric", "result": "ok", "detail": "GOTS organic cotton.", "source_url": "https://example.com/cotton", "access_tier": "fetch" },
+        { "kind": "dealbreaker", "rule": "polyester", "result": "ok", "detail": "GOTS organic cotton.", "source_url": "https://example.com/cotton", "access_tier": "fetch" },
+        { "kind": "dealbreaker", "rule": "acrylic", "result": "ok", "detail": "GOTS organic cotton.", "source_url": "https://example.com/cotton", "access_tier": "fetch" }
       ],
       "recurrence_over_clusters": 2
     },
@@ -32,24 +48,27 @@
       "maker": "MakerPoly",
       "durable_ids": { "model_no": "OXF-POLY-01" },
       "evidence": [
-        { "claim": "Cheap and heavily reviewed, but a polyester/cotton blend", "source_cluster_id": "c3", "provenance": { "url": "https://example.com/poly", "owner": "OutletP", "access_tier": "fetch", "source_class": "editorial_roundup" }, "independence_flag": true, "affiliate_or_sponsored_flag": false, "claim_confidence": 0.55 }
+        { "claim": "Cheap and heavily reviewed, but a polyester/cotton blend", "source_cluster_id": "c3", "provenance": { "url": "https://example.com/poly", "owner": "OutletP", "access_tier": "fetch", "source_class": "editorial_roundup" }, "independence_flag": true, "affiliate_or_sponsored_flag": false, "features": ["materials"], "claim_confidence": 0.55 }
+      ],
+      "filter_results": [
+        { "kind": "dealbreaker", "rule": "polyester", "result": "breaks", "detail": "A polyester/cotton blend.", "source_url": "https://example.com/poly", "access_tier": "fetch" }
       ],
       "recurrence_over_clusters": 1
     }
   ],
   "shortlist": [
-    { "product": "Organic Cotton Oxford", "fundamentals_card": { "summary": "GOTS organic cotton, sturdy weave, repairable.", "fundamentals_score": 0.78, "fundamentals": [ { "dimension": "materials", "finding": "GOTS organic cotton" } ] } },
-    { "product": "Linen Camp Shirt", "fundamentals_card": { "summary": "Breathable linen, fewer colorways.", "fundamentals_score": 0.72, "fundamentals": [ { "dimension": "materials", "finding": "European flax linen" } ] } },
-    { "product": "Poly-Blend Oxford", "fundamentals_card": { "summary": "Polyester blend — does not clear the natural-materials filter.", "fundamentals_score": 0.4, "fundamentals": [ { "dimension": "materials", "finding": "Polyester/cotton blend (synthetic)" } ] }, "counterevidence": [ { "kind": "dealbreaker", "detail": "Excluded — polyester violates the natural-materials dealbreaker (hard filter applied)", "source": "framed_requirements.dealbreakers" } ] }
+    { "product": "Organic Cotton Oxford", "fundamentals_card": { "summary": "GOTS organic cotton, sturdy weave, repairable.", "fundamentals_score": 0.78, "fundamentals": [ { "dimension": "materials", "finding": "GOTS organic cotton", "level": 4 } ] } },
+    { "product": "Linen Camp Shirt", "fundamentals_card": { "summary": "Breathable linen, fewer colorways.", "fundamentals_score": 0.72, "fundamentals": [ { "dimension": "materials", "finding": "European flax linen", "level": 4 } ] } },
+    { "product": "Poly-Blend Oxford", "fundamentals_card": { "summary": "Polyester blend — does not clear the natural-materials filter.", "fundamentals_score": 0.4, "fundamentals": [ { "dimension": "materials", "finding": "Polyester/cotton blend (synthetic)", "level": 1 } ] }, "counterevidence": [ { "kind": "dealbreaker", "detail": "Excluded — polyester violates the natural-materials dealbreaker (hard filter applied)", "source": "framed_requirements.dealbreakers" } ] }
   ],
   "pick": { "product": "Organic Cotton Oxford", "maker": "MakerCotton", "durable_ids": { "model_no": "OXF-ORG-01" } },
   "runners_up": [ { "product": "Linen Camp Shirt", "maker": "MakerLinen" } ],
   "rationale": "The poly-blend option is excluded by the natural-materials dealbreaker (hard filter applied); of the two that clear it, the cotton oxford recurs across more independent clusters and scores higher on fundamentals (weave, repairability).",
   "value_assessment": { "summary": "Good value under $150; natural fabric supports longevity.", "value_per_dollar": "high" },
   "offers": [
-    { "merchant": "ExampleApparel", "price": 79, "currency": "USD", "provenance_tier": "fetch", "timestamp": "2026-06-22", "returns": "30-day", "offer_confidence": 0.55, "verify_at_checkout": true }
+    { "merchant": "ExampleApparel", "product": "Organic Cotton Oxford", "maker": "MakerCotton", "price": 79, "currency": "USD", "provenance_tier": "fetch", "timestamp": "2026-06-22", "returns": "30-day", "offer_confidence": 0.55, "verify_at_checkout": true }
   ],
-  "search_universe": { "queries_run": ["best organic cotton oxford shirt"], "sources_hit": ["OutletL", "OutletC"], "sources_failed_or_blocked": [], "tiers_unavailable": ["browser", "api"], "budgets_hit": [], "fetches_used": 4, "angles_swept": ["roundup", "community", "catalog"] },
+  "search_universe": { "queries_run": ["best organic cotton oxford shirt", "cotton button-up shirt forum recommendations", "natural fabric oxford shirt under 150 USD"], "sources_hit": ["OutletL", "OutletC", "https://example.com/linen", "https://example.com/cotton", "https://example.com/poly"], "sources_failed_or_blocked": [], "tiers_unavailable": ["browser", "api"], "budgets_hit": [], "fetches_used": 4, "angles_swept": ["roundup", "community", "catalog"] },
   "outcome": "RECOMMEND_WITH_CAVEATS",
   "reason_code": "NONE",
   "confidence_overall": 0.70,

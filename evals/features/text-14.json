@@ -1,0 +1,124 @@
+{
+  "format": 1,
+  "id": "20261224T170000Z-text-14",
+  "need": "31mred 1",
+  "state": "warning",
+  "files": {
+    "report": "e22af167941e3682a3c31554bbba305acb59c4eb2280ca17c43cc02525312767",
+    "compare": "58fd0cf8c189f723b84a3da57f94d5441f34a0aeb1e044e7ac99f5766001fbf5"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "31mred 1",
+    "broken": [
+      { "part": "price.max", "about": "pick", "text": "31mred 1" },
+      { "part": "names.offer", "about": "record", "text": "31mred 2" }
+    ]
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "31mred 1" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "31mred 1",
+  "confidence": 0.7,
+  "heading": "31mred 1",
+  "labels": [
+    { "key": "p1", "product": "31mred 1", "maker": "31mred 1", "label": "pick" },
+    { "key": "p2", "product": "31mred 2", "maker": "31mred 2", "label": "runner-up" },
+    { "key": "p3", "product": "31mred 3", "maker": "31mred 3", "label": "runner-up" },
+    { "key": "p4", "product": "31mred 4", "maker": "31mred 4", "label": "" },
+    { "key": "p5", "product": "31mred 5", "maker": "31mred 5", "label": "" },
+    { "key": "p6", "product": "31mred 6", "maker": "31mred 6", "label": "" },
+    { "key": "p7", "product": "31mred 7", "maker": "31mred 7", "label": "" }
+  ],
+  "facts": ["31mred 1", "31mred 2"],
+  "sources": { "shown": 2, "opened": 1, "stated": 3, "paid": 1, "maker": 0 },
+  "price": "31mred 1",
+  "table": {
+    "known": "31mred 1",
+    "bar_key": "31mred 1",
+    "key": "31mred 1",
+    "more": "31mred 6",
+    "features": [
+      { "name": "31mred 1", "mark": "must", "enough": "31mred 1" },
+      { "name": "31mred 2", "mark": "added", "enough": "31mred 2" }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "31mred 1",
+        "maker": "31mred 1",
+        "label": "pick",
+        "cells": [
+          { "feature": "31mred 1", "level": 5, "word": "great", "tag": "2+", "text": "5 great [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "31mred 1, 31mred 1: 5 great [2+]. 31mred 1" },
+          { "feature": "31mred 2", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "31mred 1, 31mred 2: ? not found." }
+        ],
+        "limits": "31mred 1",
+        "price": "31mred 1"
+      },
+      {
+        "key": "p2",
+        "product": "31mred 2",
+        "maker": "31mred 2",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "31mred 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "31mred 2, 31mred 1: 3 meets [1]. 31mred 2" },
+          { "feature": "31mred 2", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "31mred 2, 31mred 2: 4 good [1]. 31mred 2" }
+        ],
+        "limits": "31mred 2",
+        "price": "31mred 2"
+      },
+      {
+        "key": "p3",
+        "product": "31mred 3",
+        "maker": "31mred 3",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "31mred 1", "level": 2, "word": "weak", "tag": "paid", "text": "2 weak [paid]", "bar": 8, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒░░░░│░░░░░░░░", "behind": "31mred 3, 31mred 1: 2 weak [paid]. 31mred 3" },
+          { "feature": "31mred 2", "level": 0, "word": "none", "tag": "1", "text": "0 none [1]", "bar": 0, "strength": "solid", "glyphs": "░░░░░░░░░░░░│░░░░░░░░", "behind": "31mred 3, 31mred 2: 0 none [1]. 31mred 3" }
+        ],
+        "limits": "31mred 3",
+        "price": "31mred 3"
+      },
+      {
+        "key": "p4",
+        "product": "31mred 4",
+        "maker": "31mred 4",
+        "label": "",
+        "cells": [
+          { "feature": "31mred 1", "level": null, "word": "sources differ", "tag": "", "text": "? sources differ", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "31mred 4, 31mred 1: ? sources differ." },
+          { "feature": "31mred 2", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "31mred 4, 31mred 2: 3 meets [maker]. 31mred 4" }
+        ],
+        "limits": "31mred 4",
+        "price": "31mred 4"
+      },
+      {
+        "key": "p5",
+        "product": "31mred 5",
+        "maker": "31mred 5",
+        "label": "",
+        "cells": [
+          { "feature": "31mred 1", "level": 4, "word": "good", "tag": "search", "text": "4 good [search]", "bar": 16, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░", "behind": "31mred 5, 31mred 1: 4 good [search]. 31mred 5" },
+          { "feature": "31mred 2", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "31mred 5, 31mred 2: 1 poor [1]. 31mred 5" }
+        ],
+        "limits": "31mred 5",
+        "price": "31mred 5"
+      },
+      {
+        "key": "p6",
+        "product": "31mred 6",
+        "maker": "31mred 6",
+        "label": "",
+        "cells": [
+          { "feature": "31mred 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "31mred 6, 31mred 1: 3 meets [1]. 31mred 6" },
+          { "feature": "31mred 2", "level": null, "word": "page blocked", "tag": "", "text": "? page blocked", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "31mred 6, 31mred 2: ? page blocked." }
+        ],
+        "limits": "31mred 6",
+        "price": "31mred 6"
+      }
+    ],
+    "against": [{ "rival": "p2", "lines": ["31mred 1", "31mred 2"] }]
+  },
+  "removed": [{ "product": "31mred 7", "text": "31mred 1", "confirmed": null }],
+  "note": "31mred 1"
+}

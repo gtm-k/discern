@@ -24,6 +24,8 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci
+      # Fails on a known fault of level high or critical in a package of the lock file.
+      - run: npm audit --audit-level=high
       - run: npm test
 
   go:
@@ -36,8 +38,13 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
         with:
+          # The oldest version that may build the viewer. If govulncheck names a fault of the
+          # standard library, raise it in go.mod to a release that still gets fixes.
           go-version-file: viewer/go.mod
           cache-dependency-path: viewer/go.sum
       - run: go vet ./...
-      - run: go test ./...
+      # -count=1: evals/ lies outside the Go module, so a change there does not end the cache of the tests.
+      - run: go test -count=1 ./...
       - run: go build ./...
+      # Fails if the viewer can reach a known fault in a module or in the standard library.
+      - run: go run golang.org/x/vuln/cmd/govulncheck@v1.11.0 ./...

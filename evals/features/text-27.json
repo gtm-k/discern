@@ -1,0 +1,165 @@
+{
+  "format": 1,
+  "id": "20261224T170000Z-text-27",
+  "need": "</title><script>alert(1)</script> 1",
+  "state": "warning",
+  "files": {
+    "report": "f8d0ea8d23b33e3b20c87c2910f22f946c6127dd14b94e04c242a6b3ba23cb25",
+    "compare": "0a86084d7cb2836c97139f4e9aa30bc8aeb7958899bceaefc0aea671c2a56fbf"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "</title><script>alert(1)</script> 1",
+    "broken": [
+      { "part": "price.max", "about": "pick", "text": "</title><script>alert(1)</script> 1" },
+      { "part": "names.offer", "about": "record", "text": "</title><script>alert(1)</script> 2" }
+    ]
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "</title><script>alert(1)</script> 1" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "</title><script>alert(1)</script> 1",
+  "confidence": 0.7,
+  "heading": "</title><script>alert(1)</script> 1",
+  "labels": [
+    {
+      "key": "p1",
+      "product": "</title><script>alert(1)</script> 1",
+      "maker": "</title><script>alert(1)</script> 1",
+      "label": "pick"
+    },
+    {
+      "key": "p2",
+      "product": "</title><script>alert(1)</script> 2",
+      "maker": "</title><script>alert(1)</script> 2",
+      "label": "runner-up"
+    },
+    {
+      "key": "p3",
+      "product": "</title><script>alert(1)</script> 3",
+      "maker": "</title><script>alert(1)</script> 3",
+      "label": "runner-up"
+    },
+    {
+      "key": "p4",
+      "product": "</title><script>alert(1)</script> 4",
+      "maker": "</title><script>alert(1)</script> 4",
+      "label": ""
+    },
+    {
+      "key": "p5",
+      "product": "</title><script>alert(1)</script> 5",
+      "maker": "</title><script>alert(1)</script> 5",
+      "label": ""
+    },
+    {
+      "key": "p6",
+      "product": "</title><script>alert(1)</script> 6",
+      "maker": "</title><script>alert(1)</script> 6",
+      "label": ""
+    },
+    {
+      "key": "p7",
+      "product": "</title><script>alert(1)</script> 7",
+      "maker": "</title><script>alert(1)</script> 7",
+      "label": ""
+    }
+  ],
+  "facts": ["</title><script>alert(1)</script> 1", "</title><script>alert(1)</script> 2"],
+  "sources": { "shown": 2, "opened": 1, "stated": 3, "paid": 1, "maker": 0 },
+  "price": "</title><script>alert(1)</script> 1",
+  "table": {
+    "known": "</title><script>alert(1)</script> 1",
+    "bar_key": "</title><script>alert(1)</script> 1",
+    "key": "</title><script>alert(1)</script> 1",
+    "more": "</title><script>alert(1)</script> 6",
+    "features": [
+      { "name": "</title><script> 1", "mark": "must", "enough": "</title><script>alert(1)</script> 1" },
+      { "name": "</title><script> 2", "mark": "added", "enough": "</title><script>alert(1)</script> 2" }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "</title><script>alert(1)</script> 1",
+        "maker": "</title><script>alert(1)</script> 1",
+        "label": "pick",
+        "cells": [
+          { "feature": "</title><script> 1", "level": 5, "word": "great", "tag": "2+", "text": "5 great [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "</title><script>alert(1)</script> 1, </title><script> 1: 5 great [2+]. </title><script>alert(1)</script> 1" },
+          { "feature": "</title><script> 2", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "</title><script>alert(1)</script> 1, </title><script> 2: ? not found." }
+        ],
+        "limits": "</title><script>alert(1)</script> 1",
+        "price": "</title><script>alert(1)</script> 1"
+      },
+      {
+        "key": "p2",
+        "product": "</title><script>alert(1)</script> 2",
+        "maker": "</title><script>alert(1)</script> 2",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "</title><script> 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "</title><script>alert(1)</script> 2, </title><script> 1: 3 meets [1]. </title><script>alert(1)</script> 2" },
+          { "feature": "</title><script> 2", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "</title><script>alert(1)</script> 2, </title><script> 2: 4 good [1]. </title><script>alert(1)</script> 2" }
+        ],
+        "limits": "</title><script>alert(1)</script> 2",
+        "price": "</title><script>alert(1)</script> 2"
+      },
+      {
+        "key": "p3",
+        "product": "</title><script>alert(1)</script> 3",
+        "maker": "</title><script>alert(1)</script> 3",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "</title><script> 1", "level": 2, "word": "weak", "tag": "paid", "text": "2 weak [paid]", "bar": 8, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒░░░░│░░░░░░░░", "behind": "</title><script>alert(1)</script> 3, </title><script> 1: 2 weak [paid]. </title><script>alert(1)</script> 3" },
+          { "feature": "</title><script> 2", "level": 0, "word": "none", "tag": "1", "text": "0 none [1]", "bar": 0, "strength": "solid", "glyphs": "░░░░░░░░░░░░│░░░░░░░░", "behind": "</title><script>alert(1)</script> 3, </title><script> 2: 0 none [1]. </title><script>alert(1)</script> 3" }
+        ],
+        "limits": "</title><script>alert(1)</script> 3",
+        "price": "</title><script>alert(1)</script> 3"
+      },
+      {
+        "key": "p4",
+        "product": "</title><script>alert(1)</script> 4",
+        "maker": "</title><script>alert(1)</script> 4",
+        "label": "",
+        "cells": [
+          { "feature": "</title><script> 1", "level": null, "word": "sources differ", "tag": "", "text": "? sources differ", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "</title><script>alert(1)</script> 4, </title><script> 1: ? sources differ." },
+          { "feature": "</title><script> 2", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "</title><script>alert(1)</script> 4, </title><script> 2: 3 meets [maker]. </title><script>alert(1)</script> 4" }
+        ],
+        "limits": "</title><script>alert(1)</script> 4",
+        "price": "</title><script>alert(1)</script> 4"
+      },
+      {
+        "key": "p5",
+        "product": "</title><script>alert(1)</script> 5",
+        "maker": "</title><script>alert(1)</script> 5",
+        "label": "",
+        "cells": [
+          { "feature": "</title><script> 1", "level": 4, "word": "good", "tag": "search", "text": "4 good [search]", "bar": 16, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░", "behind": "</title><script>alert(1)</script> 5, </title><script> 1: 4 good [search]. </title><script>alert(1)</script> 5" },
+          { "feature": "</title><script> 2", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "</title><script>alert(1)</script> 5, </title><script> 2: 1 poor [1]. </title><script>alert(1)</script> 5" }
+        ],
+        "limits": "</title><script>alert(1)</script> 5",
+        "price": "</title><script>alert(1)</script> 5"
+      },
+      {
+        "key": "p6",
+        "product": "</title><script>alert(1)</script> 6",
+        "maker": "</title><script>alert(1)</script> 6",
+        "label": "",
+        "cells": [
+          { "feature": "</title><script> 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "</title><script>alert(1)</script> 6, </title><script> 1: 3 meets [1]. </title><script>alert(1)</script> 6" },
+          { "feature": "</title><script> 2", "level": null, "word": "page blocked", "tag": "", "text": "? page blocked", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "</title><script>alert(1)</script> 6, </title><script> 2: ? page blocked." }
+        ],
+        "limits": "</title><script>alert(1)</script> 6",
+        "price": "</title><script>alert(1)</script> 6"
+      }
+    ],
+    "against": [{ "rival": "p2", "lines": ["</title><script>alert(1)</script> 1", "</title><script>alert(1)</script> 2"] }]
+  },
+  "removed": [
+    {
+      "product": "</title><script>alert(1)</script> 7",
+      "text": "</title><script>alert(1)</script> 1",
+      "confirmed": null
+    }
+  ],
+  "note": "</title><script>alert(1)</script> 1"
+}

@@ -1,0 +1,170 @@
+{
+  "format": 1,
+  "id": "20261224T170000Z-text-33",
+  "need": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+  "state": "warning",
+  "files": {
+    "report": "99ce1623f36f2e213c5b45d8dc0055eaf9d2e50590289efbe427e6ec3b4b4896",
+    "compare": "bc3508a530d12d751fd7717d73372000d7061166b2ae0e5e7ec900c6f6eada11"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+    "broken": [
+      { "part": "price.max", "about": "pick", "text": "&lt;script&gt;alert(1)&lt;/script&gt; 1" },
+      { "part": "names.offer", "about": "record", "text": "&lt;script&gt;alert(1)&lt;/script&gt; 2" }
+    ]
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "&lt;script&gt;alert(1)&lt;/script&gt; 1" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+  "confidence": 0.7,
+  "heading": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+  "labels": [
+    {
+      "key": "p1",
+      "product": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+      "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+      "label": "pick"
+    },
+    {
+      "key": "p2",
+      "product": "&lt;script&gt;alert(1)&lt;/script&gt; 2",
+      "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 2",
+      "label": "runner-up"
+    },
+    {
+      "key": "p3",
+      "product": "&lt;script&gt;alert(1)&lt;/script&gt; 3",
+      "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 3",
+      "label": "runner-up"
+    },
+    {
+      "key": "p4",
+      "product": "&lt;script&gt;alert(1)&lt;/script&gt; 4",
+      "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 4",
+      "label": ""
+    },
+    {
+      "key": "p5",
+      "product": "&lt;script&gt;alert(1)&lt;/script&gt; 5",
+      "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 5",
+      "label": ""
+    },
+    {
+      "key": "p6",
+      "product": "&lt;script&gt;alert(1)&lt;/script&gt; 6",
+      "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 6",
+      "label": ""
+    },
+    {
+      "key": "p7",
+      "product": "&lt;script&gt;alert(1)&lt;/script&gt; 7",
+      "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 7",
+      "label": ""
+    }
+  ],
+  "facts": ["&lt;script&gt;alert(1)&lt;/script&gt; 1", "&lt;script&gt;alert(1)&lt;/script&gt; 2"],
+  "sources": { "shown": 2, "opened": 1, "stated": 3, "paid": 1, "maker": 0 },
+  "price": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+  "table": {
+    "known": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+    "bar_key": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+    "key": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+    "more": "&lt;script&gt;alert(1)&lt;/script&gt; 6",
+    "features": [
+      { "name": "&lt;script&gt; 1", "mark": "must", "enough": "&lt;script&gt;alert(1)&lt;/script&gt; 1" },
+      { "name": "&lt;script&gt; 2", "mark": "added", "enough": "&lt;script&gt;alert(1)&lt;/script&gt; 2" }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+        "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+        "label": "pick",
+        "cells": [
+          { "feature": "&lt;script&gt; 1", "level": 5, "word": "great", "tag": "2+", "text": "5 great [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "&lt;script&gt;alert(1)&lt;/script&gt; 1, &lt;script&gt; 1: 5 great [2+]. &lt;script&gt;alert(1)&lt;/script&gt; 1" },
+          { "feature": "&lt;script&gt; 2", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "&lt;script&gt;alert(1)&lt;/script&gt; 1, &lt;script&gt; 2: ? not found." }
+        ],
+        "limits": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+        "price": "&lt;script&gt;alert(1)&lt;/script&gt; 1"
+      },
+      {
+        "key": "p2",
+        "product": "&lt;script&gt;alert(1)&lt;/script&gt; 2",
+        "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 2",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "&lt;script&gt; 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "&lt;script&gt;alert(1)&lt;/script&gt; 2, &lt;script&gt; 1: 3 meets [1]. &lt;script&gt;alert(1)&lt;/script&gt; 2" },
+          { "feature": "&lt;script&gt; 2", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "&lt;script&gt;alert(1)&lt;/script&gt; 2, &lt;script&gt; 2: 4 good [1]. &lt;script&gt;alert(1)&lt;/script&gt; 2" }
+        ],
+        "limits": "&lt;script&gt;alert(1)&lt;/script&gt; 2",
+        "price": "&lt;script&gt;alert(1)&lt;/script&gt; 2"
+      },
+      {
+        "key": "p3",
+        "product": "&lt;script&gt;alert(1)&lt;/script&gt; 3",
+        "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 3",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "&lt;script&gt; 1", "level": 2, "word": "weak", "tag": "paid", "text": "2 weak [paid]", "bar": 8, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒░░░░│░░░░░░░░", "behind": "&lt;script&gt;alert(1)&lt;/script&gt; 3, &lt;script&gt; 1: 2 weak [paid]. &lt;script&gt;alert(1)&lt;/script&gt; 3" },
+          { "feature": "&lt;script&gt; 2", "level": 0, "word": "none", "tag": "1", "text": "0 none [1]", "bar": 0, "strength": "solid", "glyphs": "░░░░░░░░░░░░│░░░░░░░░", "behind": "&lt;script&gt;alert(1)&lt;/script&gt; 3, &lt;script&gt; 2: 0 none [1]. &lt;script&gt;alert(1)&lt;/script&gt; 3" }
+        ],
+        "limits": "&lt;script&gt;alert(1)&lt;/script&gt; 3",
+        "price": "&lt;script&gt;alert(1)&lt;/script&gt; 3"
+      },
+      {
+        "key": "p4",
+        "product": "&lt;script&gt;alert(1)&lt;/script&gt; 4",
+        "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 4",
+        "label": "",
+        "cells": [
+          { "feature": "&lt;script&gt; 1", "level": null, "word": "sources differ", "tag": "", "text": "? sources differ", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "&lt;script&gt;alert(1)&lt;/script&gt; 4, &lt;script&gt; 1: ? sources differ." },
+          { "feature": "&lt;script&gt; 2", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "&lt;script&gt;alert(1)&lt;/script&gt; 4, &lt;script&gt; 2: 3 meets [maker]. &lt;script&gt;alert(1)&lt;/script&gt; 4" }
+        ],
+        "limits": "&lt;script&gt;alert(1)&lt;/script&gt; 4",
+        "price": "&lt;script&gt;alert(1)&lt;/script&gt; 4"
+      },
+      {
+        "key": "p5",
+        "product": "&lt;script&gt;alert(1)&lt;/script&gt; 5",
+        "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 5",
+        "label": "",
+        "cells": [
+          { "feature": "&lt;script&gt; 1", "level": 4, "word": "good", "tag": "search", "text": "4 good [search]", "bar": 16, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░", "behind": "&lt;script&gt;alert(1)&lt;/script&gt; 5, &lt;script&gt; 1: 4 good [search]. &lt;script&gt;alert(1)&lt;/script&gt; 5" },
+          { "feature": "&lt;script&gt; 2", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "&lt;script&gt;alert(1)&lt;/script&gt; 5, &lt;script&gt; 2: 1 poor [1]. &lt;script&gt;alert(1)&lt;/script&gt; 5" }
+        ],
+        "limits": "&lt;script&gt;alert(1)&lt;/script&gt; 5",
+        "price": "&lt;script&gt;alert(1)&lt;/script&gt; 5"
+      },
+      {
+        "key": "p6",
+        "product": "&lt;script&gt;alert(1)&lt;/script&gt; 6",
+        "maker": "&lt;script&gt;alert(1)&lt;/script&gt; 6",
+        "label": "",
+        "cells": [
+          { "feature": "&lt;script&gt; 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "&lt;script&gt;alert(1)&lt;/script&gt; 6, &lt;script&gt; 1: 3 meets [1]. &lt;script&gt;alert(1)&lt;/script&gt; 6" },
+          { "feature": "&lt;script&gt; 2", "level": null, "word": "page blocked", "tag": "", "text": "? page blocked", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "&lt;script&gt;alert(1)&lt;/script&gt; 6, &lt;script&gt; 2: ? page blocked." }
+        ],
+        "limits": "&lt;script&gt;alert(1)&lt;/script&gt; 6",
+        "price": "&lt;script&gt;alert(1)&lt;/script&gt; 6"
+      }
+    ],
+    "against": [
+      {
+        "rival": "p2",
+        "lines": ["&lt;script&gt;alert(1)&lt;/script&gt; 1", "&lt;script&gt;alert(1)&lt;/script&gt; 2"]
+      }
+    ]
+  },
+  "removed": [
+    {
+      "product": "&lt;script&gt;alert(1)&lt;/script&gt; 7",
+      "text": "&lt;script&gt;alert(1)&lt;/script&gt; 1",
+      "confirmed": null
+    }
+  ],
+  "note": "&lt;script&gt;alert(1)&lt;/script&gt; 1"
+}

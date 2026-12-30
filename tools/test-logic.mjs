@@ -5,6 +5,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { tmpdir } from "node:os";
 import { clusterSources, distinctClusters, recurrenceByProduct, sourceWeight } from "./cluster.mjs";
+import { mdText } from "./clean.mjs";
 import { gridWinner } from "./grid.mjs";
 import {
   choosePick,
@@ -37,6 +38,8 @@ const load = (p) => JSON.parse(readFileSync(join(root, p), "utf8"));
 const failures = [];
 let checks = 0;
 const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${name}: ${detail}`); };
+/** The part of a report below a heading of the second level, or undefined. */
+const partOf = (report, title) => report.split("\n## ").find((part) => part.startsWith(title))?.trim().split("\n").slice(1).join("\n");
 
 // --- Independence clustering: syndicated listicles collapse to one signal ---------------------------
 {
@@ -199,6 +202,59 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
           `expected a join violation for ${prod}, got ${JSON.stringify(v)}`);
     }
   }
+  // Only a typed true says that a page is independent. For a safety product each claim that cites the page must say it. For the
+  // answer NO_CONSENSUS one such claim is enough, as before 0.3.
+  const tested = fx.cases.find((c) => c.name === "safety-independent-test").rec;
+  const reasonOf = (flags, safety_relevant) => decideOutcome({
+    ...tested, triage: { ...tested.triage, safety_relevant },
+    candidates: tested.candidates.map((c) => ({ ...c, evidence: flags.map((flag) => {
+      const { independence_flag, ...claim } = c.evidence[0];
+      return flag === undefined ? claim : { ...claim, independence_flag: flag };
+    }) })),
+  }).reason_code;
+  for (const [name, flags, safety, other] of [
+    ["true", [true], "NONE", "NONE"],
+    ["true in both claims", [true, true], "NONE", "NONE"],
+    ["false", [false], "UNSAFE_BRAND_PROXY", "NO_CONSENSUS"],
+    ["missing", [undefined], "UNSAFE_BRAND_PROXY", "NO_CONSENSUS"],
+    ["null", [null], "UNSAFE_BRAND_PROXY", "NO_CONSENSUS"],
+    ["the text false", ["false"], "UNSAFE_BRAND_PROXY", "NO_CONSENSUS"],
+    ["the text true", ["true"], "UNSAFE_BRAND_PROXY", "NO_CONSENSUS"],
+    ["true in one claim and missing in the other one", [true, undefined], "UNSAFE_BRAND_PROXY", "NONE"],
+    ["false in one claim and true in the other one", [false, true], "UNSAFE_BRAND_PROXY", "NONE"],
+  ])
+    for (const [kind, isSafety, want] of [["a safety product", true, safety], ["another product", false, other]]) {
+      const got = reasonOf(flags, isSafety);
+      expect(`decision, ${kind}: the flag is ${name}`, got === want, `expected ${want}, got ${got}`);
+    }
+  const [{ default: Ajv }, { default: addFormats }] = await Promise.all([import("ajv/dist/2020.js"), import("ajv-formats")]);
+  const isValid = addFormats(new Ajv({ allErrors: true, strict: false })).compile(load("schemas/recommendation-object.schema.json"));
+  expect("decision safety-independent-test: the record fits the schema", isValid(tested), JSON.stringify(isValid.errors?.map((e) => e.instancePath + " " + e.message)));
+  // One condition of the answer at a time: a case of the file with a change in its last product.
+  const paid = ({ evidence: [claim] }) => { claim.affiliate_or_sponsored_flag = true; };
+  const ofClass = (source_class) => ({ evidence: [claim] }) => { claim.provenance.source_class = source_class; };
+  const noTest = ofClass("community_forum");
+  const isLast = (rec) => { rec.shortlist.at(-1).fundamentals_card.fundamentals_score = 0.5; };
+  for (const [name, from, safety_relevant, change, want] of [
+    ["a paid page is no endorsement", "safety-independent-test", false, paid, "NO_CONSENSUS"],
+    ["one endorsed product is enough", "three-way-tie", false, paid, "NONE"],
+    ...["professional_review", "independent_teardown", "video_review"].map((name) =>
+      ["a safety product with a page of the class " + name, "safety-independent-test", true, ofClass(name), "NONE"]),
+    ...["editorial_roundup", "retailer_user_review", "community_forum", "manufacturer_spec", "spec_teardown_manufacturer"].map((name) =>
+      ["a safety product with a page of the class " + name, "safety-independent-test", true, ofClass(name), "UNSAFE_BRAND_PROXY"]),
+    ["a safety tie, each product with a test", "three-way-tie", true, () => {}, "NONE"],
+    ["a safety tie, the last product with no test", "three-way-tie", true, noTest, "UNSAFE_BRAND_PROXY"],
+    ["a safety tie of two, a worse product with no test", "three-way-tie", true, (one, rec) => { noTest(one); isLast(rec); }, "NONE"],
+    ["safety products that were all recalled", "all-recalled", true, () => {}, "UNSAFE_BRAND_PROXY"],
+    ["no shortlist at standard depth", "light-run-without-shortlist", false, (_, rec) => { rec.triage.depth = "standard"; }, "THIN_EVIDENCE"],
+    ["no source is stated", "safety-independent-test", false, (one) => { one.recurrence_over_clusters = 0; }, "THIN_EVIDENCE"],
+  ]) {
+    const rec = structuredClone(fx.cases.find((c) => c.name === from).rec);
+    rec.triage.safety_relevant = safety_relevant;
+    change(rec.candidates.at(-1), rec);
+    const got = decideOutcome(rec).reason_code;
+    expect(`decision, ${name}`, got === want, `expected ${want}, got ${got}`);
+  }
   // Healthy golden fixtures must have ZERO shortlist-join violations (referential integrity holds).
   for (const name of ["electronics-headphones", "clothing-natural-materials", "gift-recipient"]) {
     const v = shortlistJoinViolations(load(`evals/golden/${name}.json`));
@@ -206,9 +262,9 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
   }
 }
 
-// --- Phase 3: dealbreaker render marker (structural exclusion surfaced in grid) ----------------------
+// --- Phase 3: a dealbreaker in the report (structural exclusion, in the list of removed products) -----
 {
-  // Build a minimal rec with one dealbreakered shortlist item and verify the grid marks it.
+  // Build a minimal rec with one dealbreakered shortlist item and verify that the report lists it as removed.
   const dealbreakerRec = {
     beneficiary: { type: "self" },
     framed_requirements: { need: "shirt" },
@@ -236,14 +292,17 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
     value_assessment: { summary: "Good value." },
   };
   const dbReport = renderReport(dealbreakerRec);
-  expect("render: dealbreaker grid marker present", dbReport.includes("DISQUALIFIED — dealbreaker"),
-    `grid missing "DISQUALIFIED — dealbreaker" marker:\n${dbReport}`);
+  expect("render: a dealbreakered item is in the list of removed products, with its reason",
+    partOf(dbReport, "Removed products") === '- "DisqualifiedItem" by MakerD: Breaks a hard limit: "Violates hard filter". No page named. Not confirmed.',
+    `not in the list of removed products:\n${dbReport}`);
+  expect("render: a removed item is not in the grid", !partOf(dbReport, "The grid").includes("DisqualifiedItem") && partOf(dbReport, "The grid").includes("CleanItem"),
+    `the grid shows the removed item:\n${dbReport}`);
 
   // Scannable Pick (docs/render.md §3): fundamentals-card summary as a lead, "Why it wins" bullets from
-  // fundamentals[], best price in the at-a-glance header, and the prose rationale demoted BELOW the bullets.
+  // fundamentals[], the price of the pick in the at-a-glance header, and the prose rationale demoted BELOW the bullets.
   const scanRec = {
     outcome: "RECOMMEND", reason_code: "NONE", confidence_overall: 0.8,
-    framed_requirements: { need: "widget" },
+    framed_requirements: { need: "widget" }, triage: { stakes: "low", depth: "standard", safety_relevant: false },
     pick: { product: "PickW", maker: "M1" },
     candidates: [{ product: "PickW", maker: "M1", durable_ids: { model_no: "P1" },
       evidence: [{ claim: "c", source_cluster_id: "a", provenance: { url: "https://e/1", owner: "O", access_tier: "fetch", source_class: "professional_review" }, independence_flag: true, affiliate_or_sponsored_flag: false, claim_confidence: 0.8 }],
@@ -252,7 +311,7 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
       fundamentals: [{ dimension: "battery", finding: "60h class-leading" }, { dimension: "comfort", finding: "low clamp" }] }, counterevidence: [] }],
     rationale: "RATIONALE_PROSE_MARKER — the long paragraph that used to lead the section.",
     value_assessment: { summary: "good value", value_per_dollar: "high" },
-    offers: [{ merchant: "Shop", price: 220, currency: "USD", provenance_tier: "fetch", timestamp: "2026-07-03", offer_confidence: 0.6, verify_at_checkout: true }],
+    offers: [{ merchant: "Shop", product: "PickW", price: 220, currency: "USD", provenance_tier: "fetch", timestamp: "2026-07-03", offer_confidence: 0.6, verify_at_checkout: true }],
     search_universe: { queries_run: ["q"], sources_hit: [], sources_failed_or_blocked: [], tiers_unavailable: [], budgets_hit: [], fetches_used: 1, angles_swept: ["roundup"] },
   };
   const scan = renderReport(scanRec);
@@ -260,14 +319,62 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
   expect("render: 'Why it wins' bullets from fundamentals[]",
     scan.includes("### Why it wins") && scan.includes("- **battery** — 60h class-leading") && scan.includes("- **comfort** — low clamp"),
     `missing why-it-wins bullets:\n${scan}`);
-  expect("render: best price in the at-a-glance header", /\*\*Best price:\*\* 220 USD \(verify at checkout\)/.test(scan), `missing best price:\n${scan}`);
+  expect("render: price of the pick in the at-a-glance header", scan.split("\n\n")[1].includes("Price of the pick: 220 USD at Shop (verify at checkout)."), `missing price of the pick:\n${scan}`);
+  // An offer that names no product can be for another one, so it gives no price.
+  const unnamed = structuredClone(scanRec);
+  delete unnamed.offers[0].product;
+  const noPrice = renderReport(unnamed);
+  expect("render: an offer without a product gives no price of the pick",
+    noPrice.split("\n\n")[1].endsWith("Price of the pick: not established.") && !noPrice.split("\n\n")[1].includes("220"), `a price without a product:\n${noPrice}`);
   expect("render: sub-sections are ### headings (block-level, not inline bold)",
     scan.includes("### Value") && scan.includes("### Full reasoning"), `sub-sections not headings:\n${scan}`);
   expect("render: prose rationale demoted below the bullets",
-    scan.includes("### Full reasoning") && scan.indexOf("### Why it wins") < scan.indexOf("RATIONALE_PROSE_MARKER"),
+    scan.includes("### Full reasoning") && scan.indexOf("### Why it wins") < scan.indexOf("— the long paragraph that used to lead"),
     `rationale not demoted below the bullets:\n${scan}`);
-  expect("render: dealbreakered item still appears in grid (visible)", dbReport.includes("DisqualifiedItem"),
-    `dealbreakered item missing from grid entirely`);
+}
+
+// --- The grid reads the products of the view, and not equal names -------------------------------------
+{
+  const claim = (text) => ({
+    claim: text, source_cluster_id: text, provenance: { url: "https://lab.example/" + text.length, owner: "Lab " + text, access_tier: "fetch", source_class: "professional_review" },
+    independence_flag: true, affiliate_or_sponsored_flag: false, claim_confidence: 0.7,
+  });
+  const entry = (product, score, more) => ({ product, fundamentals_card: { summary: "Good.", fundamentals_score: score, fundamentals: [] }, ...more });
+  const against = (kind, detail) => ({ counterevidence: [{ kind, detail, source: "Lab" }] });
+  const page = "https://lab.example/5"; // each claim here has five letters
+  const reportOf = (candidates, shortlist) =>
+    renderReport({ triage: { depth: "standard" }, candidates, shortlist, outcome: "RECOMMEND", search_universe: { sources_hit: [page] } }, { version: "0.3.0" });
+  const shown = (text) => "   - " + text + " — moderate (0.70). Page: `" + page + "`, opened.";
+  const is = (name, report, want, removed) => {
+    for (const [title, lines] of [["The grid", want], ["Removed products", removed]]) {
+      const got = partOf(report, title);
+      expect("grid: " + name + ", " + title, got === lines?.join("\n"), "expected\n" + lines?.join("\n") + "\ngot\n" + got);
+    }
+  };
+  const alder = { product: "Quiet 5", maker: "Alder", recurrence_over_clusters: 1, evidence: [claim("clear")] };
+
+  is("another spelling of the name keeps the claims", reportOf([alder], [entry("quiet 5", 0.8)]), [
+    "1. Quiet 5 by Alder — fundamentals 0.80 · independent sources: 1", "   - Good.", shown("clear"),
+  ]);
+  is("the claims of all copies, and the entries of the whole shortlist",
+    reportOf([alder, { ...alder, evidence: [claim("light")] }], [entry("Quiet 5", 0.8, against("defect", "Loose hinge.")), entry("quiet 5", 0.7, against("defect", "It has no plug."))]), [
+      "1. Quiet 5 by Alder — fundamentals 0.80 · independent sources: 1", "   - Good.", shown("clear"), shown("light"),
+      "   - counterevidence (defect): Loose hinge. — source: Lab", "   - counterevidence (defect): It has no plug. — source: Lab",
+    ]);
+  is("one dealbreaker removes all copies and all entries",
+    reportOf([alder, { ...alder, evidence: [claim("light")] }], [entry("Quiet 5", 0.8, against("defect", "Loose hinge.")), entry("quiet 5", 0.7, against("dealbreaker", "It has no plug."))]),
+    undefined, ['- "Quiet 5" by Alder: Breaks a hard limit: "It has no plug.". No page named. Not confirmed.']);
+  is("two makers of one name keep their own claims",
+    reportOf([alder, { ...alder, maker: "Birch", evidence: [claim("heavy")] }], [entry("Quiet 5", 0.8, { maker: "Alder" }), entry("Quiet 5", 0.7, { maker: "Birch", ...against("recall", "Fire.") })]), [
+      "1. Quiet 5 by Alder — fundamentals 0.80 · independent sources: 1", "   - Good.", shown("clear"),
+    ], ['- "Quiet 5 by Birch": Removed for a recall. No page was named.']);
+  is("a limit entry of a candidate removes it", reportOf([{ ...alder, filter_results: [{ kind: "must_have", rule: "LDAC", result: "breaks" }] }], [entry("Quiet 5", 0.8)]),
+    undefined, ['- "Quiet 5" by Alder: Breaks a hard limit: "LDAC". No page named. Not confirmed.']);
+  is("a recall and a dealbreaker give the text of the recall", reportOf([alder], [entry("Quiet 5", 0.8, { counterevidence: [...against("recall", "Fire.").counterevidence, ...against("dealbreaker", "It hums.").counterevidence] })]),
+    undefined, ['- "Quiet 5" by Alder: Removed for a recall. No page was named.']);
+  is("an entry that fits no candidate removes its own product", reportOf([alder], [entry("Glow", 0.9, against("dealbreaker", "It hums.")), entry("Fir", 0.8, against("recall", "Fire.")), entry("Quiet 5", 0.7)]), [
+    "1. Quiet 5 by Alder — fundamentals 0.70 · independent sources: 1", "   - Good.", shown("clear"),
+  ], ['- "Glow": Breaks a hard limit: "It hums.". No page named. Not confirmed.', '- "Fir": Removed for a recall. No page was named.']);
 }
 
 // --- Phase 4: offer calibration + verify-at-checkout + rendering (definitions.md §7; docs/render.md) -
@@ -290,7 +397,7 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
   // the verify-at-checkout marker, per-claim confidence, caveats, and the real search_universe.
   const rec = load("evals/golden/electronics-headphones.json");
   const report = renderReport(rec);
-  expect("render: shows outcome", report.includes("RECOMMEND"), `report missing outcome:\n${report}`);
+  expect("render: shows outcome", /^\*\*Pick: [^\n]+\*\* Recommended/m.test(report), `report missing outcome:\n${report}`);
   expect("render: shows pick", report.includes(rec.pick.product), `report missing pick ${rec.pick.product}`);
   expect("render: shows rationale", report.includes(rec.rationale.slice(0, 24)), `report missing rationale`);
   expect("render: shows runner-up", report.includes(rec.runners_up[0].product), `report missing runner-up`);
@@ -299,7 +406,7 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
   const reportLines = report.split("\n");
   for (const o of rec.offers) {
     const cell = `confidence: ${confidenceBand(o.offer_confidence)} (${o.offer_confidence.toFixed(2)})`;
-    const line = reportLines.find((l) => l.includes(o.merchant) && l.includes(String(o.price)));
+    const line = reportLines.find((l) => l.startsWith("- ") && l.includes(o.merchant) && l.includes(String(o.price)));
     expect(`render: offer ${o.merchant} has its own line`, !!line, `no offer line for ${o.merchant}`);
     expect(`render: offer ${o.merchant} shows calibrated confidence on its line`, !!line && line.includes(cell),
       `offer line missing "${cell}": ${line}`);
@@ -321,8 +428,8 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
   // INSUFFICIENT_EVIDENCE renders honestly: reason_code shown, NO fabricated pick, universe still surfaced.
   const insuf = load("evals/golden/safety-supplement.json");
   const ir = renderReport(insuf);
-  expect("render: insufficient shows outcome", ir.includes("INSUFFICIENT_EVIDENCE"), `missing outcome`);
-  expect("render: insufficient shows reason_code", ir.includes(insuf.reason_code), `missing reason_code ${insuf.reason_code}`);
+  expect("render: insufficient shows outcome", ir.split("\n\n")[1].startsWith("**No recommendation.** "), `missing outcome`);
+  expect("render: insufficient shows reason_code", ir.includes(mdText(insuf.reason_code)), `missing reason_code ${insuf.reason_code}`);
   expect("render: insufficient surfaces search_universe", /search universe/i.test(ir), `missing universe section`);
 }
 
@@ -368,7 +475,7 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
   const iwp = renderReport(insufWithPick);
   expect("render hardening: no Pick section for INSUFFICIENT_EVIDENCE", !iwp.includes("## Pick"),
     `Pick section rendered for INSUFFICIENT_EVIDENCE:\n${iwp}`);
-  expect("render hardening: INSUFFICIENT shows reason", iwp.includes("THIN_EVIDENCE"), `missing reason`);
+  expect("render hardening: INSUFFICIENT shows reason", iwp.includes(mdText("THIN_EVIDENCE")), `missing reason`);
 
   // MED-1: a RECOMMEND with a pick but no offers must surface the sourcing gap, not silently omit it.
   const noOffers = structuredClone(base);
@@ -740,7 +847,7 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
   rec.search_universe = r.search_universe;
   const report = renderReport(rec);
   expect("render p5: budgets_hit surfaced in report",
-    r.search_universe.budgets_hit.every((b) => report.includes(b)) && /Budgets hit:/.test(report),
+    r.search_universe.budgets_hit.every((b) => report.includes(mdText(b))) && /Budgets hit:/.test(report),
     `report budgets line missing some of ${JSON.stringify(r.search_universe.budgets_hit)}`);
   expect("render p5: unavailable tiers surfaced in report",
     r.search_universe.tiers_unavailable.every((t) => report.includes(t)),
@@ -954,7 +1061,7 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
           `manifest entry for '${name}' is missing or has no pick field`);
     } else {
       expect(`integration ${name}: insufficient outcome presents NO pick + shows the reason`,
-        !report.includes("## Pick — ") && report.includes(exp.reason_code),
+        !report.includes("## Pick — ") && report.includes(mdText(exp.reason_code)),
         `expected reason ${exp.reason_code} and no pick header`);
     }
   }
@@ -1055,6 +1162,11 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
     anchorResolves("/*\nexport function rankCandidates() {}\n*/\nconst x = 1;", "rankCandidates", true) === false,
     `a declaration buried in a block comment must not resolve a code anchor`);
   const triage = readFileSync(join(root, "docs/triage.md"), "utf8");
+  // The schema asks for a shortlist in each recommendation, so a light run writes an empty list.
+  expect("triage: a light run can have an empty shortlist", /^\|[^|]*\| light \|[^|]*the shortlist can be empty \(`\[\]`\)/m.test(triage),
+    `the row of the light depth does not say that the shortlist can be empty`);
+  expect("the classes of a safety test stand in one list", !readFileSync(join(root, "tools/decision.mjs"), "utf8").includes('"video_review"'),
+    `tools/decision.mjs has a list of its own`);
   expect("anchor: a real markdown heading resolves", anchorResolves(triage, "Depth decision", false) === true,
     `expected the '## Depth decision' heading to resolve`);
   expect("anchor: doc prose (no heading) does NOT resolve",
@@ -1127,7 +1239,27 @@ const expect = (name, cond, detail) => { checks++; if (!cond) failures.push(`${n
     const v = coverageViolations(c.input);
     if (c.expect_violation) expect(`coverage BITES: ${c.label}`, v.length>=1 && (!c.expect_match || v.join(" | ").includes(c.expect_match)), `got ${v.join(" | ")||"(none)"}`);
     else expect(`coverage PASSES: ${c.label}`, v.length===0, `got ${v.join(" | ")}`);
+    if (c.expect_count !== undefined) expect(`coverage COUNT: ${c.label}`, v.length===c.expect_count, `got ${v.join(" | ")}`);
+    if (c.expect_terms) expect(`coverage TERMS: ${c.label}`, JSON.stringify(requirementTerms(c.input.framed_requirements))===JSON.stringify(c.expect_terms), `got ${JSON.stringify(requirementTerms(c.input.framed_requirements))}`);
   }
+  // Each dash and hyphen of Unicode, and each sign that has one as its normal form, counts as "-" directly before a unit.
+  const all = Array.from({ length: 0x110000 }, (_, code) => (code >= 0xd800 && code < 0xe000 ? " " : String.fromCodePoint(code)));
+  const dashes = all.filter((sign) => /^[\p{Pd}\u00AD\u2212]$/u.test(sign.normalize("NFKC")));
+  const terms = (text) => requirementTerms({ must_haves: [text] }).join();
+  const wrong = (text, want) => dashes.filter((sign) => terms(text(sign)) !== want).map((sign) => "U+" + sign.codePointAt(0).toString(16));
+  expect("coverage dashes: found", dashes.length >= 25 && ["-", "\u2011", "\u00ad", "\u2212", "\u207b"].every((sign) => dashes.includes(sign)), `got ${dashes.length}`);
+  for (const [text, want] of [[(d) => `AMD 16${d}GB RAM`, "amd,ram"], [(d) => `under USD 300 ${d} GB`, ""], [(d) => `under 300${d}USD`, ""]])
+    expect(`coverage dashes: ${text("-")}`, wrong(text, want).length === 0, `wrong with ${wrong(text, want).join(" ")}`);
+  // A must-have that is typed as a query holds all its own terms.
+  const lost = cases.flatMap((c) => c.input.framed_requirements?.must_haves ?? []).filter((text) => coverageViolations({ triage: { depth: "light" },
+    framed_requirements: { must_haves: [text] }, search_universe: { angles_swept: ["roundup", "requirement"], queries_run: [text, "best of 2026"] } }).length);
+  expect("coverage: each must-have holds its own terms", lost.length === 0, `not ${lost.join(" | ")}`);
+  // A very long must-have does not hold up a check. With a time that grows with the square of the length it takes half a minute.
+  // It counts processor time, so other programs on the computer do not change the result.
+  const start = process.cpuUsage();
+  requirementTerms({ must_haves: ["ANC ".repeat(100000)] });
+  const used = process.cpuUsage(start), ms = Math.round((used.user + used.system) / 1000);
+  expect("coverage: a very long must-have", ms < 5000, `took ${ms} ms`);
   // real goldens must pass coverage
   for (const n of readdirSync(join(root,"evals/golden")).filter(f=>f.endsWith(".json")))
     expect(`coverage real golden ${n}`, coverageViolations(load(`evals/golden/${n}`)).length===0, `${n}: ${coverageViolations(load(`evals/golden/${n}`)).join(" | ")}`);
@@ -1167,50 +1299,47 @@ expect("store-index schema loads + is array", (()=>{const s=load("schemas/store-
 
   rmSync(dir,{recursive:true,force:true});
 
-  // --- FIX 3: recordRun validates the assembled index BEFORE any filesystem write (no orphans) ---
+  // --- A list that is no valid index never stops a save, and only reindex makes it again ---
   {
-    const d2 = mkdtempSync(join(tmpdir(),"discern-store-orphan-"));
-    // Pre-write a CORRUPT index so the assembled candidate index fails validation.
+    const d2 = mkdtempSync(join(tmpdir(),"discern-store-badindex-"));
     mkdirSync(join(d2,"runs"),{recursive:true});
     writeFileSync(join(d2,"index.json"), JSON.stringify([{ bad: true }]));
-    const before = readdirSync(join(d2,"runs"));
-    let threw3 = false;
-    try { recordRun(rec, { storeDir: d2, now: "2026-06-23T11:00:00.000Z" }); } catch { threw3 = true; }
-    expect("store: recordRun throws when assembled index invalid", threw3, "expected throw on corrupt existing index");
-    const after = readdirSync(join(d2,"runs"));
-    expect("store: recordRun writes NO orphan run artifacts on index-validation failure",
-      after.length === before.length, `orphan files created: before=${JSON.stringify(before)} after=${JSON.stringify(after)}`);
+    let saved = null;
+    try { saved = recordRun(rec, { storeDir: d2, now: "2026-06-23T11:00:00.000Z" }); } catch { /* reported below */ }
+    expect("store: recordRun saves the run although the existing index is invalid", !!saved && existsSync(join(d2,"runs",saved.id+".json")), "the run was not saved");
+    const listNow = () => JSON.parse(readFileSync(join(d2,"index.json"),"utf8"));
+    expect("store: recordRun does not change an invalid index", JSON.stringify(listNow()) === '[{"bad":true}]', `got ${JSON.stringify(listNow())}`);
+    expect("store: recordRun says that the index was damaged", !!saved?.messages.some((m) => /^Saved\. The list of runs was not updated \(damaged\)\. Run: /.test(m)), `got ${JSON.stringify(saved?.messages)}`);
+    rebuildIndex({ storeDir: d2 });
+    expect("store: rebuildIndex replaces an invalid index", listNow().length === 1 && listNow()[0].id === saved?.id, `got ${JSON.stringify(listNow())}`);
     rmSync(d2,{recursive:true,force:true});
   }
 
-  // --- FIX 5: rebuildIndex validates every run and throws on a malformed one (naming the file) ---
+  // --- rebuildIndex validates every run, names a malformed one, and indexes the others ---
   {
     const d3 = mkdtempSync(join(tmpdir(),"discern-store-rebuild-"));
     mkdirSync(join(d3,"runs"),{recursive:true});
     // One valid golden run, one malformed run missing required rec fields.
     writeFileSync(join(d3,"runs","20260623T120000Z-good.json"), JSON.stringify(rec,null,2));
     writeFileSync(join(d3,"runs","zzz.json"), JSON.stringify({ outcome: "RECOMMEND" }));
-    let err5 = null;
-    try { rebuildIndex({ storeDir: d3 }); } catch (e) { err5 = e; }
-    expect("store: rebuildIndex throws on a malformed run", err5 !== null, "expected throw on malformed run json");
-    expect("store: rebuildIndex error names the offending file", !!err5 && /zzz\.json/.test(err5.message),
-      `error did not name bad file: ${err5 && err5.message}`);
+    const got = rebuildIndex({ storeDir: d3 });
+    expect("store: rebuildIndex indexes the good run beside a malformed one", got.count === 1, `count=${got.count}`);
+    expect("store: rebuildIndex names the malformed file and the reason", got.problems.length === 1 && got.problems[0].file === "runs/zzz.json" && /schema/.test(got.problems[0].reason),
+      `got ${JSON.stringify(got.problems)}`);
+    expect("store: rebuildIndex never lists a malformed run", JSON.parse(readFileSync(join(d3,"index.json"),"utf8")).every((r) => r.id !== "zzz"), "the malformed run is in the list");
     rmSync(d3,{recursive:true,force:true});
   }
 
-  // --- Re-review FIX B: rebuildIndex names the file on a JSON *parse* error too ---
-  // A syntactically broken run (truncated/corrupt) must throw an error that names
-  // the offending file — not a bare "Unexpected token" with no context.
+  // --- rebuildIndex names the file on a JSON *parse* error too ---
   {
     const d4 = mkdtempSync(join(tmpdir(),"discern-store-badjson-"));
     mkdirSync(join(d4,"runs"),{recursive:true});
     writeFileSync(join(d4,"runs","20260623T130000Z-good.json"), JSON.stringify(rec,null,2));
     writeFileSync(join(d4,"runs","bad.json"), "{ not json"); // syntactically invalid
-    let errB = null;
-    try { rebuildIndex({ storeDir: d4 }); } catch (e) { errB = e; }
-    expect("store: rebuildIndex throws on a syntactically invalid run", errB !== null, "expected throw on invalid JSON");
-    expect("store: rebuildIndex JSON-parse error names the offending file", !!errB && /bad\.json/.test(errB.message),
-      `error did not name bad file: ${errB && errB.message}`);
+    const got = rebuildIndex({ storeDir: d4 });
+    expect("store: rebuildIndex indexes the good run beside a file that is not JSON", got.count === 1, `count=${got.count}`);
+    expect("store: rebuildIndex names the file that is not JSON", got.problems.length === 1 && got.problems[0].file === "runs/bad.json" && /not valid JSON/.test(got.problems[0].reason),
+      `got ${JSON.stringify(got.problems)}`);
     rmSync(d4,{recursive:true,force:true});
   }
 }
@@ -1292,30 +1421,25 @@ expect("store-index schema loads + is array", (()=>{const s=load("schemas/store-
     // reindex also (re)renders the .md from source, so a render.mjs change propagates on reindex.
     const d2md = join(d2,"runs",rid+".md");
     expect("store: rebuildIndex (re)renders the .md report", existsSync(d2md), `missing ${d2md}`);
-    expect("store: reindexed .md matches renderReport(rec)", readFileSync(d2md,"utf8") === renderReport(rec)+"\n", `reindexed .md drifted from renderReport`);
+    expect("store: reindexed .md matches renderReport(rec)", readFileSync(d2md,"utf8") === renderReport(rec, { version: "0.2.0", id: rid, saved: true, store: d2 })+"\n", `reindexed .md drifted from renderReport`);
     rmSync(d2,{recursive:true,force:true});
   }
 
-  // Fail-closed: a malformed comparison is REFUSED and leaves NO artifacts (like the rec/index guards).
+  // A malformed comparison is never written, and it never stops the run: the comparison is only derived.
   {
-    const d3 = mkdtempSync(join(tmpdir(),"discern-compare-failclosed-"));
-    let threwRec = false;
-    try { recordRun(rec, { storeDir: d3, now: "2026-07-03T12:00:00.000Z", makeComparison: () => ({ bogus: true }) }); }
-    catch { threwRec = true; }
-    expect("store/compare: recordRun refuses an invalid comparison", threwRec, "expected throw on invalid comparison");
-    const leaked = existsSync(join(d3,"runs")) ? readdirSync(join(d3,"runs")) : [];
-    expect("store/compare: recordRun writes NO artifacts on an invalid comparison",
-      leaked.length === 0 && !existsSync(join(d3,"index.json")), `artifacts leaked: ${JSON.stringify(leaked)}`);
-
-    // rebuildIndex is equally fail-closed on an invalid comparison.
-    mkdirSync(join(d3,"runs"),{recursive:true});
-    writeFileSync(join(d3,"runs","20260703T130000Z-x.json"), JSON.stringify(rec,null,2)+"\n");
-    let threwReidx = false;
-    try { rebuildIndex({ storeDir: d3, makeComparison: () => ({ bogus: true }) }); } catch { threwReidx = true; }
-    expect("store/compare: rebuildIndex refuses an invalid comparison", threwReidx, "expected throw on invalid comparison");
-    expect("store/compare: rebuildIndex writes no index/sidecar on an invalid comparison",
-      !existsSync(join(d3,"index.json")) && !existsSync(join(d3,"runs","20260703T130000Z-x.compare.json")),
-      "artifacts leaked on a failed reindex");
+    const d3 = mkdtempSync(join(tmpdir(),"discern-compare-malformed-"));
+    const bogus = () => ({ bogus: true });
+    const { id, messages } = recordRun(rec, { storeDir: d3, now: "2026-07-03T12:00:00.000Z", makeComparison: bogus });
+    const files = readdirSync(join(d3,"runs")).sort();
+    expect("store/compare: recordRun saves the run and writes no invalid comparison",
+      JSON.stringify(files) === JSON.stringify([id+".features.compare.json", id+".html", id+".json", id+".md", "checks"]), `files: ${JSON.stringify(files)}`);
+    expect("store/compare: recordRun says why there is no comparison", messages.some((m) => /^No comparison was made/.test(m)), `got ${JSON.stringify(messages)}`);
+    const got = rebuildIndex({ storeDir: d3, makeComparison: bogus });
+    expect("store/compare: rebuildIndex keeps the run and writes no invalid comparison",
+      got.count === 1 && !existsSync(join(d3,"runs",id+".compare.json")), `count=${got.count}`);
+    expect("store/compare: rebuildIndex reports the fault as a problem and names its place",
+      got.problems.length === 1 && got.problems[0].listed && /^its comparison was not made, because the result does not fit its schema: \/ must /.test(got.problems[0].reason), `got ${JSON.stringify(got.problems)}`);
+    expect("store/compare: the row has no compare field without a file", !("compare" in JSON.parse(readFileSync(join(d3,"index.json"),"utf8"))[0]), "the row names a file that is not there");
     rmSync(d3,{recursive:true,force:true});
   }
 
@@ -1332,7 +1456,10 @@ expect("store-index schema loads + is array", (()=>{const s=load("schemas/store-
 
 // --- Phase 1 (v2.1): in-run candidate comparison model (design 2026-07-03 §4/§7) ------------------
 {
-  const { buildComparison, cleanScore } = await import("./compare.mjs");
+  const { buildComparison: comparisonOf, cleanScore } = await import("./compare.mjs");
+  const { evaluate } = await import("./rules.mjs");
+  // The comparison reads the result of the rules, so each record is evaluated first, like in a save.
+  const buildComparison = (rec) => comparisonOf(evaluate(rec, { version: "0.3.0" }));
   const { default: Ajv2020c } = await import("ajv/dist/2020.js");
   const { default: addFormatsC } = await import("ajv-formats");
   const ajvC = new Ajv2020c({ allErrors: true, strict: false }); addFormatsC(ajvC);
@@ -1350,10 +1477,10 @@ expect("store-index schema loads + is array", (()=>{const s=load("schemas/store-
   expect("compare: dealbreaker -> disqualified", byProduct["Poly-Blend Oxford"]?.status === "disqualified",
     `got ${byProduct["Poly-Blend Oxford"]?.status}`);
 
-  // Disqualified item: reason = its CE detail, a non-null rule, excluded from radar, null norm + clean.
+  // Disqualified item: reason = the text of its removal in the view, a non-null rule, excluded from radar, null norm + clean.
   const poly = byProduct["Poly-Blend Oxford"];
-  const polyCeDetail = clothing.shortlist.find((s) => s.product === "Poly-Blend Oxford").counterevidence[0].detail;
-  expect("compare: disqualified reason is the CE detail", poly?.disqualified_reason === polyCeDetail,
+  const polyRemoval = evaluate(clothing, { version: "0.3.0" }).view.removed.find((one) => one.shown === "Poly-Blend Oxford");
+  expect("compare: disqualified reason is the text of the removal", !!polyRemoval && poly?.disqualified_reason === polyRemoval.text,
     `reason=${poly?.disqualified_reason}`);
   expect("compare: dealbreaker_rule non-null for disqualified", typeof poly?.dealbreaker_rule === "string" && poly.dealbreaker_rule.length > 0,
     `rule=${poly?.dealbreaker_rule}`);
@@ -1377,12 +1504,12 @@ expect("store-index schema loads + is array", (()=>{const s=load("schemas/store-
   expect("compare: evidence is mean claim_confidence", byProduct["Organic Cotton Oxford"]?.scores.evidence === 0.75,
     `got ${byProduct["Organic Cotton Oxford"]?.scores.evidence}`);
 
-  // Consensus: raw preserved; norm over the ELIGIBLE set (eligible raws 2 cotton / 1 linen; poly disq excluded).
-  expect("compare: consensus_raw preserved", byProduct["Organic Cotton Oxford"]?.scores.consensus_raw === 2,
+  // Consensus: the count of the view, and not the typed 2; norm over the ELIGIBLE set (cotton 1 / linen 1; poly disq excluded).
+  expect("compare: consensus_raw is the shown source count", byProduct["Organic Cotton Oxford"]?.scores.consensus_raw === 1,
     `got ${byProduct["Organic Cotton Oxford"]?.scores.consensus_raw}`);
   expect("compare: consensus_norm pick = 1.0 (eligible max)", byProduct["Organic Cotton Oxford"]?.scores.consensus_norm === 1,
     `got ${byProduct["Organic Cotton Oxford"]?.scores.consensus_norm}`);
-  expect("compare: consensus_norm runner = 0.5 (eligible max)", byProduct["Linen Camp Shirt"]?.scores.consensus_norm === 0.5,
+  expect("compare: consensus_norm runner = 1.0 (as many as the eligible max)", byProduct["Linen Camp Shirt"]?.scores.consensus_norm === 1,
     `got ${byProduct["Linen Camp Shirt"]?.scores.consensus_norm}`);
 
   // Counts arithmetic.
@@ -1429,27 +1556,36 @@ expect("store-index schema loads + is array", (()=>{const s=load("schemas/store-
   const eBy = Object.fromEntries(ecmp.items.map((it) => [it.product, it]));
   expect("compare: pick clean reflects defect penalty (0.75)", eBy["Sony WH-1000XM5"]?.scores.clean === 0.75,
     `got ${eBy["Sony WH-1000XM5"]?.scores.clean}`);
-  expect("compare: no-counterevidence item clean 1.0", eBy["Bose QuietComfort Ultra"]?.scores.clean === 1,
+  // Nobody recorded a look for counterevidence: that is not the same as a look that found nothing.
+  expect("compare: item without a counterevidence list has clean null", eBy["Bose QuietComfort Ultra"]?.scores.clean === null,
     `got ${eBy["Bose QuietComfort Ultra"]?.scores.clean}`);
+  const looked = JSON.parse(JSON.stringify(electronics));
+  looked.shortlist.find((s) => s.product === "Bose QuietComfort Ultra").counterevidence = [];
+  const lookedClean = buildComparison(looked).items.find((it) => it.product === "Bose QuietComfort Ultra").scores.clean;
+  expect("compare: item with an empty counterevidence list has clean 1.0", lookedClean === 1, `got ${lookedClean}`);
   expect("compare: evidence = mean of two claim_confidences",
     Math.abs((eBy["Sony WH-1000XM5"]?.scores.evidence ?? 0) - (0.85 + 0.70) / 2) < 1e-9,
     `got ${eBy["Sony WH-1000XM5"]?.scores.evidence}`);
 
   // Crafted: a not-shortlisted candidate -> fundamentals null + status not_shortlisted; and a disqualified
   // item with the HIGHEST recurrence must be excluded from the normalization max (eligible-only scope).
+  const pagesOf = (letter, count) => Array.from({ length: count }, (_, i) => `https://lab-${letter}${i}.example/review`);
+  const claimsOf = (letter, count) => pagesOf(letter, count).map((url, i) => ({
+    claim: `claim ${letter}${i}`, source_cluster_id: letter + i, provenance: { url, owner: `Lab ${letter}${i}`, access_tier: "fetch", source_class: "professional_review" },
+    independence_flag: true, affiliate_or_sponsored_flag: false, claim_confidence: 0.6 }));
   const crafted = {
     beneficiary: { type: "self" },
     framed_requirements: { need: "widget", dealbreakers: ["banned material"] },
     triage: { stakes: "low", reversibility: "easy", commoditization: "mixed", depth: "standard", safety_relevant: false },
     candidates: [
       { product: "PickW", maker: "M1", durable_ids: { model_no: "P1" },
-        evidence: [{ claim: "good", source_cluster_id: "a", provenance: { url: "https://e/1", owner: "O1", access_tier: "fetch", source_class: "professional_review" }, independence_flag: true, affiliate_or_sponsored_flag: false, claim_confidence: 0.8 }],
+        evidence: claimsOf("a", 2),
         recurrence_over_clusters: 2 },
       { product: "BannedW", maker: "M2", durable_ids: { model_no: "P2" },
-        evidence: [{ claim: "banned", source_cluster_id: "b", provenance: { url: "https://e/2", owner: "O2", access_tier: "fetch", source_class: "professional_review" }, independence_flag: true, affiliate_or_sponsored_flag: false, claim_confidence: 0.6 }],
+        evidence: claimsOf("b", 3),
         recurrence_over_clusters: 9 },
       { product: "UnlistedW", maker: "M3", durable_ids: { model_no: "P3" },
-        evidence: [{ claim: "unlisted", source_cluster_id: "c", provenance: { url: "https://e/3", owner: "O3", access_tier: "fetch", source_class: "professional_review" }, independence_flag: true, affiliate_or_sponsored_flag: false, claim_confidence: 0.5 }],
+        evidence: claimsOf("c", 1),
         recurrence_over_clusters: 1 },
     ],
     shortlist: [
@@ -1458,7 +1594,7 @@ expect("store-index schema loads + is array", (()=>{const s=load("schemas/store-
         counterevidence: [{ kind: "dealbreaker", detail: "Contains banned material", source: "framed_requirements.dealbreakers" }] },
     ],
     pick: { product: "PickW", maker: "M1" }, runners_up: [],
-    search_universe: { queries_run: ["widget"], sources_hit: [], sources_failed_or_blocked: [], tiers_unavailable: [], budgets_hit: [], fetches_used: 1, angles_swept: ["roundup"] },
+    search_universe: { queries_run: ["widget"], sources_hit: [...pagesOf("a", 2), ...pagesOf("b", 3), ...pagesOf("c", 1)], sources_failed_or_blocked: [], tiers_unavailable: [], budgets_hit: [], fetches_used: 1, angles_swept: ["roundup"] },
     outcome: "RECOMMEND", reason_code: "NONE", confidence_overall: 0.7, rationale: "PickW.", value_assessment: { summary: "ok" },
   };
   const cc = buildComparison(crafted);
@@ -1469,23 +1605,23 @@ expect("store-index schema loads + is array", (()=>{const s=load("schemas/store-
     `got ${ccBy["UnlistedW"]?.scores.fundamentals}`);
   expect("compare: not-shortlisted -> clean null (no counterevidence data)", ccBy["UnlistedW"]?.scores.clean === null,
     `got ${ccBy["UnlistedW"]?.scores.clean}`);
-  // Eligible-only max = max(PickW 2, UnlistedW 1) = 2 (BannedW disq raw 9 excluded).
+  // Eligible-only max = max(PickW 2, UnlistedW 1) = 2 (BannedW disq raw 3 excluded).
   expect("compare: normalization excludes disqualified from max (pick norm 1.0)", ccBy["PickW"]?.scores.consensus_norm === 1,
     `got ${ccBy["PickW"]?.scores.consensus_norm}`);
-  expect("compare: eligible max is 2 not 9 (unlisted norm 0.5)", ccBy["UnlistedW"]?.scores.consensus_norm === 0.5,
+  expect("compare: eligible max is 2 not 3 (unlisted norm 0.5)", ccBy["UnlistedW"]?.scores.consensus_norm === 0.5,
     `got ${ccBy["UnlistedW"]?.scores.consensus_norm}`);
   // A not-shortlisted item can still be a radar rival only if it has a fundamentals score — here it does not.
   expect("compare: not-shortlisted item not chosen as radar rival", !cc.radar_default.series.includes("UnlistedW"),
     `series=${JSON.stringify(cc.radar_default.series)}`);
 
-  // Shared-predicate parity (design §13): the products the prose grid marks "DISQUALIFIED — dealbreaker"
-  // are exactly the compare items with status "disqualified" — grid, engine, and tableau in lockstep.
-  const gridReport = renderReport(clothing);
-  const gridLines = gridReport.split("\n");
+  // Shared-predicate parity (design §13): the products in the report's list of removed products
+  // are exactly the compare items with status "disqualified" — report, engine, and tableau in lockstep.
+  const removedLines = partOf(renderReport(clothing), "Removed products").split("\n");
   const cmpDisq = cmp.items.filter((it) => it.status === "disqualified").map((it) => it.product);
   const gridDisqProducts = clothing.candidates.map((c) => c.product)
-    .filter((p) => gridLines.some((l) => l.includes(p) && l.includes("DISQUALIFIED — dealbreaker")));
-  expect("compare/grid parity: identical disqualified set",
+    .filter((p) => removedLines.some((l) => l.startsWith(`- "${p}" by `)));
+  expect("compare/report parity: the number of removed products", removedLines.length === cmpDisq.length, `${removedLines.length} lines, ${cmpDisq.length} items`);
+  expect("compare/report parity: identical disqualified set",
     JSON.stringify([...cmpDisq].sort()) === JSON.stringify([...gridDisqProducts].sort()),
     `compare=${JSON.stringify(cmpDisq)} grid=${JSON.stringify(gridDisqProducts)}`);
 
@@ -1502,7 +1638,7 @@ expect("store-index schema loads + is array", (()=>{const s=load("schemas/store-
   expect("compare: degenerate fabricates no pick", !!scmp && !scmp.items.some((it) => it.status === "pick"),
     `a pick status was fabricated`);
 
-  // Fail-closed on non-unique product display names (Codex review, high): the join keys on `product`
+  // Fail-closed on non-unique product display names (Codex review, high): the viewer finds a row by its name,
   // and a shortlist item has no maker to disambiguate, so a duplicate would mis-attribute scores or
   // emit two picks. buildComparison must REFUSE rather than launder an ambiguous comparison.
   const dupCandidate = {
@@ -1517,10 +1653,9 @@ expect("store-index schema loads + is array", (()=>{const s=load("schemas/store-
     "buildComparison did not throw on two candidates sharing a product name");
 
   const dupShortlist = { ...crafted, shortlist: [crafted.shortlist[0], { ...crafted.shortlist[0] }] };
-  let dupShortThrew = false;
-  try { buildComparison(dupShortlist); } catch { dupShortThrew = true; }
-  expect("compare: fail-closed on duplicate shortlist product", dupShortThrew,
-    "buildComparison did not throw on two shortlist items sharing a product name");
+  const dupItems = buildComparison(dupShortlist).items.map((it) => it.product);
+  expect("compare: two shortlist entries of one product are one row", new Set(dupItems).size === crafted.candidates.length && dupItems.length === crafted.candidates.length,
+    `rows: ${JSON.stringify(dupItems)}`);
 
   // Fail-closed on dangling cross-references (Codex review, high): a shortlist/pick/runner-up
   // product that does not resolve to a candidate would drop the recorded pick or mislabel rows.

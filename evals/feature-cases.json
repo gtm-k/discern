@@ -1,0 +1,466 @@
+{
+  "format": 1,
+  "about": "Levels, tags and sentences of the feature comparison. levels: a small record and what levelsOf gives for it. A claim has the features that it is about, its page, and how the page was read (opened, if nothing is said). against: the cells of two products and the sentences that compare them.",
+  "levels": [
+    { "name": "tag 2+: two opened independent pages of two sources",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":5}],"claims":[{"about":["sound"],"page":"https://site-a.example/1"},{"about":["sound"],"page":"https://site-b.example/2"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["5 great [2+]"]}} },
+    { "name": "tag 1: one opened independent page",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":5}],"claims":[{"about":["sound"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["5 great [1]"]}} },
+    { "name": "tag paid: an opened paid page only",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1","paid":true}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [paid]"]}} },
+    { "name": "tag maker: an opened page of the maker only",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1","class":"manufacturer_spec"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [maker]"]}} },
+    { "name": "tag search: only a page that was seen in a search result",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1","state":"search"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [search]"]}} },
+    { "name": "no tag: two opened pages about sound say nothing about battery",
+      "features": ["sound","battery"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4},{"feature":"battery","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1"},{"about":["sound"],"page":"https://site-b.example/2"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [2+]","? no source"]}} },
+    { "name": "the same page two times is one source",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1"},{"about":["sound"],"page":"http://www.site-a.example/1/?utm_source=x#top"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [1]"]}} },
+    { "name": "two pages of one owner are one source",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1","owner":"Lab One"},{"about":["sound"],"page":"https://site-b.example/2","owner":"lab one"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [1]"]}} },
+    { "name": "two pages of one site are one source",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1"},{"about":["sound"],"page":"https://site-a.example/other"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [1]"]}} },
+    { "name": "a failed page adds nothing",
+      "features": ["sound","battery"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4},{"feature":"battery","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1"},{"about":["sound"],"page":"https://site-b.example/2","state":"failed"},{"about":["battery"],"page":"https://site-c.example/3","state":"failed"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [1]","? no source"]}} },
+    { "name": "a page that is not in the list of pages adds nothing",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1","state":"unlisted"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["? no source"]}} },
+    { "name": "a claim about another product adds nothing",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-b.example/2"},{"about":["sound"],"page":"https://site-c.example/3"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [1]"],"Birch Hush":["4 good [2+]"]}} },
+    { "name": "an opened page that does not name the feature opens nothing for the page of its owner that does",
+      "features": ["sound","battery"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4},{"feature":"battery","level":4}],"claims":[{"about":["battery"],"page":"https://site-a.example/1","owner":"Lab One"},{"about":["sound"],"page":"https://site-b.example/2","owner":"Lab One","state":"search"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [search]","4 good [1]"]}} },
+    { "name": "two pages are one source also if only a third page joins them, and that page does not name the feature",
+      "features": ["sound","battery"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4},{"feature":"battery","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1","owner":"Lab One"},{"about":["battery"],"page":"https://site-b.example/2","owner":"Lab One","cluster":"c1"},{"about":["sound"],"page":"https://site-c.example/3","owner":"Lab Two","cluster":"c1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [1]","4 good [1]"]}} },
+    { "name": "two videos of two authors on one platform are two sources",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://video.example/1","owner":"Ann","class":"video_review"},{"about":["sound"],"page":"https://video.example/2","owner":"Bob","class":"video_review"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [2+]"]}} },
+    { "name": "one independent and one paid source are 1",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-b.example/2","paid":true},{"about":["sound"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [1]"]}} },
+    { "name": "two pages of the maker are maker",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1","class":"manufacturer_spec"},{"about":["sound"],"page":"https://site-b.example/2","class":"manufacturer_spec"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [maker]"]}} },
+    { "name": "a paid page comes before a page of the maker",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1","class":"manufacturer_spec"},{"about":["sound"],"page":"https://site-b.example/2","paid":true}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [paid]"]}} },
+    { "name": "one opened source and one from a search are 1",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1","state":"search"},{"about":["sound"],"page":"https://site-b.example/2"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [1]"]}} },
+    { "name": "an opened page of the maker beside an independent one from a search is maker",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1","state":"search"},{"about":["sound"],"page":"https://site-b.example/2","class":"manufacturer_spec"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [maker]"]}} },
+    { "name": "the words for an answer that is not known, also with opened pages",
+      "features": ["f1","f2","f3","f4","f5","f6"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","unknown_reason":"not_found"},{"feature":"f2","unknown_reason":"blocked"},{"feature":"f3","unknown_reason":"conflict"},{"feature":"f4","unknown_reason":"not_checked"},{"feature":"f5"}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f1","f2"],"page":"https://site-b.example/2"},{"about":["f3","f4"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-b.example/2"},{"about":["f5","f6"],"page":"https://site-a.example/1"},{"about":["f5","f6"],"page":"https://site-b.example/2"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["? not found","? page blocked","? sources differ","? not looked up","? not looked up","? not looked up"]}} },
+    { "name": "a level counts if a reason stands beside it",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":2,"unknown_reason":"not_found"}],"claims":[{"about":["sound"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["2 weak [1]"]},"notes":[["\"Alder Quiet 5\" has both a level and a reason for no level on \"sound\". The level counts.","Keep level or unknown_reason, not both."]]} },
+    { "name": "the first of two entries for one feature counts",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":2},{"feature":"Sound","level":5}],"claims":[{"about":["sound"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["2 weak [1]"]},"notes":[["\"Alder Quiet 5\" has the feature \"Sound\" more than one time. The first entry counts.","Keep one entry."]]} },
+    { "name": "three entries for one feature give one note",
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":2},{"feature":"Sound","level":5},{"feature":"SOUND","level":4}],"claims":[{"about":["sound"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["2 weak [1]"]},"notes":[["\"Alder Quiet 5\" has the feature \"Sound\" more than one time. The first entry counts.","Keep one entry."]]} },
+    { "name": "each level from 0 to 5",
+      "features": ["f1","f2","f3","f4","f5","f6"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":0},{"feature":"f2","level":1},{"feature":"f3","level":2},{"feature":"f4","level":3},{"feature":"f5","level":4},{"feature":"f6","level":5}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"},{"about":["f5","f6"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["0 none [1]","1 poor [1]","2 weak [1]","3 meets [1]","4 good [1]","5 great [1]"]},"bars":{"Alder Quiet 5":[0,4,8,12,16,20]}} },
+    { "name": "three steps",
+      "steps": 3,
+      "features": ["f1","f2","f3","f4","f5","f6"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":0},{"feature":"f2","level":1},{"feature":"f3","level":2},{"feature":"f4","level":3},{"feature":"f5","level":4},{"feature":"f6","level":5}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"},{"about":["f5","f6"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["0 below [1]","1 below [1]","2 below [1]","3 meets [1]","4 above [1]","5 above [1]"]},"bars":{"Alder Quiet 5":[6,6,6,12,20,20]}} },
+    { "name": "a 5 without an opened independent page shows as 4",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":5},{"feature":"f2","level":5},{"feature":"f3","level":5},{"feature":"f4","level":5}],"claims":[{"about":["f1"],"page":"https://site-a.example/1","paid":true},{"about":["f2"],"page":"https://site-b.example/2","class":"manufacturer_spec"},{"about":["f3"],"page":"https://site-c.example/3","state":"search"},{"about":["f4"],"page":"https://site-d.example/4"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [paid]","4 good [maker]","4 good [search]","5 great [1]"]},"bars":{"Alder Quiet 5":[16,16,16,20]},"stated_5":{"Alder Quiet 5":[true,true,true,false]}} },
+    { "name": "a 5 without an opened independent page shows as 4, also with three steps",
+      "steps": 3,
+      "features": ["sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":5}],"claims":[{"about":["sound"],"page":"https://site-a.example/1","state":"search"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 above [search]"]},"bars":{"Alder Quiet 5":[20]}} },
+    { "name": "names that differ only in small and large letters are one feature",
+      "features": ["Noise Cancelling"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"NOISE CANCELLING","level":4}],"claims":[{"about":["noise cancelling"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [1]"]},"list":{"count":1,"twice":[]},"notes":[]} },
+    { "name": "names that differ in an accent are two features",
+      "features": ["café","cafe"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"café","level":4},{"feature":"cafe","level":3}],"claims":[{"about":["café"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["4 good [1]","? no source"]},"list":{"count":2,"twice":[]}} },
+    { "name": "a name of only hidden signs or trade marks equals no other name, so it gives no level and no source to another one",
+      "features": ["™","®","sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"\u200b","level":4},{"feature":"sound","level":3},{"feature":"©","level":2}],"claims":[{"about":["©","sound"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["? not looked up","? not looked up","3 meets [1]"]},"list":{"count":3,"twice":[]},"notes":[["\"Alder Quiet 5\", claim 1 names the feature \"©\". It is not in the feature list.","If a name of the list fits, use exactly that name."],["\"Alder Quiet 5\" has a level for \"\". It is not in the feature list.","If a name of the list fits, use exactly that name."],["\"Alder Quiet 5\" has a level for \"©\". It is not in the feature list.","If a name of the list fits, use exactly that name."]]} },
+    { "name": "of two equal names only the first one gets a level, and it is no third feature for a better rival",
+      "features": ["sound","battery","Sound"],
+      "shortlist": ["Alder Quiet 5","Birch Hush"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"sound","level":3},{"feature":"battery","level":3}],"claims":[{"about":["sound","battery"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"sound","level":4},{"feature":"battery","level":4}],"claims":[{"about":["sound","battery"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["3 meets [1]","3 meets [1]"],"Birch Hush":["4 good [1]","4 good [1]"]},"list":{"count":2,"twice":["sound"]},"better":[]} },
+    { "name": "six names and one that was added: each of the seven has a level",
+      "features": ["f1","f2","f3","f4","f5","f6","f7"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f7","level":4}],"claims":[{"about":["f1","f7"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Alder Quiet 5":["3 meets [1]","? not looked up","? not looked up","? not looked up","? not looked up","? not looked up","4 good [1]"]},"list":{"count":7,"twice":[]}} },
+    { "name": "a name that stands three times is named one time",
+      "features": ["sound","SOUND","sound"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[],"claims":[]}
+      ],
+      "want": {"list":{"count":1,"twice":["sound"]},"cells":{"Alder Quiet 5":["? not looked up"]}} },
+    { "name": "a rival that is higher on one and lower on none is better",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":3},{"feature":"f2","level":4},{"feature":"f3","level":3},{"feature":"f4","level":5}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"better":[["Birch Hush",["f2","f4"]]]} },
+    { "name": "a rival that is higher on two and lower on one is not better",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":4},{"feature":"f2","level":4},{"feature":"f3","level":2},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"better":[]} },
+    { "name": "an equal rival is not better",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"better":[]} },
+    { "name": "three shared features are enough",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","unknown_reason":"not_found"}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":4},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":5}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"better":[["Birch Hush",["f1"]]]} },
+    { "name": "two shared features are not enough",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","unknown_reason":"not_found"},{"feature":"f4","unknown_reason":"not_found"}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":5},{"feature":"f2","level":5},{"feature":"f3","level":5},{"feature":"f4","level":5}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"better":[]} },
+    { "name": "an answer of the rival that is not known is not lower",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":4},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","unknown_reason":"not_found"}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"better":[["Birch Hush",["f1"]]]} },
+    { "name": "an answer of the rival that is not known is not higher than a 0",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":0}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","unknown_reason":"not_found"}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"better":[]} },
+    { "name": "an answer of the pick that is not known is not lower than a level",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","unknown_reason":"not_found"}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":5}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"better":[]} },
+    { "name": "a level 0 of the rival is lower, and no answer that is not known",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":1}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":4},{"feature":"f2","level":4},{"feature":"f3","level":4},{"feature":"f4","level":0}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"better":[]} },
+    { "name": "with three steps a 5 and a 4 are one level",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":4},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":0}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":5},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":2}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"better":[]},
+      "steps": 3 },
+    { "name": "a typed 5 that shows as 4 is not higher than a 4",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":4},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":5},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1"],"page":"https://site-b.example/2","state":"search"},{"about":["f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"cells":{"Birch Hush":["4 good [search]","3 meets [1]","3 meets [1]","3 meets [1]"]},"better":[]} },
+    { "name": "better rivals stand in the order of the scores, and only an eligible product is one",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":4},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Cedar Calm","levels":[{"feature":"f1","level":3},{"feature":"f2","level":4},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Elm One","levels":[{"feature":"f1","level":5},{"feature":"f2","level":5},{"feature":"f3","level":5},{"feature":"f4","level":5}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "order": ["Cedar Calm","Alder Quiet 5","Birch Hush"],
+      "removed": ["Elm One"],
+      "want": {"better":[["Cedar Calm",["f2"]],["Birch Hush",["f1"]]],"compared":["Alder Quiet 5","Cedar Calm","Birch Hush"]} },
+    { "name": "better rivals keep the order of the scores if the runners-up have another one, and a runner-up that is not eligible is none",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":4},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Cedar Calm","levels":[{"feature":"f1","level":3},{"feature":"f2","level":4},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Elm One","levels":[{"feature":"f1","level":5},{"feature":"f2","level":5},{"feature":"f3","level":5},{"feature":"f4","level":5}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "order": ["Alder Quiet 5","Birch Hush","Cedar Calm"],
+      "runners_up": ["Elm One","Cedar Calm"],
+      "want": {"better":[["Birch Hush",["f1"]],["Cedar Calm",["f2"]]],"compared":["Alder Quiet 5","Elm One","Cedar Calm","Birch Hush"]} },
+    { "name": "without a pick there is no better rival",
+      "features": ["f1","f2","f3","f4"],
+      "pick": null,
+      "finalists": ["Alder Quiet 5","Birch Hush"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":4},{"feature":"f2","level":4},{"feature":"f3","level":4},{"feature":"f4","level":4}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"better":[],"compared":["Alder Quiet 5","Birch Hush"]} },
+    { "name": "runners-up keep their own order, and equal products behind them have the order of the shortlist",
+      "features": ["f1"],
+      "products": [
+        {"name":"Alder","levels":[],"claims":[]},
+        {"name":"Birch","levels":[],"claims":[]},
+        {"name":"Cedar","levels":[],"claims":[]},
+        {"name":"Dogwood","levels":[],"claims":[]},
+        {"name":"Elm","levels":[],"claims":[]}
+      ],
+      "shortlist": ["Birch","Cedar","Alder","Elm","Dogwood"],
+      "order": ["Birch","Cedar","Alder","Elm","Dogwood"],
+      "pick": "Alder",
+      "runners_up": ["Cedar","Birch"],
+      "want": {"compared":["Alder","Cedar","Birch","Elm","Dogwood"]} },
+    { "name": "tied products have the order of the shortlist, and each product stands one time",
+      "features": ["f1"],
+      "products": [
+        {"name":"Alder","levels":[],"claims":[]},
+        {"name":"Birch","levels":[],"claims":[]},
+        {"name":"Cedar","levels":[],"claims":[]}
+      ],
+      "shortlist": ["Cedar","Alder","Birch"],
+      "order": ["Cedar","Alder","Birch"],
+      "pick": null,
+      "finalists": ["Cedar","Alder"],
+      "runners_up": ["Birch","Alder"],
+      "want": {"compared":["Cedar","Alder","Birch"]} },
+    { "name": "a removed pick has levels and is not compared",
+      "features": ["f1","f2","f3","f4"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"f1","level":3},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch Hush","levels":[{"feature":"f1","level":4},{"feature":"f2","level":3},{"feature":"f3","level":3},{"feature":"f4","level":3}],"claims":[{"about":["f1","f2"],"page":"https://site-a.example/1"},{"about":["f3","f4"],"page":"https://site-a.example/1"}]}
+      ],
+      "order": ["Birch Hush"],
+      "removed": ["Alder Quiet 5"],
+      "runners_up": ["Birch Hush"],
+      "want": {"cells":{"Alder Quiet 5":["3 meets [1]","3 meets [1]","3 meets [1]","3 meets [1]"]},"compared":["Birch Hush"],"better":[["Birch Hush",["f1"]]]} },
+    { "name": "a runner-up that points to no product gives no column",
+      "features": ["f1"],
+      "products": [
+        {"name":"Alder","levels":[],"claims":[]},
+        {"name":"Birch","levels":[],"claims":[]}
+      ],
+      "runners_up": ["Nobody","Birch"],
+      "want": {"compared":["Alder","Birch"]} },
+    { "name": "note: a claim names an unknown feature",
+      "features": ["noise"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"noise","level":4}],"claims":[{"about":["noise"],"page":"https://site-a.example/1"},{"about":["noise","sound"],"page":"https://site-b.example/2"}]}
+      ],
+      "want": {"notes":[["\"Alder Quiet 5\", claim 2 names the feature \"sound\". It is not in the feature list.","If a name of the list fits, use exactly that name."]]} },
+    { "name": "note: an entry with a level names an unknown feature, an entry with no level gets none",
+      "features": ["noise"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"noise","level":4},{"feature":"sound","level":3},{"feature":"weight"},{"feature":"comfort","unknown_reason":"not_found"}],"claims":[{"about":["noise"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"notes":[["\"Alder Quiet 5\" has a level for \"sound\". It is not in the feature list.","If a name of the list fits, use exactly that name."]]} },
+    { "name": "notes: first the claims of all products, then their entries in the order of the shortlist",
+      "features": ["noise"],
+      "shortlist": ["Birch","Alder"],
+      "products": [
+        {"name":"Alder","levels":[{"feature":"sound","level":3}],"claims":[{"about":["hum"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch","levels":[{"feature":"sound","level":3}],"claims":[{"about":["hum"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"notes":[["\"Alder\", claim 1 names the feature \"hum\". It is not in the feature list.","If a name of the list fits, use exactly that name."],["\"Birch\", claim 1 names the feature \"hum\". It is not in the feature list.","If a name of the list fits, use exactly that name."],["\"Birch\" has a level for \"sound\". It is not in the feature list.","If a name of the list fits, use exactly that name."],["\"Alder\" has a level for \"sound\". It is not in the feature list.","If a name of the list fits, use exactly that name."]]} },
+    { "name": "notes about claims have the order of the candidates, also if a copy of the first product is the last one",
+      "features": ["noise"],
+      "shortlist": ["Alder","Birch"],
+      "products": [
+        {"name":"Alder","levels":[],"claims":[{"about":["hum"],"page":"https://site-a.example/1"}]},
+        {"name":"Birch","levels":[],"claims":[{"about":["hum"],"page":"https://site-a.example/1"}]},
+        {"name":"Alder","levels":[],"claims":[{"about":["hiss"],"page":"https://site-b.example/2"}]}
+      ],
+      "want": {"notes":[["\"Alder\", claim 1 names the feature \"hum\". It is not in the feature list.","If a name of the list fits, use exactly that name."],["\"Birch\", claim 1 names the feature \"hum\". It is not in the feature list.","If a name of the list fits, use exactly that name."],["\"Alder\", claim 1 of copy 2 names the feature \"hiss\". It is not in the feature list.","If a name of the list fits, use exactly that name."]]} },
+    { "name": "no note: names in other letters, one entry for each feature, a level or a reason",
+      "features": ["noise","battery"],
+      "products": [
+        {"name":"Alder Quiet 5","levels":[{"feature":"NOISE","level":4},{"feature":"battery","unknown_reason":"not_found"}],"claims":[{"about":["Noise"],"page":"https://site-a.example/1"}]}
+      ],
+      "want": {"notes":[]} }
+  ],
+  "against": [
+    { "name": "no doubt if both sides rest on an opened independent page",
+      "features": ["noise","battery","comfort"],
+      "first": {"name":"Alder Quiet 5","label":"pick","cells":["4 good [1]","3 meets [1]","3 meets [2+]"]},
+      "second": {"name":"Birch Hush","label":"runner-up","cells":["3 meets [1]","4 good [2+]","3 meets [1]"]},
+      "want": ["Alder Quiet 5 (pick) against Birch Hush","  Better:      noise","  Worse:       battery"] },
+    { "name": "each reason for a doubt: search result, paid page, page of the maker",
+      "features": ["noise","battery","comfort"],
+      "first": {"name":"Alder Quiet 5","label":"pick","cells":["4 good [search]","4 good [paid]","2 weak [maker]"]},
+      "second": {"name":"Birch Hush","label":"","cells":["3 meets [1]","3 meets [1]","3 meets [1]"]},
+      "want": ["Alder Quiet 5 (pick) against Birch Hush","  Maybe better: noise (the pick has only a search result), battery (the pick has only a paid page)","  Maybe worse: comfort (the pick has only a page of the maker)"] },
+    { "name": "two weak sides, the first product first",
+      "features": ["noise","battery"],
+      "first": {"name":"Alder Quiet 5","label":"pick","cells":["4 good [maker]","2 weak [1]"]},
+      "second": {"name":"Birch Hush","label":"runner-up","cells":["3 meets [paid]","3 meets [search]"]},
+      "want": ["Alder Quiet 5 (pick) against Birch Hush","  Maybe better: noise (the pick has only a page of the maker; Birch Hush has only a paid page)","  Maybe worse: battery (Birch Hush has only a search result)"] },
+    { "name": "not known is never better or worse, also beside a 0, and a 0 is an answer",
+      "features": ["noise","battery","comfort","weight"],
+      "first": {"name":"Alder Quiet 5","label":"pick","cells":["? not found","0 none [1]","0 none [1]","? no source"]},
+      "second": {"name":"Birch Hush","label":"","cells":["0 none [1]","? page blocked","1 poor [1]","? not found"]},
+      "want": ["Alder Quiet 5 (pick) against Birch Hush","  Worse:       comfort","  Cannot say:  noise, battery, weight"] },
+    { "name": "a weak side of two equal bars gives no sentence",
+      "features": ["noise","battery"],
+      "first": {"name":"Alder Quiet 5","label":"pick","cells":["3 meets [search]","4 good [1]"]},
+      "second": {"name":"Birch Hush","label":"","cells":["3 meets [1]","3 meets [1]"]},
+      "want": ["Alder Quiet 5 (pick) against Birch Hush","  Better:      battery"] },
+    { "name": "equal on each feature: no block",
+      "features": ["noise"],
+      "first": {"name":"Alder Quiet 5","label":"pick","cells":["3 meets [1]"]},
+      "second": {"name":"Birch Hush","label":"","cells":["3 meets [2+]"]},
+      "want": null },
+    { "name": "the five lines have a fixed order, also if the features have another one",
+      "features": ["noise","battery","comfort","weight","size","price"],
+      "first": {"name":"Alder Quiet 5","label":"pick","cells":["? not found","2 weak [search]","2 weak [1]","4 good [search]","4 good [1]","3 meets [1]"]},
+      "second": {"name":"Birch Hush","label":"","cells":["3 meets [1]","3 meets [1]","3 meets [1]","3 meets [1]","3 meets [1]","3 meets [1]"]},
+      "want": ["Alder Quiet 5 (pick) against Birch Hush","  Better:      size","  Maybe better: weight (the pick has only a search result)","  Worse:       comfort","  Maybe worse: battery (the pick has only a search result)","  Cannot say:  noise"] },
+    { "name": "a feature name stands as the agent wrote it",
+      "features": ["noise cancelling","iPhone controls","Easy to pack"],
+      "first": {"name":"Alder Quiet 5","label":"pick","cells":["4 good [1]","4 good [1]","2 weak [1]"]},
+      "second": {"name":"Birch Hush","label":"","cells":["3 meets [1]","3 meets [1]","3 meets [1]"]},
+      "want": ["Alder Quiet 5 (pick) against Birch Hush","  Better:      noise cancelling, iPhone controls","  Worse:       Easy to pack"] },
+    { "name": "a product that is not the pick has its name in the reason",
+      "features": ["warm light"],
+      "first": {"name":"Oak Lumen","label":"tied","cells":["4 good [search]"]},
+      "second": {"name":"Pine Beam","label":"tied","cells":["3 meets [paid]"]},
+      "want": ["Oak Lumen (tied) against Pine Beam","  Maybe better: warm light (Oak Lumen has only a search result; Pine Beam has only a paid page)"] },
+    { "name": "a product with the name 'The Pick' is told by its place",
+      "features": ["noise"],
+      "first": {"name":"The  Pick","label":"","cells":["4 good [search]"]},
+      "second": {"name":"THE PICK 2","label":"","cells":["3 meets [1]"]},
+      "want": ["The  Pick against THE PICK 2","  Maybe better: noise (the first product named \"The  Pick\" has only a search result)"] },
+    { "name": "a pick with the name 'The Pick' is the pick",
+      "features": ["noise"],
+      "first": {"name":"The Pick","label":"pick","cells":["4 good [search]"]},
+      "second": {"name":"Birch Hush","label":"","cells":["3 meets [1]"]},
+      "want": ["The Pick (pick) against Birch Hush","  Maybe better: noise (the pick has only a search result)"] },
+    { "name": "the second product with the name 'the pick'",
+      "features": ["noise"],
+      "first": {"name":"Alder Quiet 5","label":"pick","cells":["4 good [1]"]},
+      "second": {"name":"the pick","label":"runner-up","cells":["3 meets [paid]"]},
+      "want": ["Alder Quiet 5 (pick) against the pick","  Maybe better: noise (the second product named \"the pick\" has only a paid page)"] }
+  ]
+}

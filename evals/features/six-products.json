@@ -1,0 +1,123 @@
+{
+  "format": 1,
+  "id": "20261224T184000Z-mug-for-the-train",
+  "need": "Mug for the train",
+  "state": "ok",
+  "files": {
+    "report": "fd4727244ca133bd36d65ab264ca3e5ea7c5fac4df41cac3f6e1bcae5f3d8ab2",
+    "compare": "071f873ae3a0203b3a52b7e81455ecfa88e541683ef98ea5712d9266eeb27e00"
+  },
+  "check": { "version": "0.3.0", "rules": "1a2b3c4d", "line": "Check: no broken rule.", "broken": [] },
+  "outcome": { "code": "RECOMMEND", "words": "Recommended" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "Clover Mug",
+  "confidence": 0.7,
+  "heading": "Pick: Clover Mug by Clover",
+  "labels": [
+    { "key": "p1", "product": "Clover Mug", "maker": "Clover", "label": "pick" },
+    { "key": "p2", "product": "Daisy Cup", "maker": "Daisy", "label": "runner-up" },
+    { "key": "p3", "product": "Elder Flask", "maker": "Elder", "label": "runner-up" },
+    { "key": "p4", "product": "Foxglove Mug", "maker": "Foxglove", "label": "" },
+    { "key": "p5", "product": "Gorse Cup", "maker": "Gorse", "label": "" },
+    { "key": "p6", "product": "Hazelnut Cup", "maker": "Hazelnut", "label": "" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).",
+    "Sources: 2 counted as independent (site-a.example, site-b.example), 2 opened. Discern did not check who owns them.",
+    "Newest page about the pick: 2026-10-05.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Safety product: no.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": { "shown": 2, "opened": 2, "stated": 2, "paid": 0, "maker": 0 },
+  "price": "24 USD at Shop A (verify at checkout)",
+  "table": {
+    "known": "We know 10 of 12 answers.",
+    "bar_key": "█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know  │ from here on it is enough",
+    "key": "[1] one independent source, page opened. [maker] a page of the maker, no independent page opened. ? Discern does not know.",
+    "more": "Also compared: \"Hazelnut Cup\". The viewer shows them.",
+    "features": [
+      { "name": "Holds heat", "mark": "must", "enough": "4 hours above 50 °C" },
+      { "name": "İnce kulp", "mark": "", "enough": "10 mm or less" }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "Clover Mug",
+        "maker": "Clover",
+        "label": "pick",
+        "cells": [
+          { "feature": "Holds heat", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Clover Mug, holds heat: 4 good [1]. \"Hot after five hours.\" site-a.example, 2026-10-05, opened." },
+          { "feature": "İnce kulp", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Clover Mug, i̇nce kulp: 4 good [1]. \"The handle is 8 mm thick.\" site-b.example, 2026-09-12, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "24 USD"
+      },
+      {
+        "key": "p2",
+        "product": "Daisy Cup",
+        "maker": "Daisy",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Holds heat", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Daisy Cup, holds heat: 3 meets [1]. \"Warm after four hours.\" site-a.example, 2026-10-05, opened." },
+          { "feature": "İnce kulp", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Daisy Cup, i̇nce kulp: 2 weak [1]. \"A thick handle.\" site-b.example, 2026-09-12, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "19 USD"
+      },
+      {
+        "key": "p3",
+        "product": "Elder Flask",
+        "maker": "Elder",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Holds heat", "level": 5, "word": "great", "tag": "1", "text": "5 great [1]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Elder Flask, holds heat: 5 great [1]. \"Hot after nine hours.\" site-a.example, 2026-10-05, opened." },
+          { "feature": "İnce kulp", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Elder Flask, i̇nce kulp: ? not found." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "31 USD"
+      },
+      {
+        "key": "p4",
+        "product": "Foxglove Mug",
+        "maker": "Foxglove",
+        "label": "",
+        "cells": [
+          { "feature": "Holds heat", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Foxglove Mug, holds heat: 2 weak [1]. \"Cool after three hours.\" site-a.example, 2026-10-05, opened." },
+          { "feature": "İnce kulp", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Foxglove Mug, i̇nce kulp: 3 meets [1]. \"10 mm.\" site-b.example, 2026-09-12, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "22 USD"
+      },
+      {
+        "key": "p5",
+        "product": "Gorse Cup",
+        "maker": "Gorse",
+        "label": "",
+        "cells": [
+          { "feature": "Holds heat", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "Gorse Cup, holds heat: 1 poor [1]. \"Cool after one hour.\" site-a.example, 2026-10-05, opened." },
+          { "feature": "İnce kulp", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Gorse Cup, i̇nce kulp: 3 meets [maker]. \"A slim handle.\" gorse.example, 2026-04-01, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "15 USD"
+      },
+      {
+        "key": "p6",
+        "product": "Hazelnut Cup",
+        "maker": "Hazelnut",
+        "label": "",
+        "cells": [
+          { "feature": "Holds heat", "level": null, "word": "page blocked", "tag": "", "text": "? page blocked", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Hazelnut Cup, holds heat: ? page blocked." },
+          { "feature": "İnce kulp", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "Hazelnut Cup, i̇nce kulp: 1 poor [1]. \"Too thick for a small hand.\" site-b.example, 2026-09-12, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "12 USD"
+      }
+    ],
+    "against": [{ "rival": "p2", "lines": ["Clover Mug (pick) against Daisy Cup", "  Better:      holds heat, i̇nce kulp"] }]
+  },
+  "removed": [],
+  "note": ""
+}

@@ -1,14 +1,14 @@
 {
   "name": "discern",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "description": "Discern — a cross-platform agentic-commerce skill that finds the genuinely-best product for a given person, modeled on a disciplined human buying method.",
   "type": "module",
   "scripts": {
-    "test": "node tools/validate.mjs && node tools/test-logic.mjs"
+    "test": "node tools/validate.mjs && node tools/test-logic.mjs && node tools/test-check.mjs"
   },
   "license": "MIT",
-  "devDependencies": {
+  "dependencies": {
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1"
   }

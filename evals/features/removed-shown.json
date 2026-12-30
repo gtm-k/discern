@@ -1,0 +1,47 @@
+{
+  "format": 1,
+  "id": "20261224T181000Z-power-strip-for-a-workshop",
+  "need": "Power strip for a workshop",
+  "state": "warning",
+  "files": {
+    "report": "a62873268cca219050a3a909f9125864a9de456f4722c746dd5e4e42af06177b",
+    "compare": "9bd419faecec4e16c5dececf1550753cebd2c13385fc716e7d43fbf72349b34b"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "WARNING: \"Tulip Strip 6\" was removed for a recall.",
+    "broken": [{ "part": "removed.pick", "about": "pick", "text": "\"Tulip Strip 6\" was removed for a recall." }]
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "Not recommended" },
+  "policy": "removed",
+  "withheld": false,
+  "pick": null,
+  "confidence": 0.6,
+  "heading": "Not recommended: Tulip Strip 6 by Tulip",
+  "labels": [
+    { "key": "p1", "product": "Tulip Strip 6", "maker": "Tulip", "label": "" },
+    { "key": "p2", "product": "Violet Bar", "maker": "Violet", "label": "runner-up" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).",
+    "Removed for a recall: \"Tulip Strip 6\" by Tulip. Page: https://www.cpsc.gov/Recalls/2026/Tulip-Strip-6-sample. Compare the model.",
+    "Sources: 2 counted as independent (site-a.example, site-b.example), 1 opened. Discern did not check who owns them.",
+    "Newest page about the pick: 2026-10-05.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Safety product: no.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": { "shown": 2, "opened": 1, "stated": 2, "paid": 0, "maker": 0 },
+  "price": "29 USD at Shop A (verify at checkout)",
+  "table": null,
+  "removed": [
+    {
+      "product": "Tulip Strip 6",
+      "text": "Removed for a recall. Page: https://www.cpsc.gov/Recalls/2026/Tulip-Strip-6-sample",
+      "confirmed": null
+    }
+  ],
+  "note": "Only one product is left, so there is nothing to compare."
+}

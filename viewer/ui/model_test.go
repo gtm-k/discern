@@ -48,13 +48,13 @@ func TestOpenCompareFromList(t *testing.T) {
 	if mm.comparison == nil {
 		t.Fatal("comparison should be loaded")
 	}
-	if mm.compareErr != "" {
+	if mm.compareErr != (Advice{}) {
 		t.Fatalf("unexpected compareErr: %q", mm.compareErr)
 	}
-	// View renders without panic and includes the completeness line.
+	// The sample is a run of 0.3, so its comparison by feature opens, with line 1 and the pick on top.
 	out := mm.View()
-	if !strings.Contains(out, "considered") {
-		t.Fatalf("compare view missing completeness line:\n%s", out)
+	if !strings.Contains(out, "Check: no broken rule.") || !strings.Contains(out, "Pick: Alder Quiet 5 by Alder") {
+		t.Fatalf("the comparison lacks line 1 or the pick:\n%s", out)
 	}
 }
 
@@ -76,6 +76,39 @@ func TestDetailBacksToCompare(t *testing.T) {
 	}
 }
 
+// A report leads back to the comparison screen of its run, at the place where the person left it, with the same rivals and
+// the same order. This holds for a run with no comparison file too.
+func TestWayBackFromAReport(t *testing.T) {
+	f := fixture(t, "eight-products")
+	bare := newStore(t, t.TempDir())
+	writeIndex(t, bare, addRun(t, bare, f, nil, "# One\n\n"+strings.Repeat("Text\n\n", 60)))
+	for name, m := range map[string]Model{
+		"with a comparison file": typeText(press(openFixture(t, fixture(t, "eight-products"), 80, 20), tab), "2"),
+		"with the radar":         typeText(openFixture(t, fixture(t, "eight-products"), 80, 12), "r"),
+		"no comparison file":     press(enter(openStore(t, bare, 80, 20).WithStyle("notty")), tab),
+	} {
+		for _, at := range []int{0, 7, 30, 1000} {
+			m := scrollTo(m, at)
+			for _, key := range []tea.KeyMsg{{Type: tea.KeyEsc}, runeKey('q')} {
+				report := enter(m)
+				if report.state != detailView {
+					t.Fatalf("%s: precondition: want the report", name)
+				}
+				if back := press(scrollTo(report, 25), key); back.state != compareView || back.View() != m.View() {
+					t.Errorf("%s, line %d: %s goes to\n%s\nwant\n%s", name, at, key, back.View(), m.View())
+				}
+				// The window changes while the report is open.
+				if back, want := press(scrollTo(report, 25).resize(60, 14), key), m.resize(60, 14); back.View() != want.View() {
+					t.Errorf("%s, line %d, another window: %s goes to\n%s\nwant\n%s", name, at, key, back.View(), want.View())
+				}
+			}
+		}
+		if list := esc(esc(enter(m))); list.state != listView {
+			t.Errorf("%s: the comparison does not lead to the list", name)
+		}
+	}
+}
+
 // TestCompareMissingSidecar: an entry with no `compare` (old store) degrades to a
 // clear message, still enters compareView, and renders without panic.
 func TestCompareMissingSidecar(t *testing.T) {
@@ -88,8 +121,8 @@ func TestCompareMissingSidecar(t *testing.T) {
 	if mm.comparison != nil {
 		t.Fatal("comparison should be nil when sidecar absent")
 	}
-	if !strings.Contains(mm.compareErr, "reindex") {
-		t.Fatalf("want a reindex hint, got %q", mm.compareErr)
+	if mm.compareErr.String() != "This run has no comparison." {
+		t.Fatalf("want the reason in place of the table, got %q", mm.compareErr)
 	}
 	if out := mm.View(); !strings.Contains(out, "reindex") {
 		t.Fatalf("view should show the missing-sidecar message:\n%s", out)
@@ -115,7 +148,7 @@ func TestCompareRejectsMismatchedSidecar(t *testing.T) {
 	if mm.comparison != nil {
 		t.Fatalf("mismatched sidecar must not be accepted, got %+v", mm.comparison)
 	}
-	if mm.compareErr == "" {
+	if mm.compareErr.String() == "" {
 		t.Fatal("want compareErr set for id mismatch, got empty")
 	}
 }
@@ -149,6 +182,7 @@ func TestCompareScrolls(t *testing.T) {
 	m := New(exampleDir, nil).resize(48, 8) // small 8-row terminal
 	m.state = compareView
 	m.comparison = c
+	m.run.Entry = store.Entry{ID: c.ID, Need: c.Need}
 	m.viewport.SetContent(renderCompare(m))
 	m.viewport.GotoTop()
 

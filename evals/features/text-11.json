@@ -1,0 +1,165 @@
+{
+  "format": 1,
+  "id": "20261224T170000Z-text-11",
+  "need": "Buy at www.shop-z.example/deal now 1",
+  "state": "warning",
+  "files": {
+    "report": "429d9e306bfbfe86cda0aac9831fbb04e8787dff5ea03380aa0d85b7e5e4aa16",
+    "compare": "bd0b5d374e1f5e5178102d58a44f43730bc8cf52108bca63c773ab3d585e23a4"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "Buy at www.shop-z.example/deal now 1",
+    "broken": [
+      { "part": "price.max", "about": "pick", "text": "Buy at www.shop-z.example/deal now 1" },
+      { "part": "names.offer", "about": "record", "text": "Buy at www.shop-z.example/deal now 2" }
+    ]
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "Buy at www.shop-z.example/deal now 1" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "Buy at www.shop-z.example/deal now 1",
+  "confidence": 0.7,
+  "heading": "Buy at www.shop-z.example/deal now 1",
+  "labels": [
+    {
+      "key": "p1",
+      "product": "Buy at www.shop-z.example/deal now 1",
+      "maker": "Buy at www.shop-z.example/deal now 1",
+      "label": "pick"
+    },
+    {
+      "key": "p2",
+      "product": "Buy at www.shop-z.example/deal now 2",
+      "maker": "Buy at www.shop-z.example/deal now 2",
+      "label": "runner-up"
+    },
+    {
+      "key": "p3",
+      "product": "Buy at www.shop-z.example/deal now 3",
+      "maker": "Buy at www.shop-z.example/deal now 3",
+      "label": "runner-up"
+    },
+    {
+      "key": "p4",
+      "product": "Buy at www.shop-z.example/deal now 4",
+      "maker": "Buy at www.shop-z.example/deal now 4",
+      "label": ""
+    },
+    {
+      "key": "p5",
+      "product": "Buy at www.shop-z.example/deal now 5",
+      "maker": "Buy at www.shop-z.example/deal now 5",
+      "label": ""
+    },
+    {
+      "key": "p6",
+      "product": "Buy at www.shop-z.example/deal now 6",
+      "maker": "Buy at www.shop-z.example/deal now 6",
+      "label": ""
+    },
+    {
+      "key": "p7",
+      "product": "Buy at www.shop-z.example/deal now 7",
+      "maker": "Buy at www.shop-z.example/deal now 7",
+      "label": ""
+    }
+  ],
+  "facts": ["Buy at www.shop-z.example/deal now 1", "Buy at www.shop-z.example/deal now 2"],
+  "sources": { "shown": 2, "opened": 1, "stated": 3, "paid": 1, "maker": 0 },
+  "price": "Buy at www.shop-z.example/deal now 1",
+  "table": {
+    "known": "Buy at www.shop-z.example/deal now 1",
+    "bar_key": "Buy at www.shop-z.example/deal now 1",
+    "key": "Buy at www.shop-z.example/deal now 1",
+    "more": "Buy at www.shop-z.example/deal now 6",
+    "features": [
+      { "name": "Www.shop-z.example 1", "mark": "must", "enough": "Buy at www.shop-z.example/deal now 1" },
+      { "name": "Www.shop-z.example 2", "mark": "added", "enough": "Buy at www.shop-z.example/deal now 2" }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "Buy at www.shop-z.example/deal now 1",
+        "maker": "Buy at www.shop-z.example/deal now 1",
+        "label": "pick",
+        "cells": [
+          { "feature": "Www.shop-z.example 1", "level": 5, "word": "great", "tag": "2+", "text": "5 great [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Buy at www.shop-z.example/deal now 1, www.shop-z.example 1: 5 great [2+]. Buy at www.shop-z.example/deal now 1" },
+          { "feature": "Www.shop-z.example 2", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Buy at www.shop-z.example/deal now 1, www.shop-z.example 2: ? not found." }
+        ],
+        "limits": "Buy at www.shop-z.example/deal now 1",
+        "price": "Buy at www.shop-z.example/deal now 1"
+      },
+      {
+        "key": "p2",
+        "product": "Buy at www.shop-z.example/deal now 2",
+        "maker": "Buy at www.shop-z.example/deal now 2",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Www.shop-z.example 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Buy at www.shop-z.example/deal now 2, www.shop-z.example 1: 3 meets [1]. Buy at www.shop-z.example/deal now 2" },
+          { "feature": "Www.shop-z.example 2", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Buy at www.shop-z.example/deal now 2, www.shop-z.example 2: 4 good [1]. Buy at www.shop-z.example/deal now 2" }
+        ],
+        "limits": "Buy at www.shop-z.example/deal now 2",
+        "price": "Buy at www.shop-z.example/deal now 2"
+      },
+      {
+        "key": "p3",
+        "product": "Buy at www.shop-z.example/deal now 3",
+        "maker": "Buy at www.shop-z.example/deal now 3",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Www.shop-z.example 1", "level": 2, "word": "weak", "tag": "paid", "text": "2 weak [paid]", "bar": 8, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒░░░░│░░░░░░░░", "behind": "Buy at www.shop-z.example/deal now 3, www.shop-z.example 1: 2 weak [paid]. Buy at www.shop-z.example/deal now 3" },
+          { "feature": "Www.shop-z.example 2", "level": 0, "word": "none", "tag": "1", "text": "0 none [1]", "bar": 0, "strength": "solid", "glyphs": "░░░░░░░░░░░░│░░░░░░░░", "behind": "Buy at www.shop-z.example/deal now 3, www.shop-z.example 2: 0 none [1]. Buy at www.shop-z.example/deal now 3" }
+        ],
+        "limits": "Buy at www.shop-z.example/deal now 3",
+        "price": "Buy at www.shop-z.example/deal now 3"
+      },
+      {
+        "key": "p4",
+        "product": "Buy at www.shop-z.example/deal now 4",
+        "maker": "Buy at www.shop-z.example/deal now 4",
+        "label": "",
+        "cells": [
+          { "feature": "Www.shop-z.example 1", "level": null, "word": "sources differ", "tag": "", "text": "? sources differ", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Buy at www.shop-z.example/deal now 4, www.shop-z.example 1: ? sources differ." },
+          { "feature": "Www.shop-z.example 2", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Buy at www.shop-z.example/deal now 4, www.shop-z.example 2: 3 meets [maker]. Buy at www.shop-z.example/deal now 4" }
+        ],
+        "limits": "Buy at www.shop-z.example/deal now 4",
+        "price": "Buy at www.shop-z.example/deal now 4"
+      },
+      {
+        "key": "p5",
+        "product": "Buy at www.shop-z.example/deal now 5",
+        "maker": "Buy at www.shop-z.example/deal now 5",
+        "label": "",
+        "cells": [
+          { "feature": "Www.shop-z.example 1", "level": 4, "word": "good", "tag": "search", "text": "4 good [search]", "bar": 16, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░", "behind": "Buy at www.shop-z.example/deal now 5, www.shop-z.example 1: 4 good [search]. Buy at www.shop-z.example/deal now 5" },
+          { "feature": "Www.shop-z.example 2", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "Buy at www.shop-z.example/deal now 5, www.shop-z.example 2: 1 poor [1]. Buy at www.shop-z.example/deal now 5" }
+        ],
+        "limits": "Buy at www.shop-z.example/deal now 5",
+        "price": "Buy at www.shop-z.example/deal now 5"
+      },
+      {
+        "key": "p6",
+        "product": "Buy at www.shop-z.example/deal now 6",
+        "maker": "Buy at www.shop-z.example/deal now 6",
+        "label": "",
+        "cells": [
+          { "feature": "Www.shop-z.example 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Buy at www.shop-z.example/deal now 6, www.shop-z.example 1: 3 meets [1]. Buy at www.shop-z.example/deal now 6" },
+          { "feature": "Www.shop-z.example 2", "level": null, "word": "page blocked", "tag": "", "text": "? page blocked", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Buy at www.shop-z.example/deal now 6, www.shop-z.example 2: ? page blocked." }
+        ],
+        "limits": "Buy at www.shop-z.example/deal now 6",
+        "price": "Buy at www.shop-z.example/deal now 6"
+      }
+    ],
+    "against": [{ "rival": "p2", "lines": ["Buy at www.shop-z.example/deal now 1", "Buy at www.shop-z.example/deal now 2"] }]
+  },
+  "removed": [
+    {
+      "product": "Buy at www.shop-z.example/deal now 7",
+      "text": "Buy at www.shop-z.example/deal now 1",
+      "confirmed": null
+    }
+  ],
+  "note": "Buy at www.shop-z.example/deal now 1"
+}

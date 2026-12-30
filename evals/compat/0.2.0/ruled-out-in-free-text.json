@@ -1,0 +1,594 @@
+{
+  "beneficiary": {
+    "type": "self"
+  },
+  "framed_requirements": {
+    "need": "Portable speaker for a workshop that plays from a USB-C cable and survives dust",
+    "must_haves": [
+      "USB-C audio input",
+      "dust protection",
+      "at least 12 hours of battery"
+    ],
+    "nice_to_haves": [
+      "stereo pair",
+      "replaceable battery",
+      "carry handle"
+    ],
+    "dealbreakers": [
+      "no USB-C audio input"
+    ],
+    "region": "United States"
+  },
+  "triage": {
+    "stakes": "high",
+    "reversibility": "easy",
+    "commoditization": "differentiated",
+    "depth": "deep",
+    "safety_relevant": false
+  },
+  "candidates": [
+    {
+      "product": "Alder Yard 3",
+      "maker": "Alder",
+      "durable_ids": {
+        "model_no": "AY-3",
+        "variant": "grey"
+      },
+      "category_taxonomy": "electronics/audio/portable-speakers",
+      "release_date": "2025",
+      "evidence": [
+        {
+          "claim": "Plays from a USB-C cable without a delay.",
+          "source_cluster_id": "lab-one",
+          "provenance": {
+            "url": "https://lab-one.example/lab-one-speakers",
+            "owner": "Lab One",
+            "date": "2026-05",
+            "access_tier": "fetch",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.8
+        },
+        {
+          "claim": "Ran for 17 hours at half volume.",
+          "source_cluster_id": "daily-desk",
+          "provenance": {
+            "url": "https://daily-desk.example/daily-desk-speakers",
+            "owner": "Daily Desk",
+            "date": "2026-05",
+            "access_tier": "fetch",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.75
+        },
+        {
+          "claim": "Kept working after the dust box test.",
+          "source_cluster_id": "bench-notes",
+          "provenance": {
+            "url": "https://bench-notes.example/bench-notes-speakers",
+            "owner": "Bench Notes",
+            "date": "2026-05",
+            "access_tier": "fetch",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.7
+        },
+        {
+          "claim": "The data sheet lists USB-C audio input.",
+          "source_cluster_id": "alder",
+          "provenance": {
+            "url": "https://alder.example/alder-speakers",
+            "owner": "Alder",
+            "date": "2026-05",
+            "access_tier": "search",
+            "source_class": "spec_teardown_manufacturer"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.6
+        }
+      ],
+      "recurrence_over_clusters": 2
+    },
+    {
+      "product": "Birch Box Pro",
+      "maker": "Birch",
+      "durable_ids": {
+        "model_no": "BBP",
+        "upc": "000000000017",
+        "variant": "black"
+      },
+      "category_taxonomy": "electronics/audio/portable-speakers",
+      "release_date": "2025",
+      "evidence": [
+        {
+          "claim": "Has the fuller sound of the two.",
+          "source_cluster_id": "lab-one",
+          "provenance": {
+            "url": "https://lab-one.example/lab-one-speakers",
+            "owner": "Lab One",
+            "date": "2026-05",
+            "access_tier": "fetch",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.75
+        },
+        {
+          "claim": "Ran for 13 hours at half volume.",
+          "source_cluster_id": "daily-desk",
+          "provenance": {
+            "url": "https://daily-desk.example/daily-desk-speakers",
+            "owner": "Daily Desk",
+            "date": "2026-05",
+            "access_tier": "fetch",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.7
+        },
+        {
+          "claim": "A long term review found a loose rubber flap.",
+          "source_cluster_id": "deal-page",
+          "provenance": {
+            "url": "https://deal-page.example/deal-page-speakers",
+            "owner": "Deal Page",
+            "date": "2026-05",
+            "access_tier": "fetch",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": true,
+          "claim_confidence": 0.45
+        },
+        {
+          "claim": "Named in a list of workshop speakers.",
+          "source_cluster_id": "round-table",
+          "provenance": {
+            "url": "https://round-table.example/round-table-speakers",
+            "owner": "Round Table",
+            "date": "2026-05",
+            "access_tier": "search",
+            "source_class": "editorial_roundup"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.4
+        }
+      ],
+      "recurrence_over_clusters": 2
+    },
+    {
+      "product": "Cedar Drum",
+      "maker": "Cedar",
+      "durable_ids": {
+        "model_no": "CD-10",
+        "unresolved": true,
+        "unresolved_reason": "Only the shop name was seen, not the plate on the product."
+      },
+      "category_taxonomy": "electronics/audio/portable-speakers",
+      "release_date": "2025",
+      "evidence": [
+        {
+          "claim": "The data sheet lists USB-C audio input and dust protection.",
+          "source_cluster_id": "cedar",
+          "provenance": {
+            "url": "https://cedar.example/cedar-speakers",
+            "owner": "Cedar",
+            "date": "2026-05",
+            "access_tier": "fetch",
+            "source_class": "spec_teardown_manufacturer"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.6
+        },
+        {
+          "claim": "Named in a list of workshop speakers.",
+          "source_cluster_id": "round-table",
+          "provenance": {
+            "url": "https://round-table.example/round-table-speakers",
+            "owner": "Round Table",
+            "date": "2026-05",
+            "access_tier": "search",
+            "source_class": "editorial_roundup"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.4
+        }
+      ],
+      "recurrence_over_clusters": 1
+    },
+    {
+      "product": "Elm One",
+      "maker": "Elm",
+      "durable_ids": {
+        "model_no": "E1",
+        "unresolved": true,
+        "unresolved_reason": "Only the shop name was seen, not the plate on the product."
+      },
+      "category_taxonomy": "electronics/audio/portable-speakers",
+      "release_date": "2025",
+      "evidence": [
+        {
+          "claim": "The best sound of the group.",
+          "source_cluster_id": "sound-weekly",
+          "provenance": {
+            "url": "https://sound-weekly.example/sound-weekly-speakers",
+            "owner": "Sound Weekly",
+            "date": "2026-05",
+            "access_tier": "search",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.6
+        }
+      ],
+      "recurrence_over_clusters": 2
+    },
+    {
+      "product": "Fir Two",
+      "maker": "Fir",
+      "durable_ids": {
+        "model_no": "F2",
+        "unresolved": true,
+        "unresolved_reason": "Only the shop name was seen, not the plate on the product."
+      },
+      "category_taxonomy": "electronics/audio/portable-speakers",
+      "release_date": "2025",
+      "evidence": [
+        {
+          "claim": "Light, with a good handle.",
+          "source_cluster_id": "sound-weekly",
+          "provenance": {
+            "url": "https://sound-weekly.example/sound-weekly-speakers",
+            "owner": "Sound Weekly",
+            "date": "2026-05",
+            "access_tier": "search",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.5
+        }
+      ],
+      "recurrence_over_clusters": 2
+    },
+    {
+      "product": "Gum Three",
+      "maker": "Gum",
+      "durable_ids": {
+        "model_no": "G3",
+        "unresolved": true,
+        "unresolved_reason": "Only the shop name was seen, not the plate on the product."
+      },
+      "category_taxonomy": "electronics/audio/portable-speakers",
+      "release_date": "2025",
+      "evidence": [
+        {
+          "claim": "The data sheet lists a USB-C socket for charging.",
+          "source_cluster_id": "gum",
+          "provenance": {
+            "url": "https://gum.example/gum-speakers",
+            "owner": "Gum",
+            "date": "2026-05",
+            "access_tier": "search",
+            "source_class": "spec_teardown_manufacturer"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.5
+        }
+      ],
+      "recurrence_over_clusters": 1
+    },
+    {
+      "product": "Hazel Mini",
+      "maker": "Hazel",
+      "durable_ids": {
+        "model_no": "HM",
+        "unresolved": true,
+        "unresolved_reason": "Only the shop name was seen, not the plate on the product."
+      },
+      "category_taxonomy": "electronics/audio/portable-speakers",
+      "release_date": "2025",
+      "evidence": [
+        {
+          "claim": "Small and loud for its size.",
+          "source_cluster_id": "shelf-test",
+          "provenance": {
+            "url": "https://shelf-test.example/shelf-test-speakers",
+            "owner": "Shelf Test",
+            "date": "2026-05",
+            "access_tier": "search",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.45
+        }
+      ],
+      "recurrence_over_clusters": 1
+    },
+    {
+      "product": "Ivy Go",
+      "maker": "Ivy",
+      "durable_ids": {
+        "model_no": "IG",
+        "unresolved": true,
+        "unresolved_reason": "Only the shop name was seen, not the plate on the product."
+      },
+      "category_taxonomy": "electronics/audio/portable-speakers",
+      "release_date": "2025",
+      "evidence": [
+        {
+          "claim": "The data sheet lists wireless playback only.",
+          "source_cluster_id": "ivy",
+          "provenance": {
+            "url": "https://ivy.example/ivy-speakers",
+            "owner": "Ivy",
+            "date": "2026-05",
+            "access_tier": "search",
+            "source_class": "spec_teardown_manufacturer"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "claim_confidence": 0.5
+        }
+      ],
+      "recurrence_over_clusters": 1
+    }
+  ],
+  "shortlist": [
+    {
+      "product": "Alder Yard 3",
+      "fundamentals_card": {
+        "summary": "Meets all three needs, with the longest battery time.",
+        "fundamentals_score": 0.88,
+        "fundamentals": [
+          {
+            "dimension": "USB-C audio",
+            "finding": "Works, no delay heard"
+          },
+          {
+            "dimension": "battery",
+            "finding": "17 hours measured"
+          },
+          {
+            "dimension": "dust",
+            "finding": "Passed the dust box"
+          },
+          {
+            "dimension": "sound",
+            "finding": "Clear, little bass"
+          },
+          {
+            "dimension": "repair",
+            "finding": "The battery comes out with four screws"
+          }
+        ]
+      },
+      "counterevidence": [
+        {
+          "kind": "dissent",
+          "detail": "One reviewer finds the bass too thin for a large room.",
+          "source": "https://daily-desk.example/daily-desk-speakers"
+        },
+        {
+          "kind": "other",
+          "detail": "The handle is sold separately in some countries.",
+          "source": "https://alder.example/alder-speakers"
+        }
+      ]
+    },
+    {
+      "product": "Birch Box Pro",
+      "fundamentals_card": {
+        "summary": "Fuller sound, shorter battery time.",
+        "fundamentals_score": 0.82,
+        "fundamentals": [
+          {
+            "dimension": "USB-C audio",
+            "finding": "Works"
+          },
+          {
+            "dimension": "battery",
+            "finding": "13 hours measured"
+          },
+          {
+            "dimension": "dust",
+            "finding": "Rated, not tested"
+          }
+        ]
+      },
+      "counterevidence": [
+        {
+          "kind": "dissent",
+          "detail": "One reviewer prefers the older model.",
+          "source": "https://lab-one.example/lab-one-speakers"
+        },
+        {
+          "kind": "defect",
+          "detail": "The rubber flap over the socket came loose after some months.",
+          "source": "https://deal-page.example/deal-page-speakers"
+        }
+      ]
+    },
+    {
+      "product": "Cedar Drum",
+      "fundamentals_card": {
+        "summary": "Fits on paper, little tested.",
+        "fundamentals_score": 0.8,
+        "fundamentals": [
+          {
+            "dimension": "USB-C audio",
+            "finding": "Listed"
+          },
+          {
+            "dimension": "dust",
+            "finding": "Listed"
+          }
+        ]
+      },
+      "counterevidence": [
+        {
+          "kind": "other",
+          "detail": "No test of the battery time was found.",
+          "source": "https://cedar.example/cedar-speakers"
+        },
+        {
+          "kind": "dissent",
+          "detail": "A list calls it heavy.",
+          "source": "https://round-table.example/round-table-speakers"
+        }
+      ]
+    },
+    {
+      "product": "Elm One",
+      "fundamentals_card": {
+        "summary": "The best sound, but it misses the main need.",
+        "fundamentals_score": 0.85,
+        "fundamentals": [
+          {
+            "dimension": "sound",
+            "finding": "Best of the group"
+          },
+          {
+            "dimension": "USB-C audio",
+            "finding": "Charging only"
+          }
+        ]
+      },
+      "counterevidence": [
+        {
+          "kind": "other",
+          "detail": "Ruled out: the USB-C socket only charges, so it fails the main need.",
+          "source": "https://sound-weekly.example/sound-weekly-speakers"
+        }
+      ]
+    },
+    {
+      "product": "Fir Two",
+      "fundamentals_card": {
+        "summary": "Light, but it misses the main need.",
+        "fundamentals_score": 0.6,
+        "fundamentals": [
+          {
+            "dimension": "weight",
+            "finding": "Light"
+          },
+          {
+            "dimension": "USB-C audio",
+            "finding": "None"
+          }
+        ]
+      },
+      "counterevidence": [
+        {
+          "kind": "other",
+          "detail": "Ruled out: there is no USB-C audio input.",
+          "source": "https://sound-weekly.example/sound-weekly-speakers"
+        }
+      ]
+    }
+  ],
+  "pick": {
+    "product": "Alder Yard 3",
+    "maker": "Alder",
+    "durable_ids": {
+      "model_no": "AY-3",
+      "variant": "grey"
+    }
+  },
+  "runners_up": [
+    {
+      "product": "Birch Box Pro",
+      "maker": "Birch",
+      "durable_ids": {
+        "model_no": "BBP",
+        "upc": "000000000017"
+      }
+    },
+    {
+      "product": "Cedar Drum",
+      "maker": "Cedar"
+    }
+  ],
+  "rationale": "The Alder Yard 3 meets the three needs in tests, not only on paper. The Birch Box Pro sounds fuller, but its battery time is close to the limit.",
+  "value_assessment": {
+    "summary": "A fair price for a speaker that can be repaired.",
+    "value_per_dollar": "The Birch costs less and lasts less long."
+  },
+  "offers": [
+    {
+      "merchant": "Shop A",
+      "price": 229,
+      "currency": "USD",
+      "region": "US",
+      "provenance_tier": "search",
+      "timestamp": "2026-06-20T12:00:00Z",
+      "returns": "30 days",
+      "warranty": "2 years",
+      "offer_confidence": 0.45,
+      "verify_at_checkout": true
+    },
+    {
+      "merchant": "Shop B",
+      "price": 189,
+      "currency": "USD",
+      "region": "US",
+      "provenance_tier": "search",
+      "timestamp": "2026-06-20T12:05:00Z",
+      "returns": "14 days",
+      "warranty": "1 year",
+      "offer_confidence": 0.4,
+      "verify_at_checkout": true
+    }
+  ],
+  "search_universe": {
+    "queries_run": [
+      "best workshop speaker USB-C audio",
+      "portable speaker USB-C audio input test",
+      "dust proof portable speaker battery test",
+      "Alder Yard 3 review",
+      "Birch Box Pro review",
+      "Alder Yard 3 vs Birch Box Pro"
+    ],
+    "sources_hit": [
+      "https://lab-one.example/lab-one-speakers",
+      "https://daily-desk.example/daily-desk-speakers",
+      "https://bench-notes.example/bench-notes-speakers",
+      "https://cedar.example/",
+      "https://round-table.example/"
+    ],
+    "sources_failed_or_blocked": [
+      "https://sound-weekly.example/ (paywall)"
+    ],
+    "tiers_unavailable": [
+      "browser",
+      "api"
+    ],
+    "budgets_hit": [],
+    "fetches_used": 14
+  },
+  "outcome": "RECOMMEND_WITH_CAVEATS",
+  "reason_code": "NONE",
+  "confidence_overall": 0.66,
+  "caveats": [
+    "Gum Three is ruled out: its USB-C socket only charges.",
+    "Hazel Mini is ruled out: it has no USB-C audio input.",
+    "Ivy Go is ruled out: it plays wireless only.",
+    "The two prices come from a search result. Check them at the shop.",
+    "The dust rating of the Birch Box Pro was not tested by anyone."
+  ]
+}

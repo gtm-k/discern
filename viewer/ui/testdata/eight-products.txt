@@ -1,0 +1,1949 @@
+eight products
+
+===== 120 columns, page 1
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series 900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A (verify at checkout).
+
+Larch Soft Travel Pillow Series 900 (pick) against Mango Cloud Neck Rest for Trains XL
+  Better:      holds the head up in a train, stays cool for a whole night, cover can be washed at 60 °C
+  Cannot say:  packs into one jacket pocket, no smell after the first day
+
+We know 38 of 48 answers. 1 of them rests on a search result only.
+Rivals 1 to 2 of 7
+
+Holds the head up in a train (must). Enough: 90 minutes without a stiff neck
+  Larch Soft Travel Pillow    ████████████│████████  5 great [2+]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████████│████░░░░  4 good [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████████│░░░░░░░░  3 meets [1]
+  ashablecovers (runner-up)
+Stays cool for a whole night. Enough: 8 hours without a wet neck
+  Larch Soft Travel Pillow    ████████████│░░░░░░░░  3 meets [1]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████░░░░│░░░░░░░░  2 weak [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████████│████░░░░  4 good [2+]
+  ashablecovers (runner-up)
+Packs into one jacket pocket (must). Enough: 20 cm or less when it is packed
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [1]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ············│········  ? page blocked
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████░░░░│░░░░░░░░  2 weak [1]
+  ashablecovers (runner-up)
+Cover can be washed at 60 °C. Enough: 10 washes without damage
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [2+]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████████│░░░░░░░░  3 meets [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████████│████████  5 great [1]
+  ashablecovers (runner-up)
+No smell after the first day. Enough: 24 hours in fresh air
+  Larch Soft Travel Pillow    ············│········  ? not looked up
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████████│████░░░░  4 good [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+  ashablecovers (runner-up)
+Keeps its shape for one year (added). Enough: 12 months of weekly use
+  Larch Soft Travel Pillow    ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ············│········  ? sources differ
+  ashablecovers (runner-up)
+
+Hard limits and price seen
+  Larch Soft Travel Pillow    2 of 2 met   64 USD
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   2 of 2 met   58 USD
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw 1 not known  71 USD
+  ashablecovers (runner-up)
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source. [paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened. [search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less than 400 g". Page: https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool". No page named. Not confirmed.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products),
+    www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Removed, not confirmed: "Sorrel Wedge" by Sorrel. Limit "no wool". No page named.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2 opened. Also 1 from the maker. Discern did not
+    check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page: /home/ann/discern/store/runs/20261224T151500Z-travel-pillow-for-night-trains.html
+
+All products
+10 considered · 8 not removed · 2 removed
+dealbreaker rules:
+  - no remote control
+
+                                                                  Fundamentals  Consensus  Evidence   Clean    
+pick       Larch Soft Travel Pillow Series 900 · Larch            0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+runner-up  Mango Cloud Neck Rest for Trains XL · Mango            0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+runner-up  Sandalwoodtravelpillowwithwashablecovers · Sandalwood  0.72 ███░     2    ███░  0.72 ███░  0.90 ████
+           松木旅行枕 五号 · 松木                                 0.65 ███░     3    ████  0.63 ███░  0.90 ████
+           Nettle Firm Side Sleeper Cushion 22 · Nettle           0.58 ██░░     0    ░░░░  0.54 ██░░  0.90 ████
+           Olive Feather Free Travel Roll Plus · Olive            0.51 ██░░     1    █░░░  0.45 ██░░  0.90 ████
+           Poplar Memory Foam Half Moon Mark 4 · Poplar           0.44 ██░░     2    ███░  0.36 █░░░  0.90 ████
+           Quince Inflatable Neck Support Mini · Quince           0.37 █░░░     3    ████  0.27 █░░░  0.90 ████
+✗ removed  Rattan Rest                                            —             0          0.18 █░░░  —        
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less than 400 g". Page: https://rattan.example/rest
+✗ removed  Sorrel Wedge                                           —             1          0.09 ░░░░  —        
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no wool". No page named. Not confirmed.
+
+===== 100 columns, page 1
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series 900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A (verify at checkout).
+
+Larch Soft Travel Pillow Series 900 (pick) against Mango Cloud Neck Rest for Trains XL
+  Better:      holds the head up in a train, stays cool for a whole night, cover can be washed at 60
+               °C
+  Cannot say:  packs into one jacket pocket, no smell after the first day
+
+We know 38 of 48 answers. 1 of them rests on a search result only.
+Rivals 1 to 2 of 7
+
+Holds the head up in a train (must). Enough: 90 minutes without a stiff neck
+  Larch Soft Travel Pillow    ████████████│████████  5 great [2+]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████████│████░░░░  4 good [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████████│░░░░░░░░  3 meets [1]
+  ashablecovers (runner-up)
+Stays cool for a whole night. Enough: 8 hours without a wet neck
+  Larch Soft Travel Pillow    ████████████│░░░░░░░░  3 meets [1]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████░░░░│░░░░░░░░  2 weak [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████████│████░░░░  4 good [2+]
+  ashablecovers (runner-up)
+Packs into one jacket pocket (must). Enough: 20 cm or less when it is packed
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [1]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ············│········  ? page blocked
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████░░░░│░░░░░░░░  2 weak [1]
+  ashablecovers (runner-up)
+Cover can be washed at 60 °C. Enough: 10 washes without damage
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [2+]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████████│░░░░░░░░  3 meets [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████████│████████  5 great [1]
+  ashablecovers (runner-up)
+No smell after the first day. Enough: 24 hours in fresh air
+  Larch Soft Travel Pillow    ············│········  ? not looked up
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████████│████░░░░  4 good [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+  ashablecovers (runner-up)
+Keeps its shape for one year (added). Enough: 12 months of weekly use
+  Larch Soft Travel Pillow    ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ············│········  ? sources differ
+  ashablecovers (runner-up)
+
+Hard limits and price seen
+  Larch Soft Travel Pillow    2 of 2 met   64 USD
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   2 of 2 met   58 USD
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw 1 not known  71 USD
+  ashablecovers (runner-up)
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened. [search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less than 400 g". Page: https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool". No page named. Not confirmed.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls
+    (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars,
+    tires, child seats).
+  - Removed, not confirmed: "Sorrel Wedge" by Sorrel. Limit "no wool". No page named.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2 opened. Also 1 from the
+    maker. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page: /home/ann/discern/store/runs/20261224T151500Z-travel-pillow-for-night-trains.html
+
+All products
+10 considered · 8 not removed · 2 removed
+dealbreaker rules:
+  - no remote control
+
+Larch Soft Travel Pillow Series 900 · Larch (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Mango Cloud Neck Rest for Trains XL · Mango (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Sandalwoodtravelpillowwithwashablecovers · Sandalwood (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+松木旅行枕 五号 · 松木
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Nettle Firm Side Sleeper Cushion 22 · Nettle
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Olive Feather Free Travel Roll Plus · Olive
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Poplar Memory Foam Half Moon Mark 4 · Poplar
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+Quince Inflatable Neck Support Mini · Quince
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Rattan Rest (✗ removed)
+  Fund — · Cons 0 · Evid 0.18 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less than 400 g". Page: https://rattan.example/rest
+Sorrel Wedge (✗ removed)
+  Fund — · Cons 1 · Evid 0.09 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no wool". No page named. Not confirmed.
+
+===== 80 columns, page 1
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series 900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A (verify at checkout).
+
+Larch Soft Travel Pillow Series 900 (pick) against Mango Cloud Neck Rest for
+  Trains XL
+  Better:      holds the head up in a train, stays cool for a whole night, cover
+               can be washed at 60 °C
+  Cannot say:  packs into one jacket pocket, no smell after the first day
+
+We know 38 of 48 answers. 1 of them rests on a search result only.
+Rivals 1 to 2 of 7
+
+Holds the head up in a train (must). Enough: 90 minutes without a stiff neck
+  Larch Soft Travel Pillow    ████████████│████████  5 great [2+]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████████│████░░░░  4 good [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████████│░░░░░░░░  3 meets [1]
+  ashablecovers (runner-up)
+Stays cool for a whole night. Enough: 8 hours without a wet neck
+  Larch Soft Travel Pillow    ████████████│░░░░░░░░  3 meets [1]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████░░░░│░░░░░░░░  2 weak [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████████│████░░░░  4 good [2+]
+  ashablecovers (runner-up)
+Packs into one jacket pocket (must). Enough: 20 cm or less when it is packed
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [1]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ············│········  ? page blocked
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████░░░░│░░░░░░░░  2 weak [1]
+  ashablecovers (runner-up)
+Cover can be washed at 60 °C. Enough: 10 washes without damage
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [2+]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████████│░░░░░░░░  3 meets [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████████│████████  5 great [1]
+  ashablecovers (runner-up)
+No smell after the first day. Enough: 24 hours in fresh air
+  Larch Soft Travel Pillow    ············│········  ? not looked up
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████████│████░░░░  4 good [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+  ashablecovers (runner-up)
+Keeps its shape for one year (added). Enough: 12 months of weekly use
+  Larch Soft Travel Pillow    ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ············│········  ? sources differ
+  ashablecovers (runner-up)
+
+Hard limits and price seen
+  Larch Soft Travel Pillow    2 of 2 met   64 USD
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   2 of 2 met   58 USD
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw 1 not known  71 USD
+  ashablecovers (runner-up)
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less than 400 g". Page:
+    https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool". No page named. Not confirmed.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Removed, not confirmed: "Sorrel Wedge" by Sorrel. Limit "no wool". No page
+    named.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2
+    opened. Also 1 from the maker. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T151500Z-travel-pillow-for-night-trains.html
+
+All products
+10 considered · 8 not removed · 2 removed
+dealbreaker rules:
+  - no remote control
+
+Larch Soft Travel Pillow Series 900 · Larch (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Mango Cloud Neck Rest for Trains XL · Mango (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Sandalwoodtravelpillowwithwashablecovers · Sandalwood (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+松木旅行枕 五号 · 松木
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Nettle Firm Side Sleeper Cushion 22 · Nettle
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Olive Feather Free Travel Roll Plus · Olive
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Poplar Memory Foam Half Moon Mark 4 · Poplar
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+Quince Inflatable Neck Support Mini · Quince
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Rattan Rest (✗ removed)
+  Fund — · Cons 0 · Evid 0.18 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less than 400 g". Page:
+      https://rattan.example/rest
+Sorrel Wedge (✗ removed)
+  Fund — · Cons 1 · Evid 0.09 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no wool". No page named. Not confirmed.
+
+===== 80 columns, page 2
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series 900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A (verify at checkout).
+
+Larch Soft Travel Pillow Series 900 (pick) against Mango Cloud Neck Rest for
+  Trains XL
+  Better:      holds the head up in a train, stays cool for a whole night, cover
+               can be washed at 60 °C
+  Cannot say:  packs into one jacket pocket, no smell after the first day
+
+We know 38 of 48 answers. 1 of them rests on a search result only.
+Rivals 3 to 4 of 7
+
+Holds the head up in a train (must). Enough: 90 minutes without a stiff neck
+  Larch Soft Travel Pillow    ████████████│████████  5 great [2+]
+  Series 900 (pick)
+  松木旅行枕 五号             ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [search]
+  Nettle Firm Side Sleeper    ████████░░░░│░░░░░░░░  2 weak [1]
+  Cushion 22
+Stays cool for a whole night. Enough: 8 hours without a wet neck
+  Larch Soft Travel Pillow    ████████████│░░░░░░░░  3 meets [1]
+  Series 900 (pick)
+  松木旅行枕 五号             ············│········  ? not found
+  Nettle Firm Side Sleeper    ████████████│░░░░░░░░  3 meets [1]
+  Cushion 22
+Packs into one jacket pocket (must). Enough: 20 cm or less when it is packed
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [1]
+  Series 900 (pick)
+  松木旅行枕 五号             ████████████│████░░░░  4 good [1]
+  Nettle Firm Side Sleeper    ████░░░░░░░░│░░░░░░░░  1 poor [1]
+  Cushion 22
+Cover can be washed at 60 °C. Enough: 10 washes without damage
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [2+]
+  Series 900 (pick)
+  松木旅行枕 五号             ············│········  ? no source
+  Nettle Firm Side Sleeper    ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Cushion 22
+No smell after the first day. Enough: 24 hours in fresh air
+  Larch Soft Travel Pillow    ············│········  ? not looked up
+  Series 900 (pick)
+  松木旅行枕 五号             ············│········  ? not found
+  Nettle Firm Side Sleeper    ████████████│░░░░░░░░  3 meets [1]
+  Cushion 22
+Keeps its shape for one year (added). Enough: 12 months of weekly use
+  Larch Soft Travel Pillow    ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Series 900 (pick)
+  松木旅行枕 五号             ············│········  ? not looked up
+  Nettle Firm Side Sleeper    ████████████│████░░░░  4 good [1]
+  Cushion 22
+
+Hard limits and price seen
+  Larch Soft Travel Pillow    2 of 2 met  64 USD
+  Series 900 (pick)
+  松木旅行枕 五号             2 of 2 met  not found
+  Nettle Firm Side Sleeper    2 of 2 met  45 USD
+  Cushion 22
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less than 400 g". Page:
+    https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool". No page named. Not confirmed.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Removed, not confirmed: "Sorrel Wedge" by Sorrel. Limit "no wool". No page
+    named.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2
+    opened. Also 1 from the maker. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T151500Z-travel-pillow-for-night-trains.html
+
+All products
+10 considered · 8 not removed · 2 removed
+dealbreaker rules:
+  - no remote control
+
+Larch Soft Travel Pillow Series 900 · Larch (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Mango Cloud Neck Rest for Trains XL · Mango (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Sandalwoodtravelpillowwithwashablecovers · Sandalwood (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+松木旅行枕 五号 · 松木
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Nettle Firm Side Sleeper Cushion 22 · Nettle
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Olive Feather Free Travel Roll Plus · Olive
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Poplar Memory Foam Half Moon Mark 4 · Poplar
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+Quince Inflatable Neck Support Mini · Quince
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Rattan Rest (✗ removed)
+  Fund — · Cons 0 · Evid 0.18 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less than 400 g". Page:
+      https://rattan.example/rest
+Sorrel Wedge (✗ removed)
+  Fund — · Cons 1 · Evid 0.09 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no wool". No page named. Not confirmed.
+
+===== 80 columns, page 3
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series 900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A (verify at checkout).
+
+Larch Soft Travel Pillow Series 900 (pick) against Mango Cloud Neck Rest for
+  Trains XL
+  Better:      holds the head up in a train, stays cool for a whole night, cover
+               can be washed at 60 °C
+  Cannot say:  packs into one jacket pocket, no smell after the first day
+
+We know 38 of 48 answers. 1 of them rests on a search result only.
+Rivals 5 to 6 of 7
+
+Holds the head up in a train (must). Enough: 90 minutes without a stiff neck
+  Larch Soft Travel Pillow    ████████████│████████  5 great [2+]
+  Series 900 (pick)
+  Olive Feather Free Travel   ████░░░░░░░░│░░░░░░░░  1 poor [1]
+  Roll Plus
+  Poplar Memory Foam Half     ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+  Moon Mark 4
+Stays cool for a whole night. Enough: 8 hours without a wet neck
+  Larch Soft Travel Pillow    ████████████│░░░░░░░░  3 meets [1]
+  Series 900 (pick)
+  Olive Feather Free Travel   ████████████│░░░░░░░░  3 meets [1]
+  Roll Plus
+  Poplar Memory Foam Half     ████░░░░░░░░│░░░░░░░░  1 poor [1]
+  Moon Mark 4
+Packs into one jacket pocket (must). Enough: 20 cm or less when it is packed
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [1]
+  Series 900 (pick)
+  Olive Feather Free Travel   ████████████│████████  5 great [2+]
+  Roll Plus
+  Poplar Memory Foam Half     ░░░░░░░░░░░░│░░░░░░░░  0 none [1]
+  Moon Mark 4
+Cover can be washed at 60 °C. Enough: 10 washes without damage
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [2+]
+  Series 900 (pick)
+  Olive Feather Free Travel   ············│········  ? not found
+  Roll Plus
+  Poplar Memory Foam Half     ▒▒▒▒▒▒▒▒░░░░│░░░░░░░░  2 weak [maker]
+  Moon Mark 4
+No smell after the first day. Enough: 24 hours in fresh air
+  Larch Soft Travel Pillow    ············│········  ? not looked up
+  Series 900 (pick)
+  Olive Feather Free Travel   ████████░░░░│░░░░░░░░  2 weak [1]
+  Roll Plus
+  Poplar Memory Foam Half     ████░░░░░░░░│░░░░░░░░  1 poor [1]
+  Moon Mark 4
+Keeps its shape for one year (added). Enough: 12 months of weekly use
+  Larch Soft Travel Pillow    ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Series 900 (pick)
+  Olive Feather Free Travel   ············│········  ? not found
+  Roll Plus
+  Poplar Memory Foam Half     ████████████│████░░░░  4 good [1]
+  Moon Mark 4
+
+Hard limits and price seen
+  Larch Soft Travel Pillow    2 of 2 met   64 USD
+  Series 900 (pick)
+  Olive Feather Free Travel   1 not known  39 USD
+  Roll Plus
+  Poplar Memory Foam Half     2 of 2 met   52 USD
+  Moon Mark 4
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less than 400 g". Page:
+    https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool". No page named. Not confirmed.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Removed, not confirmed: "Sorrel Wedge" by Sorrel. Limit "no wool". No page
+    named.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2
+    opened. Also 1 from the maker. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T151500Z-travel-pillow-for-night-trains.html
+
+All products
+10 considered · 8 not removed · 2 removed
+dealbreaker rules:
+  - no remote control
+
+Larch Soft Travel Pillow Series 900 · Larch (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Mango Cloud Neck Rest for Trains XL · Mango (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Sandalwoodtravelpillowwithwashablecovers · Sandalwood (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+松木旅行枕 五号 · 松木
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Nettle Firm Side Sleeper Cushion 22 · Nettle
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Olive Feather Free Travel Roll Plus · Olive
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Poplar Memory Foam Half Moon Mark 4 · Poplar
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+Quince Inflatable Neck Support Mini · Quince
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Rattan Rest (✗ removed)
+  Fund — · Cons 0 · Evid 0.18 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less than 400 g". Page:
+      https://rattan.example/rest
+Sorrel Wedge (✗ removed)
+  Fund — · Cons 1 · Evid 0.09 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no wool". No page named. Not confirmed.
+
+===== 80 columns, page 4
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series 900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A (verify at checkout).
+
+Larch Soft Travel Pillow Series 900 (pick) against Mango Cloud Neck Rest for
+  Trains XL
+  Better:      holds the head up in a train, stays cool for a whole night, cover
+               can be washed at 60 °C
+  Cannot say:  packs into one jacket pocket, no smell after the first day
+
+We know 38 of 48 answers. 1 of them rests on a search result only.
+Rival 7 of 7
+
+Holds the head up in a train (must). Enough: 90 minutes without a stiff neck
+  Larch Soft Travel Pillow    ████████████│████████  5 great [2+]
+  Series 900 (pick)
+  Quince Inflatable Neck      ████████░░░░│░░░░░░░░  2 weak [1]
+  Support Mini
+Stays cool for a whole night. Enough: 8 hours without a wet neck
+  Larch Soft Travel Pillow    ████████████│░░░░░░░░  3 meets [1]
+  Series 900 (pick)
+  Quince Inflatable Neck      ████████████│████░░░░  4 good [1]
+  Support Mini
+Packs into one jacket pocket (must). Enough: 20 cm or less when it is packed
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [1]
+  Series 900 (pick)
+  Quince Inflatable Neck      ████████████│████████  5 great [1]
+  Support Mini
+Cover can be washed at 60 °C. Enough: 10 washes without damage
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [2+]
+  Series 900 (pick)
+  Quince Inflatable Neck      ············│········  ? page blocked
+  Support Mini
+No smell after the first day. Enough: 24 hours in fresh air
+  Larch Soft Travel Pillow    ············│········  ? not looked up
+  Series 900 (pick)
+  Quince Inflatable Neck      ████████████│░░░░░░░░  3 meets [1]
+  Support Mini
+Keeps its shape for one year (added). Enough: 12 months of weekly use
+  Larch Soft Travel Pillow    ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Series 900 (pick)
+  Quince Inflatable Neck      ████████░░░░│░░░░░░░░  2 weak [1]
+  Support Mini
+
+Hard limits and price seen
+  Larch Soft Travel Pillow    2 of 2 met  64 USD
+  Series 900 (pick)
+  Quince Inflatable Neck      2 of 2 met  19 USD
+  Support Mini
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less than 400 g". Page:
+    https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool". No page named. Not confirmed.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Removed, not confirmed: "Sorrel Wedge" by Sorrel. Limit "no wool". No page
+    named.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2
+    opened. Also 1 from the maker. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T151500Z-travel-pillow-for-night-trains.html
+
+All products
+10 considered · 8 not removed · 2 removed
+dealbreaker rules:
+  - no remote control
+
+Larch Soft Travel Pillow Series 900 · Larch (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Mango Cloud Neck Rest for Trains XL · Mango (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Sandalwoodtravelpillowwithwashablecovers · Sandalwood (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+松木旅行枕 五号 · 松木
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Nettle Firm Side Sleeper Cushion 22 · Nettle
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Olive Feather Free Travel Roll Plus · Olive
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Poplar Memory Foam Half Moon Mark 4 · Poplar
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+Quince Inflatable Neck Support Mini · Quince
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Rattan Rest (✗ removed)
+  Fund — · Cons 0 · Evid 0.18 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less than 400 g". Page:
+      https://rattan.example/rest
+Sorrel Wedge (✗ removed)
+  Fund — · Cons 1 · Evid 0.09 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no wool". No page named. Not confirmed.
+
+===== 75 columns, page 1
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series 900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A (verify at checkout).
+
+Larch Soft Travel Pillow Series 900 (pick) against Mango Cloud Neck Rest
+  for Trains XL
+  Better:      holds the head up in a train, stays cool for a whole night,
+               cover can be washed at 60 °C
+  Cannot say:  packs into one jacket pocket, no smell after the first day
+
+We know 38 of 48 answers. 1 of them rests on a search result only.
+Rivals 1 to 2 of 7
+
+Holds the head up in a train (must). Enough: 90 minutes without a stiff
+  neck
+  Larch Soft Travel Pillow    ████████████│████████  5 great [2+]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████████│████░░░░  4 good [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████████│░░░░░░░░  3 meets [1]
+  ashablecovers (runner-up)
+Stays cool for a whole night. Enough: 8 hours without a wet neck
+  Larch Soft Travel Pillow    ████████████│░░░░░░░░  3 meets [1]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████░░░░│░░░░░░░░  2 weak [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████████│████░░░░  4 good [2+]
+  ashablecovers (runner-up)
+Packs into one jacket pocket (must). Enough: 20 cm or less when it is
+  packed
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [1]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ············│········  ? page blocked
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████░░░░│░░░░░░░░  2 weak [1]
+  ashablecovers (runner-up)
+Cover can be washed at 60 °C. Enough: 10 washes without damage
+  Larch Soft Travel Pillow    ████████████│████░░░░  4 good [2+]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████████│░░░░░░░░  3 meets [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ████████████│████████  5 great [1]
+  ashablecovers (runner-up)
+No smell after the first day. Enough: 24 hours in fresh air
+  Larch Soft Travel Pillow    ············│········  ? not looked up
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ████████████│████░░░░  4 good [1]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+  ashablecovers (runner-up)
+Keeps its shape for one year (added). Enough: 12 months of weekly use
+  Larch Soft Travel Pillow    ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw ············│········  ? sources differ
+  ashablecovers (runner-up)
+
+Hard limits and price seen
+  Larch Soft Travel Pillow    2 of 2 met   64 USD
+  Series 900 (pick)
+  Mango Cloud Neck Rest for   2 of 2 met   58 USD
+  Trains XL (runner-up)
+  Sandalwoodtravelpillowwithw 1 not known  71 USD
+  ashablecovers (runner-up)
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less than 400 g". Page:
+    https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool". No page named. Not confirmed.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Removed, not confirmed: "Sorrel Wedge" by Sorrel. Limit "no wool". No
+    page named.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2
+    opened. Also 1 from the maker. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T151500Z-travel-pillow-for-night-trains.html
+
+All products
+10 considered · 8 not removed · 2 removed
+dealbreaker rules:
+  - no remote control
+
+Larch Soft Travel Pillow Series 900 · Larch (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Mango Cloud Neck Rest for Trains XL · Mango (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Sandalwoodtravelpillowwithwashablecovers · Sandalwood (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+松木旅行枕 五号 · 松木
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Nettle Firm Side Sleeper Cushion 22 · Nettle
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Olive Feather Free Travel Roll Plus · Olive
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Poplar Memory Foam Half Moon Mark 4 · Poplar
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+Quince Inflatable Neck Support Mini · Quince
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Rattan Rest (✗ removed)
+  Fund — · Cons 0 · Evid 0.18 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less than 400 g". Page:
+      https://rattan.example/rest
+Sorrel Wedge (✗ removed)
+  Fund — · Cons 1 · Evid 0.09 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no wool". No page named. Not confirmed.
+
+===== 74 columns, page 1
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series 900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A (verify at checkout).
+
+Larch Soft Travel Pillow Series 900 (pick) against Mango Cloud Neck Rest
+  for Trains XL
+  Better:      holds the head up in a train, stays cool for a whole night,
+               cover can be washed at 60 °C
+  Cannot say:  packs into one jacket pocket, no smell after the first day
+
+We know 38 of 48 answers. 1 of them rests on a search result only.
+Rivals 1 to 2 of 7
+
+Holds the head up in a train (must)
+Enough: 90 minutes without a stiff neck
+ Larch Soft Travel Pillow Series 900 (pick)
+ ████████████│████████  5 great [2+]
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+Stays cool for a whole night
+Enough: 8 hours without a wet neck
+ Larch Soft Travel Pillow Series 900 (pick)
+ ████████████│░░░░░░░░  3 meets [1]
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ ████████████│████░░░░  4 good [2+]
+Packs into one jacket pocket (must)
+Enough: 20 cm or less when it is packed
+ Larch Soft Travel Pillow Series 900 (pick)
+ ████████████│████░░░░  4 good [1]
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ ············│········  ? page blocked
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+Cover can be washed at 60 °C
+Enough: 10 washes without damage
+ Larch Soft Travel Pillow Series 900 (pick)
+ ████████████│████░░░░  4 good [2+]
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ ████████████│████████  5 great [1]
+No smell after the first day
+Enough: 24 hours in fresh air
+ Larch Soft Travel Pillow Series 900 (pick)
+ ············│········  ? not looked up
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+Keeps its shape for one year (added)
+Enough: 12 months of weekly use
+ Larch Soft Travel Pillow Series 900 (pick)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ ············│········  ? sources differ
+
+Hard limits and price seen
+ Larch Soft Travel Pillow Series 900 (pick)
+ 2 of 2 met  64 USD
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ 2 of 2 met  58 USD
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ 1 not known  71 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less than 400 g". Page:
+    https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool". No page named. Not confirmed.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Removed, not confirmed: "Sorrel Wedge" by Sorrel. Limit "no wool". No
+    page named.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2
+    opened. Also 1 from the maker. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T151500Z-travel-pillow-for-night-trains.html
+
+All products
+10 considered · 8 not removed · 2 removed
+dealbreaker rules:
+  - no remote control
+
+Larch Soft Travel Pillow Series 900 · Larch (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Mango Cloud Neck Rest for Trains XL · Mango (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Sandalwoodtravelpillowwithwashablecovers · Sandalwood (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+松木旅行枕 五号 · 松木
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Nettle Firm Side Sleeper Cushion 22 · Nettle
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Olive Feather Free Travel Roll Plus · Olive
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Poplar Memory Foam Half Moon Mark 4 · Poplar
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+Quince Inflatable Neck Support Mini · Quince
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Rattan Rest (✗ removed)
+  Fund — · Cons 0 · Evid 0.18 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less than 400 g". Page:
+      https://rattan.example/rest
+Sorrel Wedge (✗ removed)
+  Fund — · Cons 1 · Evid 0.09 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no wool". No page named. Not confirmed.
+
+===== 60 columns, page 1
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series 900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A (verify at checkout).
+
+Larch Soft Travel Pillow Series 900 (pick) against Mango
+  Cloud Neck Rest for Trains XL
+  Better:      holds the head up in a train, stays cool for
+               a whole night, cover can be washed at 60 °C
+  Cannot say:  packs into one jacket pocket, no smell after
+               the first day
+
+We know 38 of 48 answers. 1 of them rests on a search result
+only.
+Rivals 1 to 2 of 7
+
+Holds the head up in a train (must)
+Enough: 90 minutes without a stiff neck
+ Larch Soft Travel Pillow Series 900 (pick)
+ ████████████│████████  5 great [2+]
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+Stays cool for a whole night
+Enough: 8 hours without a wet neck
+ Larch Soft Travel Pillow Series 900 (pick)
+ ████████████│░░░░░░░░  3 meets [1]
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ ████████████│████░░░░  4 good [2+]
+Packs into one jacket pocket (must)
+Enough: 20 cm or less when it is packed
+ Larch Soft Travel Pillow Series 900 (pick)
+ ████████████│████░░░░  4 good [1]
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ ············│········  ? page blocked
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+Cover can be washed at 60 °C
+Enough: 10 washes without damage
+ Larch Soft Travel Pillow Series 900 (pick)
+ ████████████│████░░░░  4 good [2+]
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ ████████████│████████  5 great [1]
+No smell after the first day
+Enough: 24 hours in fresh air
+ Larch Soft Travel Pillow Series 900 (pick)
+ ············│········  ? not looked up
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+Keeps its shape for one year (added)
+Enough: 12 months of weekly use
+ Larch Soft Travel Pillow Series 900 (pick)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ ············│········  ? sources differ
+
+Hard limits and price seen
+ Larch Soft Travel Pillow Series 900 (pick)
+ 2 of 2 met  64 USD
+ Mango Cloud Neck Rest for Trains XL (runner-up)
+ 2 of 2 met  58 USD
+ Sandalwoodtravelpillowwithwashablecovers (runner-up)
+ 1 not known  71 USD
+
+█ rests on independent pages that were opened
+▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened.
+[1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less than 400 g". Page:
+    https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool". No page named. Not
+    confirmed.
+
+Facts
+  - Recall: Discern does not check this. Look yourself
+    before you buy: www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food, medicine, medical
+    devices), www.nhtsa.gov/recalls (cars, tires, child
+    seats).
+  - Removed, not confirmed: "Sorrel Wedge" by Sorrel. Limit
+    "no wool". No page named.
+  - Sources: 2 counted as independent (site-a.example,
+    site-b.example), 2 opened. Also 1 from the maker.
+    Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T151500Z-travel-pillow-for-night-trains.html
+
+All products
+10 considered · 8 not removed · 2 removed
+dealbreaker rules:
+  - no remote control
+
+Larch Soft Travel Pillow Series 900 · Larch (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Mango Cloud Neck Rest for Trains XL · Mango (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Sandalwoodtravelpillowwithwashablecovers · Sandalwood
+  (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+松木旅行枕 五号 · 松木
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Nettle Firm Side Sleeper Cushion 22 · Nettle
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Olive Feather Free Travel Roll Plus · Olive
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Poplar Memory Foam Half Moon Mark 4 · Poplar
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+Quince Inflatable Neck Support Mini · Quince
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Rattan Rest (✗ removed)
+  Fund — · Cons 0 · Evid 0.18 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less than 400 g". Page:
+      https://rattan.example/rest
+Sorrel Wedge (✗ removed)
+  Fund — · Cons 1 · Evid 0.09 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no wool". No page named. Not
+      confirmed.
+
+===== 40 columns, page 1
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no
+product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series
+900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A
+(verify at checkout).
+
+Larch Soft Travel Pillow Series 900
+  (pick) against Mango Cloud Neck Rest
+  for Trains XL
+  Better:      holds the head up in a
+               train, stays cool for a
+               whole night, cover can be
+               washed at 60 °C
+  Cannot say:  packs into one jacket
+               pocket, no smell after
+               the first day
+
+We know 38 of 48 answers. 1 of them
+rests on a search result only.
+Rivals 1 to 2 of 7
+
+Holds the head up in a train (must)
+Enough: 90 minutes without a stiff neck
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│████████  5 great [2+]
+ Mango Cloud Neck Rest for Trains XL
+ (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Sandalwoodtravelpillowwithwashablecover
+ s (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+Stays cool for a whole night
+Enough: 8 hours without a wet neck
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│░░░░░░░░  3 meets [1]
+ Mango Cloud Neck Rest for Trains XL
+ (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ Sandalwoodtravelpillowwithwashablecover
+ s (runner-up)
+ ████████████│████░░░░  4 good [2+]
+Packs into one jacket pocket (must)
+Enough: 20 cm or less when it is packed
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│████░░░░  4 good [1]
+ Mango Cloud Neck Rest for Trains XL
+ (runner-up)
+ ············│········  ? page blocked
+ Sandalwoodtravelpillowwithwashablecover
+ s (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+Cover can be washed at 60 °C
+Enough: 10 washes without damage
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│████░░░░  4 good [2+]
+ Mango Cloud Neck Rest for Trains XL
+ (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ Sandalwoodtravelpillowwithwashablecover
+ s (runner-up)
+ ████████████│████████  5 great [1]
+No smell after the first day
+Enough: 24 hours in fresh air
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ············│········  ? not looked up
+ Mango Cloud Neck Rest for Trains XL
+ (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Sandalwoodtravelpillowwithwashablecover
+ s (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+Keeps its shape for one year (added)
+Enough: 12 months of weekly use
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Mango Cloud Neck Rest for Trains XL
+ (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Sandalwoodtravelpillowwithwashablecover
+ s (runner-up)
+ ············│········  ? sources differ
+
+Hard limits and price seen
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ 2 of 2 met  64 USD
+ Mango Cloud Neck Rest for Trains XL
+ (runner-up)
+ 2 of 2 met  58 USD
+ Sandalwoodtravelpillowwithwashablecover
+ s (runner-up)
+ 1 not known  71 USD
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources,
+  page opened.
+[1] one such source.
+[paid] a paid page, no independent page
+  opened.
+[maker] a page of the maker, no
+  independent page opened.
+[search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less
+    than 400 g". Page:
+    https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool".
+    No page named. Not confirmed.
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Removed, not confirmed: "Sorrel
+    Wedge" by Sorrel. Limit "no wool".
+    No page named.
+  - Sources: 2 counted as independent
+    (site-a.example, site-b.example), 2
+    opened. Also 1 from the maker.
+    Discern did not check who owns them.
+  - Newest page about the pick:
+    2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T151500Z-travel-pillow-for-night
+-trains.html
+
+All products
+10 considered · 8 not removed · 2
+removed
+dealbreaker rules:
+  - no remote control
+
+Larch Soft Travel Pillow Series 900 ·
+  Larch (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Mango Cloud Neck Rest for Trains XL ·
+  Mango (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+Sandalwoodtravelpillowwithwashablecovers
+  · Sandalwood (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 ·
+  Clean 0.90
+松木旅行枕 五号 · 松木
+  Fund 0.65 · Cons 3 · Evid 0.63 ·
+  Clean 0.90
+Nettle Firm Side Sleeper Cushion 22 ·
+  Nettle
+  Fund 0.58 · Cons 0 · Evid 0.54 ·
+  Clean 0.90
+Olive Feather Free Travel Roll Plus ·
+  Olive
+  Fund 0.51 · Cons 1 · Evid 0.45 ·
+  Clean 0.90
+Poplar Memory Foam Half Moon Mark 4 ·
+  Poplar
+  Fund 0.44 · Cons 2 · Evid 0.36 ·
+  Clean 0.90
+Quince Inflatable Neck Support Mini ·
+  Quince
+  Fund 0.37 · Cons 3 · Evid 0.27 ·
+  Clean 0.90
+Rattan Rest (✗ removed)
+  Fund — · Cons 0 · Evid 0.18 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less
+      than 400 g". Page:
+      https://rattan.example/rest
+Sorrel Wedge (✗ removed)
+  Fund — · Cons 1 · Evid 0.09 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no
+      wool". No page named. Not
+      confirmed.
+
+===== 40 columns, page 2
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no
+product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series
+900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A
+(verify at checkout).
+
+Larch Soft Travel Pillow Series 900
+  (pick) against Mango Cloud Neck Rest
+  for Trains XL
+  Better:      holds the head up in a
+               train, stays cool for a
+               whole night, cover can be
+               washed at 60 °C
+  Cannot say:  packs into one jacket
+               pocket, no smell after
+               the first day
+
+We know 38 of 48 answers. 1 of them
+rests on a search result only.
+Rivals 3 to 4 of 7
+
+Holds the head up in a train (must)
+Enough: 90 minutes without a stiff neck
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│████████  5 great [2+]
+ 松木旅行枕 五号
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [search]
+ Nettle Firm Side Sleeper Cushion 22
+ ████████░░░░│░░░░░░░░  2 weak [1]
+Stays cool for a whole night
+Enough: 8 hours without a wet neck
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│░░░░░░░░  3 meets [1]
+ 松木旅行枕 五号
+ ············│········  ? not found
+ Nettle Firm Side Sleeper Cushion 22
+ ████████████│░░░░░░░░  3 meets [1]
+Packs into one jacket pocket (must)
+Enough: 20 cm or less when it is packed
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│████░░░░  4 good [1]
+ 松木旅行枕 五号
+ ████████████│████░░░░  4 good [1]
+ Nettle Firm Side Sleeper Cushion 22
+ ████░░░░░░░░│░░░░░░░░  1 poor [1]
+Cover can be washed at 60 °C
+Enough: 10 washes without damage
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│████░░░░  4 good [2+]
+ 松木旅行枕 五号
+ ············│········  ? no source
+ Nettle Firm Side Sleeper Cushion 22
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+No smell after the first day
+Enough: 24 hours in fresh air
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ············│········  ? not looked up
+ 松木旅行枕 五号
+ ············│········  ? not found
+ Nettle Firm Side Sleeper Cushion 22
+ ████████████│░░░░░░░░  3 meets [1]
+Keeps its shape for one year (added)
+Enough: 12 months of weekly use
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ 松木旅行枕 五号
+ ············│········  ? not looked up
+ Nettle Firm Side Sleeper Cushion 22
+ ████████████│████░░░░  4 good [1]
+
+Hard limits and price seen
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ 2 of 2 met  64 USD
+ 松木旅行枕 五号
+ 2 of 2 met  not found
+ Nettle Firm Side Sleeper Cushion 22
+ 2 of 2 met  45 USD
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources,
+  page opened.
+[1] one such source.
+[paid] a paid page, no independent page
+  opened.
+[maker] a page of the maker, no
+  independent page opened.
+[search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less
+    than 400 g". Page:
+    https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool".
+    No page named. Not confirmed.
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Removed, not confirmed: "Sorrel
+    Wedge" by Sorrel. Limit "no wool".
+    No page named.
+  - Sources: 2 counted as independent
+    (site-a.example, site-b.example), 2
+    opened. Also 1 from the maker.
+    Discern did not check who owns them.
+  - Newest page about the pick:
+    2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T151500Z-travel-pillow-for-night
+-trains.html
+
+All products
+10 considered · 8 not removed · 2
+removed
+dealbreaker rules:
+  - no remote control
+
+Larch Soft Travel Pillow Series 900 ·
+  Larch (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Mango Cloud Neck Rest for Trains XL ·
+  Mango (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+Sandalwoodtravelpillowwithwashablecovers
+  · Sandalwood (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 ·
+  Clean 0.90
+松木旅行枕 五号 · 松木
+  Fund 0.65 · Cons 3 · Evid 0.63 ·
+  Clean 0.90
+Nettle Firm Side Sleeper Cushion 22 ·
+  Nettle
+  Fund 0.58 · Cons 0 · Evid 0.54 ·
+  Clean 0.90
+Olive Feather Free Travel Roll Plus ·
+  Olive
+  Fund 0.51 · Cons 1 · Evid 0.45 ·
+  Clean 0.90
+Poplar Memory Foam Half Moon Mark 4 ·
+  Poplar
+  Fund 0.44 · Cons 2 · Evid 0.36 ·
+  Clean 0.90
+Quince Inflatable Neck Support Mini ·
+  Quince
+  Fund 0.37 · Cons 3 · Evid 0.27 ·
+  Clean 0.90
+Rattan Rest (✗ removed)
+  Fund — · Cons 0 · Evid 0.18 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less
+      than 400 g". Page:
+      https://rattan.example/rest
+Sorrel Wedge (✗ removed)
+  Fund — · Cons 1 · Evid 0.09 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no
+      wool". No page named. Not
+      confirmed.
+
+===== 40 columns, page 3
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no
+product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series
+900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A
+(verify at checkout).
+
+Larch Soft Travel Pillow Series 900
+  (pick) against Mango Cloud Neck Rest
+  for Trains XL
+  Better:      holds the head up in a
+               train, stays cool for a
+               whole night, cover can be
+               washed at 60 °C
+  Cannot say:  packs into one jacket
+               pocket, no smell after
+               the first day
+
+We know 38 of 48 answers. 1 of them
+rests on a search result only.
+Rivals 5 to 6 of 7
+
+Holds the head up in a train (must)
+Enough: 90 minutes without a stiff neck
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│████████  5 great [2+]
+ Olive Feather Free Travel Roll Plus
+ ████░░░░░░░░│░░░░░░░░  1 poor [1]
+ Poplar Memory Foam Half Moon Mark 4
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+Stays cool for a whole night
+Enough: 8 hours without a wet neck
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│░░░░░░░░  3 meets [1]
+ Olive Feather Free Travel Roll Plus
+ ████████████│░░░░░░░░  3 meets [1]
+ Poplar Memory Foam Half Moon Mark 4
+ ████░░░░░░░░│░░░░░░░░  1 poor [1]
+Packs into one jacket pocket (must)
+Enough: 20 cm or less when it is packed
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│████░░░░  4 good [1]
+ Olive Feather Free Travel Roll Plus
+ ████████████│████████  5 great [2+]
+ Poplar Memory Foam Half Moon Mark 4
+ ░░░░░░░░░░░░│░░░░░░░░  0 none [1]
+Cover can be washed at 60 °C
+Enough: 10 washes without damage
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│████░░░░  4 good [2+]
+ Olive Feather Free Travel Roll Plus
+ ············│········  ? not found
+ Poplar Memory Foam Half Moon Mark 4
+ ▒▒▒▒▒▒▒▒░░░░│░░░░░░░░  2 weak [maker]
+No smell after the first day
+Enough: 24 hours in fresh air
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ············│········  ? not looked up
+ Olive Feather Free Travel Roll Plus
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ Poplar Memory Foam Half Moon Mark 4
+ ████░░░░░░░░│░░░░░░░░  1 poor [1]
+Keeps its shape for one year (added)
+Enough: 12 months of weekly use
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Olive Feather Free Travel Roll Plus
+ ············│········  ? not found
+ Poplar Memory Foam Half Moon Mark 4
+ ████████████│████░░░░  4 good [1]
+
+Hard limits and price seen
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ 2 of 2 met  64 USD
+ Olive Feather Free Travel Roll Plus
+ 1 not known  39 USD
+ Poplar Memory Foam Half Moon Mark 4
+ 2 of 2 met  52 USD
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources,
+  page opened.
+[1] one such source.
+[paid] a paid page, no independent page
+  opened.
+[maker] a page of the maker, no
+  independent page opened.
+[search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less
+    than 400 g". Page:
+    https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool".
+    No page named. Not confirmed.
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Removed, not confirmed: "Sorrel
+    Wedge" by Sorrel. Limit "no wool".
+    No page named.
+  - Sources: 2 counted as independent
+    (site-a.example, site-b.example), 2
+    opened. Also 1 from the maker.
+    Discern did not check who owns them.
+  - Newest page about the pick:
+    2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T151500Z-travel-pillow-for-night
+-trains.html
+
+All products
+10 considered · 8 not removed · 2
+removed
+dealbreaker rules:
+  - no remote control
+
+Larch Soft Travel Pillow Series 900 ·
+  Larch (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Mango Cloud Neck Rest for Trains XL ·
+  Mango (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+Sandalwoodtravelpillowwithwashablecovers
+  · Sandalwood (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 ·
+  Clean 0.90
+松木旅行枕 五号 · 松木
+  Fund 0.65 · Cons 3 · Evid 0.63 ·
+  Clean 0.90
+Nettle Firm Side Sleeper Cushion 22 ·
+  Nettle
+  Fund 0.58 · Cons 0 · Evid 0.54 ·
+  Clean 0.90
+Olive Feather Free Travel Roll Plus ·
+  Olive
+  Fund 0.51 · Cons 1 · Evid 0.45 ·
+  Clean 0.90
+Poplar Memory Foam Half Moon Mark 4 ·
+  Poplar
+  Fund 0.44 · Cons 2 · Evid 0.36 ·
+  Clean 0.90
+Quince Inflatable Neck Support Mini ·
+  Quince
+  Fund 0.37 · Cons 3 · Evid 0.27 ·
+  Clean 0.90
+Rattan Rest (✗ removed)
+  Fund — · Cons 0 · Evid 0.18 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less
+      than 400 g". Page:
+      https://rattan.example/rest
+Sorrel Wedge (✗ removed)
+  Fund — · Cons 1 · Evid 0.09 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no
+      wool". No page named. Not
+      confirmed.
+
+===== 40 columns, page 4
+* Travel pillow for night trains
+WARNING (record only): 1 offer names no
+product.
+  - 1 offer names no product.
+
+Pick: Larch Soft Travel Pillow Series
+900 by Larch
+Recommended with caveats
+Confidence: 0.72
+Price of the pick: 64 USD at Shop A
+(verify at checkout).
+
+Larch Soft Travel Pillow Series 900
+  (pick) against Mango Cloud Neck Rest
+  for Trains XL
+  Better:      holds the head up in a
+               train, stays cool for a
+               whole night, cover can be
+               washed at 60 °C
+  Cannot say:  packs into one jacket
+               pocket, no smell after
+               the first day
+
+We know 38 of 48 answers. 1 of them
+rests on a search result only.
+Rival 7 of 7
+
+Holds the head up in a train (must)
+Enough: 90 minutes without a stiff neck
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│████████  5 great [2+]
+ Quince Inflatable Neck Support Mini
+ ████████░░░░│░░░░░░░░  2 weak [1]
+Stays cool for a whole night
+Enough: 8 hours without a wet neck
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│░░░░░░░░  3 meets [1]
+ Quince Inflatable Neck Support Mini
+ ████████████│████░░░░  4 good [1]
+Packs into one jacket pocket (must)
+Enough: 20 cm or less when it is packed
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│████░░░░  4 good [1]
+ Quince Inflatable Neck Support Mini
+ ████████████│████████  5 great [1]
+Cover can be washed at 60 °C
+Enough: 10 washes without damage
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ████████████│████░░░░  4 good [2+]
+ Quince Inflatable Neck Support Mini
+ ············│········  ? page blocked
+No smell after the first day
+Enough: 24 hours in fresh air
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ············│········  ? not looked up
+ Quince Inflatable Neck Support Mini
+ ████████████│░░░░░░░░  3 meets [1]
+Keeps its shape for one year (added)
+Enough: 12 months of weekly use
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Quince Inflatable Neck Support Mini
+ ████████░░░░│░░░░░░░░  2 weak [1]
+
+Hard limits and price seen
+ Larch Soft Travel Pillow Series 900
+ (pick)
+ 2 of 2 met  64 USD
+ Quince Inflatable Neck Support Mini
+ 2 of 2 met  19 USD
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources,
+  page opened.
+[1] one such source.
+[paid] a paid page, no independent page
+  opened.
+[maker] a page of the maker, no
+  independent page opened.
+[search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Rattan Rest
+    Breaks the must-have "weighs less
+    than 400 g". Page:
+    https://rattan.example/rest
+  ✗ Sorrel Wedge
+    Breaks the profile limit "no wool".
+    No page named. Not confirmed.
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Removed, not confirmed: "Sorrel
+    Wedge" by Sorrel. Limit "no wool".
+    No page named.
+  - Sources: 2 counted as independent
+    (site-a.example, site-b.example), 2
+    opened. Also 1 from the maker.
+    Discern did not check who owns them.
+  - Newest page about the pick:
+    2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: no wool.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T151500Z-travel-pillow-for-night
+-trains.html
+
+All products
+10 considered · 8 not removed · 2
+removed
+dealbreaker rules:
+  - no remote control
+
+Larch Soft Travel Pillow Series 900 ·
+  Larch (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Mango Cloud Neck Rest for Trains XL ·
+  Mango (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+Sandalwoodtravelpillowwithwashablecovers
+  · Sandalwood (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 ·
+  Clean 0.90
+松木旅行枕 五号 · 松木
+  Fund 0.65 · Cons 3 · Evid 0.63 ·
+  Clean 0.90
+Nettle Firm Side Sleeper Cushion 22 ·
+  Nettle
+  Fund 0.58 · Cons 0 · Evid 0.54 ·
+  Clean 0.90
+Olive Feather Free Travel Roll Plus ·
+  Olive
+  Fund 0.51 · Cons 1 · Evid 0.45 ·
+  Clean 0.90
+Poplar Memory Foam Half Moon Mark 4 ·
+  Poplar
+  Fund 0.44 · Cons 2 · Evid 0.36 ·
+  Clean 0.90
+Quince Inflatable Neck Support Mini ·
+  Quince
+  Fund 0.37 · Cons 3 · Evid 0.27 ·
+  Clean 0.90
+Rattan Rest (✗ removed)
+  Fund — · Cons 0 · Evid 0.18 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the must-have "weighs less
+      than 400 g". Page:
+      https://rattan.example/rest
+Sorrel Wedge (✗ removed)
+  Fund — · Cons 1 · Evid 0.09 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the profile limit "no
+      wool". No page named. Not
+      confirmed.

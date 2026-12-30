@@ -1,0 +1,181 @@
+{
+  "format": 1,
+  "id": "20261224T161500Z-names-of-all-kinds",
+  "need": "Café Überzug, señal",
+  "state": "ok",
+  "files": {
+    "report": "2867eeecfb0195df383048220a02faf91a9fc902f7b309faf1bcb6c987b75782",
+    "compare": "8994263471314dcae6fbf5edd0b7e5d9efa97419eb5c887769d5525da20ee016"
+  },
+  "check": { "version": "0.3.0", "rules": "1a2b3c4d", "line": "Check: no broken rule.", "broken": [] },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "Recommended with caveats" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "Café 2",
+  "confidence": 0.68,
+  "heading": "Pick: Café 2 by Alder™ Quiet® 5",
+  "labels": [
+    { "key": "p1", "product": "Café Überzug, señal", "maker": "15.6\" case, 40 < 50 dB & dry", "label": "runner-up" },
+    { "key": "p2", "product": "Café 2", "maker": "Alder™ Quiet® 5", "label": "pick" },
+    { "key": "p3", "product": "静音耳机 五号", "maker": "Café Überzug, señal", "label": "" },
+    { "key": "p4", "product": "سماعات هادئة 5", "maker": "Café 2", "label": "" },
+    { "key": "p5", "product": "אוזניות 5‏ שקטות", "maker": "静音耳机 五号", "label": "" },
+    { "key": "p6", "product": "Family 👨‍👩‍👧 set", "maker": "سماعات هادئة 5", "label": "" },
+    { "key": "p7", "product": "Cel·la Pro", "maker": "אוזניות 5‏ שקטות", "label": "" },
+    { "key": "p8", "product": "15.6\" case, 40 < 50 dB & dry", "maker": "Family 👨‍👩‍👧 set", "label": "" },
+    { "key": "p9", "product": "Alder™ Quiet® 5", "maker": "Cel·la Pro", "label": "" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).",
+    "Café Überzug, señal",
+    "Café 2",
+    "静音耳机 五号",
+    "سماعات هادئة 5",
+    "אוזניות 5‏ שקטות",
+    "Family 👨‍👩‍👧 set",
+    "Cel·la Pro",
+    "15.6\" case, 40 < 50 dB & dry",
+    "Alder™ Quiet® 5",
+    "Sources: 2 counted as independent (site-a.example, site-b.example), 2 opened. Discern did not check who owns them.",
+    "Newest page about the pick: 2026-11-02.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Safety product: no.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": { "shown": 2, "opened": 2, "stated": 2, "paid": 0, "maker": 0 },
+  "price": "120 USD at Cel·la Pro (verify at checkout)",
+  "table": {
+    "known": "We know 25 of 27 answers.",
+    "bar_key": "█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know  │ from here on it is enough",
+    "key": "[2+] two or more independent sources, page opened. [1] one such source. [maker] a page of the maker, no independent page opened. ? Discern does not know.",
+    "more": "",
+    "features": [
+      { "name": "静音耳机 五号", "mark": "must", "enough": "سماعات هادئة 5" },
+      { "name": "אוזניות 5‏ שקטות", "mark": "", "enough": "Family 👨‍👩‍👧 set" },
+      { "name": "15.6\" 40 < 50 dB & dry", "mark": "added", "enough": "15.6\" case, 40 < 50 dB & dry" }
+    ],
+    "products": [
+      {
+        "key": "p2",
+        "product": "Café 2",
+        "maker": "Alder™ Quiet® 5",
+        "label": "pick",
+        "cells": [
+          { "feature": "静音耳机 五号", "level": 5, "word": "great", "tag": "2+", "text": "5 great [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Café 2, 静音耳机 五号: 5 great [2+]. \"静音耳机 五号\" site-a.example, 2026-11-02, opened. site-b.example, 2026-10-11, opened." },
+          { "feature": "אוזניות 5‏ שקטות", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Café 2, אוזניות 5‏ שקטות: 2 weak [1]. \"سماعات هادئة 5\" site-a.example, 2026-11-02, opened." },
+          { "feature": "15.6\" 40 < 50 dB & dry", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Café 2, 15.6\" 40 < 50 dB & dry: 3 meets [1]. \"אוזניות 5‏ שקטות\" site-a.example, 2026-11-02, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "120 USD"
+      },
+      {
+        "key": "p1",
+        "product": "Café Überzug, señal",
+        "maker": "15.6\" case, 40 < 50 dB & dry",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "静音耳机 五号", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Café Überzug, señal, 静音耳机 五号: 3 meets [1]. \"Café 2\" site-a.example, 2026-11-02, opened." },
+          { "feature": "אוזניות 5‏ שקטות", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Café Überzug, señal, אוזניות 5‏ שקטות: 2 weak [1]. \"静音耳机 五号\" site-a.example, 2026-11-02, opened." },
+          { "feature": "15.6\" 40 < 50 dB & dry", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Café Überzug, señal, 15.6\" 40 < 50 dB & dry: 3 meets [1]. \"سماعات هادئة 5\" site-a.example, 2026-11-02, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "119 USD"
+      },
+      {
+        "key": "p3",
+        "product": "静音耳机 五号",
+        "maker": "Café Überzug, señal",
+        "label": "",
+        "cells": [
+          { "feature": "静音耳机 五号", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "静音耳机 五号, 静音耳机 五号: 3 meets [1]. \"سماعات هادئة 5\" site-a.example, 2026-11-02, opened." },
+          { "feature": "אוזניות 5‏ שקטות", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "静音耳机 五号, אוזניות 5‏ שקטות: 2 weak [1]. \"אוזניות 5‏ שקטות\" site-a.example, 2026-11-02, opened." },
+          { "feature": "15.6\" 40 < 50 dB & dry", "level": 4, "word": "good", "tag": "maker", "text": "4 good [maker]", "bar": 16, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░", "behind": "静音耳机 五号, 15.6\" 40 < 50 dB & dry: 4 good [maker]. \"Family 👨‍👩‍👧 set\" maker-c.example, 2026-01-20, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "118 USD"
+      },
+      {
+        "key": "p4",
+        "product": "سماعات هادئة 5",
+        "maker": "Café 2",
+        "label": "",
+        "cells": [
+          { "feature": "静音耳机 五号", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "سماعات هادئة 5, 静音耳机 五号: 3 meets [1]. \"אוזניות 5‏ שקטות\" site-a.example, 2026-11-02, opened." },
+          { "feature": "אוזניות 5‏ שקטות", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "سماعات هادئة 5, אוזניות 5‏ שקטות: ? not found." },
+          { "feature": "15.6\" 40 < 50 dB & dry", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "سماعات هادئة 5, 15.6\" 40 < 50 dB & dry: 3 meets [1]. \"Cel·la Pro\" site-a.example, 2026-11-02, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "117 USD"
+      },
+      {
+        "key": "p5",
+        "product": "אוזניות 5‏ שקטות",
+        "maker": "静音耳机 五号",
+        "label": "",
+        "cells": [
+          { "feature": "静音耳机 五号", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "אוזניות 5‏ שקטות, 静音耳机 五号: 3 meets [1]. \"Family 👨‍👩‍👧 set\" site-a.example, 2026-11-02, opened." },
+          { "feature": "אוזניות 5‏ שקטות", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "אוזניות 5‏ שקטות, אוזניות 5‏ שקטות: 2 weak [1]. \"Cel·la Pro\" site-a.example, 2026-11-02, opened." },
+          { "feature": "15.6\" 40 < 50 dB & dry", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "אוזניות 5‏ שקטות, 15.6\" 40 < 50 dB & dry: 3 meets [1]. \"15.6' case, 40 < 50 dB & dry\" site-a.example, 2026-11-02, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "116 USD"
+      },
+      {
+        "key": "p6",
+        "product": "Family 👨‍👩‍👧 set",
+        "maker": "سماعات هادئة 5",
+        "label": "",
+        "cells": [
+          { "feature": "静音耳机 五号", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Family 👨‍👩‍👧 set, 静音耳机 五号: 3 meets [1]. \"Cel·la Pro\" site-a.example, 2026-11-02, opened." },
+          { "feature": "אוזניות 5‏ שקטות", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Family 👨‍👩‍👧 set, אוזניות 5‏ שקטות: 2 weak [1]. \"15.6' case, 40 < 50 dB & dry\" site-a.example, 2026-11-02, opened." },
+          { "feature": "15.6\" 40 < 50 dB & dry", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Family 👨‍👩‍👧 set, 15.6\" 40 < 50 dB & dry: 3 meets [1]. \"Alder™ Quiet® 5\" site-a.example, 2026-11-02, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "115 USD"
+      },
+      {
+        "key": "p7",
+        "product": "Cel·la Pro",
+        "maker": "אוזניות 5‏ שקטות",
+        "label": "",
+        "cells": [
+          { "feature": "静音耳机 五号", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Cel·la Pro, 静音耳机 五号: 3 meets [1]. \"15.6' case, 40 < 50 dB & dry\" site-a.example, 2026-11-02, opened." },
+          { "feature": "אוזניות 5‏ שקטות", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Cel·la Pro, אוזניות 5‏ שקטות: 2 weak [1]. \"Alder™ Quiet® 5\" site-a.example, 2026-11-02, opened." },
+          { "feature": "15.6\" 40 < 50 dB & dry", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Cel·la Pro, 15.6\" 40 < 50 dB & dry: 3 meets [1]. \"Café Überzug, señal\" site-a.example, 2026-11-02, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "114 USD"
+      },
+      {
+        "key": "p8",
+        "product": "15.6\" case, 40 < 50 dB & dry",
+        "maker": "Family 👨‍👩‍👧 set",
+        "label": "",
+        "cells": [
+          { "feature": "静音耳机 五号", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "15.6\" case, 40 < 50 dB & dry, 静音耳机 五号: 3 meets [1]. \"Alder™ Quiet® 5\" site-a.example, 2026-11-02, opened." },
+          { "feature": "אוזניות 5‏ שקטות", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "15.6\" case, 40 < 50 dB & dry, אוזניות 5‏ שקטות: ? not found." },
+          { "feature": "15.6\" 40 < 50 dB & dry", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "15.6\" case, 40 < 50 dB & dry, 15.6\" 40 < 50 dB & dry: 3 meets [1]. \"Café 2\" site-a.example, 2026-11-02, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "113 USD"
+      },
+      {
+        "key": "p9",
+        "product": "Alder™ Quiet® 5",
+        "maker": "Cel·la Pro",
+        "label": "",
+        "cells": [
+          { "feature": "静音耳机 五号", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Alder™ Quiet® 5, 静音耳机 五号: 3 meets [1]. \"Café Überzug, señal\" site-a.example, 2026-11-02, opened." },
+          { "feature": "אוזניות 5‏ שקטות", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Alder™ Quiet® 5, אוזניות 5‏ שקטות: 2 weak [1]. \"Café 2\" site-a.example, 2026-11-02, opened." },
+          { "feature": "15.6\" 40 < 50 dB & dry", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Alder™ Quiet® 5, 15.6\" 40 < 50 dB & dry: 3 meets [1]. \"静音耳机 五号\" site-a.example, 2026-11-02, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "112 USD"
+      }
+    ],
+    "against": [{ "rival": "p1", "lines": ["Café 2 (pick) against Café Überzug, señal", "  Better:      静音耳机 五号"] }]
+  },
+  "removed": [],
+  "note": ""
+}
