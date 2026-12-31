@@ -1,0 +1,98 @@
+{
+  "format": 1,
+  "id": "20261224T131500Z-child-seat-for-a-bike",
+  "need": "Child seat for a bike",
+  "state": "warning",
+  "files": {
+    "report": "7a933204efd6359fc4d10e4eba27e599f3341ff3a466e47c81c80093a077982e",
+    "compare": "ed40e4ab61f3cde5025be5a2ea339d0ba5156d4d50de3767778c052d0353738d"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "WARNING: No page of an independent test of \"Rowan Seat One\" was opened.",
+    "broken": [
+      { "part": "safety.opened", "about": "pick", "text": "No page of an independent test of \"Rowan Seat One\" was opened." },
+      { "part": "evidence.opened", "about": "pick", "text": "No independent page about \"Rowan Seat One\" was opened." }
+    ]
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "Not recommended" },
+  "policy": "unproven",
+  "withheld": true,
+  "pick": null,
+  "confidence": 0.44,
+  "heading": "Not recommended: Rowan Seat One by Rowan",
+  "labels": [
+    { "key": "p1", "product": "Rowan Seat One", "maker": "Rowan", "label": "not recommended" },
+    { "key": "p2", "product": "Spruce Ride", "maker": "Spruce", "label": "tied" },
+    { "key": "p3", "product": "Teak Rider", "maker": "Teak", "label": "runner-up" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).",
+    "Not known about \"Rowan Seat One\": must-have \"holds a child of 22 kg\".",
+    "Sources of \"Rowan Seat One\": 1 counted as independent (site-c.example), 0 opened. Also 1 from the maker. Discern did not check who owns them.",
+    "Sources of \"Spruce Ride\": 1 counted as independent (site-a.example), 1 opened. Discern did not check who owns them.",
+    "Newest page about \"Rowan Seat One\": 2026-03-28.",
+    "Newest page about \"Spruce Ride\": 2026-05-10.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": { "shown": 1, "opened": 0, "stated": 1, "paid": 0, "maker": 1 },
+  "price": null,
+  "table": {
+    "known": "We know 7 of 9 answers. 1 of them rests on a search result only.",
+    "bar_key": "█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know  │ from here on it is enough",
+    "key": "[1] one independent source, page opened. [maker] a page of the maker, no independent page opened. [search] seen only in a search result. ? Discern does not know.",
+    "more": "",
+    "features": [
+      { "name": "Belt lock", "mark": "must", "enough": "5 points that hold the child" },
+      { "name": "Foot guard", "mark": "", "enough": "2 guards that close" },
+      { "name": "Easy to mount", "mark": "", "enough": "10 minutes or less with one tool" }
+    ],
+    "products": [
+      {
+        "key": "p2",
+        "product": "Spruce Ride",
+        "maker": "Spruce",
+        "label": "tied",
+        "cells": [
+          { "feature": "Belt lock", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Spruce Ride, belt lock: 4 good [1]. site-a.example, 2026-05-10, opened. The finding is in the record." },
+          { "feature": "Foot guard", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Spruce Ride, foot guard: 3 meets [1]. site-a.example, 2026-05-10, opened. The finding is in the record." },
+          { "feature": "Easy to mount", "level": null, "word": "not looked up", "tag": "", "text": "? not looked up", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Spruce Ride, easy to mount: ? not looked up." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "89 USD"
+      },
+      {
+        "key": "p3",
+        "product": "Teak Rider",
+        "maker": "Teak",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Belt lock", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Teak Rider, belt lock: 3 meets [1]. \"The lock held in each fall.\" site-a.example, 2026-05-10, opened." },
+          { "feature": "Foot guard", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Teak Rider, foot guard: 3 meets [maker]. \"Guards on both sides.\" teak.example, 2026-01-12, opened." },
+          { "feature": "Easy to mount", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Teak Rider, easy to mount: 4 good [1]. \"On the bike in 6 minutes.\" site-b.example, 2026-04-03, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "129 USD"
+      },
+      {
+        "key": "p1",
+        "product": "Rowan Seat One",
+        "maker": "Rowan",
+        "label": "not recommended",
+        "cells": [
+          { "feature": "Belt lock", "level": 4, "word": "good", "tag": "search", "text": "4 good [search]", "bar": 16, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░", "behind": "Rowan Seat One, belt lock: 4 good [search]. site-c.example, 2026-03-28, seen only in a search result. The finding is in the record." },
+          { "feature": "Foot guard", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Rowan Seat One, foot guard: 3 meets [maker]. 2026-03-02, opened. The finding is in the record." },
+          { "feature": "Easy to mount", "level": null, "word": "page blocked", "tag": "", "text": "? page blocked", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Rowan Seat One, easy to mount: ? page blocked." }
+        ],
+        "limits": "1 not known",
+        "price": "withheld"
+      }
+    ],
+    "against": []
+  },
+  "removed": [],
+  "note": ""
+}

@@ -1,0 +1,630 @@
+a tie of three products
+
+===== 120 columns, page 1
+Reading lamp for a desk
+Check: no broken rule.
+
+Tie: Maple Glow 3 by Maple, Oak Lumen by Oak
+Recommended with caveats
+Confidence: 0.66
+Prices: "Maple Glow 3" 48 USD at Shop A; "Oak Lumen" 48 USD at Shop D (verify at checkout).
+
+Maple Glow 3 (tied) against Oak Lumen
+  Better:      small foot
+  Maybe worse: warm light (Oak Lumen has only a search result)
+
+We know 8 of 9 answers. 1 of them rests on a search result only.
+These products are tied. Choose by the row that matters most to you.
+
+Bright (must). Enough: 500 lux at 40 cm
+  Maple Glow 3 (tied)         ████████████│████████  5 great [2+]
+  Oak Lumen (tied)            ████████████│████████  5 great [1]
+  Pine Beam (runner-up)       ████████████│░░░░░░░░  3 meets [1]
+Warm light. Enough: 3000 K or less
+  Maple Glow 3 (tied)         ████████████│░░░░░░░░  3 meets [1]
+  Oak Lumen (tied)            ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+  Pine Beam (runner-up)       ············│········  ? not found
+Small foot. Enough: 15 cm or less
+  Maple Glow 3 (tied)         ████████████│████░░░░  4 good [1]
+  Oak Lumen (tied)            ████████████│░░░░░░░░  3 meets [1]
+  Pine Beam (runner-up)       ▒▒▒▒▒▒▒▒░░░░│░░░░░░░░  2 weak [paid]
+
+Hard limits and price seen
+  Maple Glow 3 (tied)         1 of 1 met  48 USD
+  Oak Lumen (tied)            1 of 1 met  48 USD
+  Pine Beam (runner-up)       1 of 1 met  35 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source. [paid] a paid page, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Quillwort Lamp
+    Breaks the dealbreaker "no plug". Page: https://quillwort.example/lamp
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products),
+    www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Sources of "Maple Glow 3": 2 counted as independent (site-a.example, site-b.example), 2 opened. Discern did not
+    check who owns them.
+  - Sources of "Oak Lumen": 2 counted as independent (site-a.example, site-c.example), 1 opened. Discern did not check
+    who owns them.
+  - Newest page about "Maple Glow 3": 2026-10-02.
+  - Newest page about "Oak Lumen": 2026-10-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T121500Z-reading-lamp-for-a-desk.html
+
+All products
+4 considered · 3 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+                                 Fundamentals  Consensus  Evidence   Clean    
+tied       Maple Glow 3 · Maple  0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+tied       Oak Lumen · Oak       0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+runner-up  Pine Beam · Pine      0.72 ███░     2    ███░  0.72 ███░  0.90 ████
+✗ removed  Quillwort Lamp        —             3          0.63 ███░  —        
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no plug". Page: https://quillwort.example/lamp
+
+===== 100 columns, page 1
+Reading lamp for a desk
+Check: no broken rule.
+
+Tie: Maple Glow 3 by Maple, Oak Lumen by Oak
+Recommended with caveats
+Confidence: 0.66
+Prices: "Maple Glow 3" 48 USD at Shop A; "Oak Lumen" 48 USD at Shop D (verify at checkout).
+
+Maple Glow 3 (tied) against Oak Lumen
+  Better:      small foot
+  Maybe worse: warm light (Oak Lumen has only a search result)
+
+We know 8 of 9 answers. 1 of them rests on a search result only.
+These products are tied. Choose by the row that matters most to you.
+
+Bright (must). Enough: 500 lux at 40 cm
+  Maple Glow 3 (tied)         ████████████│████████  5 great [2+]
+  Oak Lumen (tied)            ████████████│████████  5 great [1]
+  Pine Beam (runner-up)       ████████████│░░░░░░░░  3 meets [1]
+Warm light. Enough: 3000 K or less
+  Maple Glow 3 (tied)         ████████████│░░░░░░░░  3 meets [1]
+  Oak Lumen (tied)            ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+  Pine Beam (runner-up)       ············│········  ? not found
+Small foot. Enough: 15 cm or less
+  Maple Glow 3 (tied)         ████████████│████░░░░  4 good [1]
+  Oak Lumen (tied)            ████████████│░░░░░░░░  3 meets [1]
+  Pine Beam (runner-up)       ▒▒▒▒▒▒▒▒░░░░│░░░░░░░░  2 weak [paid]
+
+Hard limits and price seen
+  Maple Glow 3 (tied)         1 of 1 met  48 USD
+  Oak Lumen (tied)            1 of 1 met  48 USD
+  Pine Beam (runner-up)       1 of 1 met  35 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened. [search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Quillwort Lamp
+    Breaks the dealbreaker "no plug". Page: https://quillwort.example/lamp
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls
+    (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars,
+    tires, child seats).
+  - Sources of "Maple Glow 3": 2 counted as independent (site-a.example, site-b.example), 2 opened.
+    Discern did not check who owns them.
+  - Sources of "Oak Lumen": 2 counted as independent (site-a.example, site-c.example), 1 opened.
+    Discern did not check who owns them.
+  - Newest page about "Maple Glow 3": 2026-10-02.
+  - Newest page about "Oak Lumen": 2026-10-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T121500Z-reading-lamp-for-a-desk.html
+
+All products
+4 considered · 3 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+                                 Fundamentals  Consensus  Evidence   Clean    
+tied       Maple Glow 3 · Maple  0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+tied       Oak Lumen · Oak       0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+runner-up  Pine Beam · Pine      0.72 ███░     2    ███░  0.72 ███░  0.90 ████
+✗ removed  Quillwort Lamp        —             3          0.63 ███░  —        
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no plug". Page: https://quillwort.example/lamp
+
+===== 80 columns, page 1
+Reading lamp for a desk
+Check: no broken rule.
+
+Tie: Maple Glow 3 by Maple, Oak Lumen by Oak
+Recommended with caveats
+Confidence: 0.66
+Prices: "Maple Glow 3" 48 USD at Shop A; "Oak Lumen" 48 USD at Shop D (verify at
+checkout).
+
+Maple Glow 3 (tied) against Oak Lumen
+  Better:      small foot
+  Maybe worse: warm light (Oak Lumen has only a search result)
+
+We know 8 of 9 answers. 1 of them rests on a search result only.
+These products are tied. Choose by the row that matters most to you.
+
+Bright (must). Enough: 500 lux at 40 cm
+  Maple Glow 3 (tied)         ████████████│████████  5 great [2+]
+  Oak Lumen (tied)            ████████████│████████  5 great [1]
+  Pine Beam (runner-up)       ████████████│░░░░░░░░  3 meets [1]
+Warm light. Enough: 3000 K or less
+  Maple Glow 3 (tied)         ████████████│░░░░░░░░  3 meets [1]
+  Oak Lumen (tied)            ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+  Pine Beam (runner-up)       ············│········  ? not found
+Small foot. Enough: 15 cm or less
+  Maple Glow 3 (tied)         ████████████│████░░░░  4 good [1]
+  Oak Lumen (tied)            ████████████│░░░░░░░░  3 meets [1]
+  Pine Beam (runner-up)       ▒▒▒▒▒▒▒▒░░░░│░░░░░░░░  2 weak [paid]
+
+Hard limits and price seen
+  Maple Glow 3 (tied)         1 of 1 met  48 USD
+  Oak Lumen (tied)            1 of 1 met  48 USD
+  Pine Beam (runner-up)       1 of 1 met  35 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Quillwort Lamp
+    Breaks the dealbreaker "no plug". Page: https://quillwort.example/lamp
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Sources of "Maple Glow 3": 2 counted as independent (site-a.example,
+    site-b.example), 2 opened. Discern did not check who owns them.
+  - Sources of "Oak Lumen": 2 counted as independent (site-a.example,
+    site-c.example), 1 opened. Discern did not check who owns them.
+  - Newest page about "Maple Glow 3": 2026-10-02.
+  - Newest page about "Oak Lumen": 2026-10-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T121500Z-reading-lamp-for-a-desk.html
+
+All products
+4 considered · 3 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+                                 Fundamentals  Consensus  Evidence   Clean    
+tied       Maple Glow 3 · Maple  0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+tied       Oak Lumen · Oak       0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+runner-up  Pine Beam · Pine      0.72 ███░     2    ███░  0.72 ███░  0.90 ████
+✗ removed  Quillwort Lamp        —             3          0.63 ███░  —        
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no plug". Page: https://quillwort.example/lamp
+
+===== 75 columns, page 1
+Reading lamp for a desk
+Check: no broken rule.
+
+Tie: Maple Glow 3 by Maple, Oak Lumen by Oak
+Recommended with caveats
+Confidence: 0.66
+Prices: "Maple Glow 3" 48 USD at Shop A; "Oak Lumen" 48 USD at Shop D
+(verify at checkout).
+
+Maple Glow 3 (tied) against Oak Lumen
+  Better:      small foot
+  Maybe worse: warm light (Oak Lumen has only a search result)
+
+We know 8 of 9 answers. 1 of them rests on a search result only.
+These products are tied. Choose by the row that matters most to you.
+
+Bright (must). Enough: 500 lux at 40 cm
+  Maple Glow 3 (tied)         ████████████│████████  5 great [2+]
+  Oak Lumen (tied)            ████████████│████████  5 great [1]
+  Pine Beam (runner-up)       ████████████│░░░░░░░░  3 meets [1]
+Warm light. Enough: 3000 K or less
+  Maple Glow 3 (tied)         ████████████│░░░░░░░░  3 meets [1]
+  Oak Lumen (tied)            ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+  Pine Beam (runner-up)       ············│········  ? not found
+Small foot. Enough: 15 cm or less
+  Maple Glow 3 (tied)         ████████████│████░░░░  4 good [1]
+  Oak Lumen (tied)            ████████████│░░░░░░░░  3 meets [1]
+  Pine Beam (runner-up)       ▒▒▒▒▒▒▒▒░░░░│░░░░░░░░  2 weak [paid]
+
+Hard limits and price seen
+  Maple Glow 3 (tied)         1 of 1 met  48 USD
+  Oak Lumen (tied)            1 of 1 met  48 USD
+  Pine Beam (runner-up)       1 of 1 met  35 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Quillwort Lamp
+    Breaks the dealbreaker "no plug". Page: https://quillwort.example/lamp
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Sources of "Maple Glow 3": 2 counted as independent (site-a.example,
+    site-b.example), 2 opened. Discern did not check who owns them.
+  - Sources of "Oak Lumen": 2 counted as independent (site-a.example,
+    site-c.example), 1 opened. Discern did not check who owns them.
+  - Newest page about "Maple Glow 3": 2026-10-02.
+  - Newest page about "Oak Lumen": 2026-10-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T121500Z-reading-lamp-for-a-desk.html
+
+All products
+4 considered · 3 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Maple Glow 3 · Maple (tied)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Oak Lumen · Oak (tied)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Pine Beam · Pine (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+Quillwort Lamp (✗ removed)
+  Fund — · Cons 3 · Evid 0.63 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no plug". Page:
+      https://quillwort.example/lamp
+
+===== 74 columns, page 1
+Reading lamp for a desk
+Check: no broken rule.
+
+Tie: Maple Glow 3 by Maple, Oak Lumen by Oak
+Recommended with caveats
+Confidence: 0.66
+Prices: "Maple Glow 3" 48 USD at Shop A; "Oak Lumen" 48 USD at Shop D
+(verify at checkout).
+
+Maple Glow 3 (tied) against Oak Lumen
+  Better:      small foot
+  Maybe worse: warm light (Oak Lumen has only a search result)
+
+We know 8 of 9 answers. 1 of them rests on a search result only.
+These products are tied. Choose by the row that matters most to you.
+
+Bright (must)
+Enough: 500 lux at 40 cm
+ Maple Glow 3 (tied)
+ ████████████│████████  5 great [2+]
+ Oak Lumen (tied)
+ ████████████│████████  5 great [1]
+ Pine Beam (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+Warm light
+Enough: 3000 K or less
+ Maple Glow 3 (tied)
+ ████████████│░░░░░░░░  3 meets [1]
+ Oak Lumen (tied)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+ Pine Beam (runner-up)
+ ············│········  ? not found
+Small foot
+Enough: 15 cm or less
+ Maple Glow 3 (tied)
+ ████████████│████░░░░  4 good [1]
+ Oak Lumen (tied)
+ ████████████│░░░░░░░░  3 meets [1]
+ Pine Beam (runner-up)
+ ▒▒▒▒▒▒▒▒░░░░│░░░░░░░░  2 weak [paid]
+
+Hard limits and price seen
+ Maple Glow 3 (tied)
+ 1 of 1 met  48 USD
+ Oak Lumen (tied)
+ 1 of 1 met  48 USD
+ Pine Beam (runner-up)
+ 1 of 1 met  35 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Quillwort Lamp
+    Breaks the dealbreaker "no plug". Page: https://quillwort.example/lamp
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Sources of "Maple Glow 3": 2 counted as independent (site-a.example,
+    site-b.example), 2 opened. Discern did not check who owns them.
+  - Sources of "Oak Lumen": 2 counted as independent (site-a.example,
+    site-c.example), 1 opened. Discern did not check who owns them.
+  - Newest page about "Maple Glow 3": 2026-10-02.
+  - Newest page about "Oak Lumen": 2026-10-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T121500Z-reading-lamp-for-a-desk.html
+
+All products
+4 considered · 3 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Maple Glow 3 · Maple (tied)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Oak Lumen · Oak (tied)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Pine Beam · Pine (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+Quillwort Lamp (✗ removed)
+  Fund — · Cons 3 · Evid 0.63 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no plug". Page:
+      https://quillwort.example/lamp
+
+===== 60 columns, page 1
+Reading lamp for a desk
+Check: no broken rule.
+
+Tie: Maple Glow 3 by Maple, Oak Lumen by Oak
+Recommended with caveats
+Confidence: 0.66
+Prices: "Maple Glow 3" 48 USD at Shop A; "Oak Lumen" 48 USD
+at Shop D (verify at checkout).
+
+Maple Glow 3 (tied) against Oak Lumen
+  Better:      small foot
+  Maybe worse: warm light (Oak Lumen has only a search
+               result)
+
+We know 8 of 9 answers. 1 of them rests on a search result
+only.
+These products are tied. Choose by the row that matters most
+to you.
+
+Bright (must)
+Enough: 500 lux at 40 cm
+ Maple Glow 3 (tied)
+ ████████████│████████  5 great [2+]
+ Oak Lumen (tied)
+ ████████████│████████  5 great [1]
+ Pine Beam (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+Warm light
+Enough: 3000 K or less
+ Maple Glow 3 (tied)
+ ████████████│░░░░░░░░  3 meets [1]
+ Oak Lumen (tied)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+ Pine Beam (runner-up)
+ ············│········  ? not found
+Small foot
+Enough: 15 cm or less
+ Maple Glow 3 (tied)
+ ████████████│████░░░░  4 good [1]
+ Oak Lumen (tied)
+ ████████████│░░░░░░░░  3 meets [1]
+ Pine Beam (runner-up)
+ ▒▒▒▒▒▒▒▒░░░░│░░░░░░░░  2 weak [paid]
+
+Hard limits and price seen
+ Maple Glow 3 (tied)
+ 1 of 1 met  48 USD
+ Oak Lumen (tied)
+ 1 of 1 met  48 USD
+ Pine Beam (runner-up)
+ 1 of 1 met  35 USD
+
+█ rests on independent pages that were opened
+▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened.
+[1] one such source.
+[paid] a paid page, no independent page opened.
+[search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Quillwort Lamp
+    Breaks the dealbreaker "no plug". Page:
+    https://quillwort.example/lamp
+
+Facts
+  - Recall: Discern does not check this. Look yourself
+    before you buy: www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food, medicine, medical
+    devices), www.nhtsa.gov/recalls (cars, tires, child
+    seats).
+  - Sources of "Maple Glow 3": 2 counted as independent
+    (site-a.example, site-b.example), 2 opened. Discern did
+    not check who owns them.
+  - Sources of "Oak Lumen": 2 counted as independent
+    (site-a.example, site-c.example), 1 opened. Discern did
+    not check who owns them.
+  - Newest page about "Maple Glow 3": 2026-10-02.
+  - Newest page about "Oak Lumen": 2026-10-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T121500Z-reading-lamp-for-a-desk.html
+
+All products
+4 considered · 3 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Maple Glow 3 · Maple (tied)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Oak Lumen · Oak (tied)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Pine Beam · Pine (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+Quillwort Lamp (✗ removed)
+  Fund — · Cons 3 · Evid 0.63 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no plug". Page:
+      https://quillwort.example/lamp
+
+===== 40 columns, page 1
+Reading lamp for a desk
+Check: no broken rule.
+
+Tie: Maple Glow 3 by Maple, Oak Lumen by
+Oak
+Recommended with caveats
+Confidence: 0.66
+Prices: "Maple Glow 3" 48 USD at Shop A;
+"Oak Lumen" 48 USD at Shop D (verify at
+checkout).
+
+Maple Glow 3 (tied) against Oak Lumen
+  Better:      small foot
+  Maybe worse: warm light (Oak Lumen has
+               only a search result)
+
+We know 8 of 9 answers. 1 of them rests
+on a search result only.
+These products are tied. Choose by the
+row that matters most to you.
+
+Bright (must)
+Enough: 500 lux at 40 cm
+ Maple Glow 3 (tied)
+ ████████████│████████  5 great [2+]
+ Oak Lumen (tied)
+ ████████████│████████  5 great [1]
+ Pine Beam (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+Warm light
+Enough: 3000 K or less
+ Maple Glow 3 (tied)
+ ████████████│░░░░░░░░  3 meets [1]
+ Oak Lumen (tied)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [search]
+ Pine Beam (runner-up)
+ ············│········  ? not found
+Small foot
+Enough: 15 cm or less
+ Maple Glow 3 (tied)
+ ████████████│████░░░░  4 good [1]
+ Oak Lumen (tied)
+ ████████████│░░░░░░░░  3 meets [1]
+ Pine Beam (runner-up)
+ ▒▒▒▒▒▒▒▒░░░░│░░░░░░░░  2 weak [paid]
+
+Hard limits and price seen
+ Maple Glow 3 (tied)
+ 1 of 1 met  48 USD
+ Oak Lumen (tied)
+ 1 of 1 met  48 USD
+ Pine Beam (runner-up)
+ 1 of 1 met  35 USD
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources,
+  page opened.
+[1] one such source.
+[paid] a paid page, no independent page
+  opened.
+[search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Quillwort Lamp
+    Breaks the dealbreaker "no plug".
+    Page: https://quillwort.example/lamp
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Sources of "Maple Glow 3": 2 counted
+    as independent (site-a.example,
+    site-b.example), 2 opened. Discern
+    did not check who owns them.
+  - Sources of "Oak Lumen": 2 counted as
+    independent (site-a.example,
+    site-c.example), 1 opened. Discern
+    did not check who owns them.
+  - Newest page about "Maple Glow 3":
+    2026-10-02.
+  - Newest page about "Oak Lumen":
+    2026-10-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none
+    recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T121500Z-reading-lamp-for-a-desk
+.html
+
+All products
+4 considered · 3 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Maple Glow 3 · Maple (tied)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Oak Lumen · Oak (tied)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+Pine Beam · Pine (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 ·
+  Clean 0.90
+Quillwort Lamp (✗ removed)
+  Fund — · Cons 3 · Evid 0.63 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no plug".
+      Page:
+      https://quillwort.example/lamp

@@ -1,0 +1,218 @@
+{
+  "format": 1,
+  "id": "20261224T151500Z-travel-pillow-for-night-trains",
+  "need": "Travel pillow for night trains",
+  "state": "record",
+  "files": {
+    "report": "612268f10daaa03b699fe4b63f3d0dcca151fbc2e902086a4657bc32f6943ca0",
+    "compare": "f2d2367fb90591bbe31ec423619d150908bc45ab2df4a3c0c349b922d4d19450"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "WARNING (record only): 1 offer names no product.",
+    "broken": [{ "part": "names.offer", "about": "record", "text": "1 offer names no product." }]
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "Recommended with caveats" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "Larch Soft Travel Pillow Series 900",
+  "confidence": 0.72,
+  "heading": "Pick: Larch Soft Travel Pillow Series 900 by Larch",
+  "labels": [
+    { "key": "p1", "product": "Larch Soft Travel Pillow Series 900", "maker": "Larch", "label": "pick" },
+    { "key": "p2", "product": "Rattan Rest", "maker": "Rattan", "label": "" },
+    { "key": "p3", "product": "Mango Cloud Neck Rest for Trains XL", "maker": "Mango", "label": "runner-up" },
+    {
+      "key": "p4",
+      "product": "Sandalwoodtravelpillowwithwashablecovers",
+      "maker": "Sandalwood",
+      "label": "runner-up"
+    },
+    { "key": "p5", "product": "松木旅行枕 五号", "maker": "松木", "label": "" },
+    { "key": "p6", "product": "Nettle Firm Side Sleeper Cushion 22", "maker": "Nettle", "label": "" },
+    { "key": "p7", "product": "Olive Feather Free Travel Roll Plus", "maker": "Olive", "label": "" },
+    { "key": "p8", "product": "Poplar Memory Foam Half Moon Mark 4", "maker": "Poplar", "label": "" },
+    { "key": "p9", "product": "Quince Inflatable Neck Support Mini", "maker": "Quince", "label": "" },
+    { "key": "p10", "product": "Sorrel Wedge", "maker": "Sorrel", "label": "" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).",
+    "Removed, not confirmed: \"Sorrel Wedge\" by Sorrel. Limit \"no wool\". No page named.",
+    "Sources: 2 counted as independent (site-a.example, site-b.example), 2 opened. Also 1 from the maker. Discern did not check who owns them.",
+    "Newest page about the pick: 2026-11-02.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Safety product: no.",
+    "Limits from your profile: no wool."
+  ],
+  "sources": { "shown": 2, "opened": 2, "stated": 2, "paid": 0, "maker": 1 },
+  "price": "64 USD at Shop A (verify at checkout)",
+  "table": {
+    "known": "We know 38 of 48 answers. 1 of them rests on a search result only.",
+    "bar_key": "█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know  │ from here on it is enough",
+    "key": "[2+] two or more independent sources, page opened. [1] one such source. [paid] a paid page, no independent page opened. [maker] a page of the maker, no independent page opened. [search] seen only in a search result. ? Discern does not know.",
+    "more": "Also compared: \"Olive Feather Free Travel Roll Plus\", \"Poplar Memory Foam Half Moon Mark 4\", \"Quince Inflatable Neck Support Mini\". The viewer shows them.",
+    "features": [
+      { "name": "Holds the head up in a train", "mark": "must", "enough": "90 minutes without a stiff neck" },
+      { "name": "Stays cool for a whole night", "mark": "", "enough": "8 hours without a wet neck" },
+      { "name": "Packs into one jacket pocket", "mark": "must", "enough": "20 cm or less when it is packed" },
+      { "name": "Cover can be washed at 60 °C", "mark": "", "enough": "10 washes without damage" },
+      { "name": "No smell after the first day", "mark": "", "enough": "24 hours in fresh air" },
+      { "name": "Keeps its shape for one year", "mark": "added", "enough": "12 months of weekly use" }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "Larch Soft Travel Pillow Series 900",
+        "maker": "Larch",
+        "label": "pick",
+        "cells": [
+          { "feature": "Holds the head up in a train", "level": 5, "word": "great", "tag": "2+", "text": "5 great [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Larch Soft Travel Pillow Series 900, holds the head up in a train: 5 great [2+]. \"The head stays up all night.\" site-a.example, 2026-11-02, opened. site-b.example, 2026-10-11, opened." },
+          { "feature": "Stays cool for a whole night", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Larch Soft Travel Pillow Series 900, stays cool for a whole night: 3 meets [1]. \"Warm, but not wet.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Packs into one jacket pocket", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Larch Soft Travel Pillow Series 900, packs into one jacket pocket: 4 good [1]. \"Fits a jacket pocket.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Cover can be washed at 60 °C", "level": 4, "word": "good", "tag": "2+", "text": "4 good [2+]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Larch Soft Travel Pillow Series 900, cover can be washed at 60 °C: 4 good [2+]. \"Two washes, no change.\" site-a.example, 2026-11-02, opened. site-b.example, 2026-10-11, opened." },
+          { "feature": "No smell after the first day", "level": null, "word": "not looked up", "tag": "", "text": "? not looked up", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Larch Soft Travel Pillow Series 900, no smell after the first day: ? not looked up." },
+          { "feature": "Keeps its shape for one year", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Larch Soft Travel Pillow Series 900, keeps its shape for one year: 3 meets [maker]. \"Made for daily use.\" larch.example, 2026-01-20, opened." }
+        ],
+        "limits": "2 of 2 met",
+        "price": "64 USD"
+      },
+      {
+        "key": "p3",
+        "product": "Mango Cloud Neck Rest for Trains XL",
+        "maker": "Mango",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Holds the head up in a train", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Mango Cloud Neck Rest for Trains XL, holds the head up in a train: 4 good [1]. \"Good hold on both sides.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Stays cool for a whole night", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Mango Cloud Neck Rest for Trains XL, stays cool for a whole night: 2 weak [1]. \"Gets warm after an hour.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Packs into one jacket pocket", "level": null, "word": "page blocked", "tag": "", "text": "? page blocked", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Mango Cloud Neck Rest for Trains XL, packs into one jacket pocket: ? page blocked." },
+          { "feature": "Cover can be washed at 60 °C", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Mango Cloud Neck Rest for Trains XL, cover can be washed at 60 °C: 3 meets [1]. \"The cover comes off.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "No smell after the first day", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Mango Cloud Neck Rest for Trains XL, no smell after the first day: 4 good [1]. \"No smell on day one.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Keeps its shape for one year", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Mango Cloud Neck Rest for Trains XL, keeps its shape for one year: 3 meets [maker]. \"Tested by the maker for a year.\" mango.example, 2026-01-20, opened." }
+        ],
+        "limits": "2 of 2 met",
+        "price": "58 USD"
+      },
+      {
+        "key": "p4",
+        "product": "Sandalwoodtravelpillowwithwashablecovers",
+        "maker": "Sandalwood",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Holds the head up in a train", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Sandalwoodtravelpillowwithwashablecovers, holds the head up in a train: 3 meets [1]. \"Holds, with some effort.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Stays cool for a whole night", "level": 4, "word": "good", "tag": "2+", "text": "4 good [2+]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Sandalwoodtravelpillowwithwashablecovers, stays cool for a whole night: 4 good [2+]. \"Cool until the morning.\" site-a.example, 2026-11-02, opened. site-b.example, 2026-10-11, opened." },
+          { "feature": "Packs into one jacket pocket", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Sandalwoodtravelpillowwithwashablecovers, packs into one jacket pocket: 2 weak [1]. \"Needs a bag of its own.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Cover can be washed at 60 °C", "level": 5, "word": "great", "tag": "1", "text": "5 great [1]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Sandalwoodtravelpillowwithwashablecovers, cover can be washed at 60 °C: 5 great [1]. \"Washed ten times at 60 °C.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "No smell after the first day", "level": 3, "word": "meets", "tag": "paid", "text": "3 meets [paid]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Sandalwoodtravelpillowwithwashablecovers, no smell after the first day: 3 meets [paid]. \"No smell noticed.\" site-e.example, 2026-06-06, opened." },
+          { "feature": "Keeps its shape for one year", "level": null, "word": "sources differ", "tag": "", "text": "? sources differ", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Sandalwoodtravelpillowwithwashablecovers, keeps its shape for one year: ? sources differ." }
+        ],
+        "limits": "1 not known",
+        "price": "71 USD"
+      },
+      {
+        "key": "p5",
+        "product": "松木旅行枕 五号",
+        "maker": "松木",
+        "label": "",
+        "cells": [
+          { "feature": "Holds the head up in a train", "level": 3, "word": "meets", "tag": "search", "text": "3 meets [search]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "松木旅行枕 五号, holds the head up in a train: 3 meets [search]. \"Holds the neck well.\" site-f.example, 2026-09-09, seen only in a search result." },
+          { "feature": "Stays cool for a whole night", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "松木旅行枕 五号, stays cool for a whole night: ? not found." },
+          { "feature": "Packs into one jacket pocket", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "松木旅行枕 五号, packs into one jacket pocket: 4 good [1]. \"Rolls up very small.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Cover can be washed at 60 °C", "level": null, "word": "no source", "tag": "", "text": "? no source", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "松木旅行枕 五号, cover can be washed at 60 °C: ? no source." },
+          { "feature": "No smell after the first day", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "松木旅行枕 五号, no smell after the first day: ? not found." },
+          { "feature": "Keeps its shape for one year", "level": null, "word": "not looked up", "tag": "", "text": "? not looked up", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "松木旅行枕 五号, keeps its shape for one year: ? not looked up." }
+        ],
+        "limits": "2 of 2 met",
+        "price": "not found"
+      },
+      {
+        "key": "p6",
+        "product": "Nettle Firm Side Sleeper Cushion 22",
+        "maker": "Nettle",
+        "label": "",
+        "cells": [
+          { "feature": "Holds the head up in a train", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Nettle Firm Side Sleeper Cushion 22, holds the head up in a train: 2 weak [1]. \"The head tips forward.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Stays cool for a whole night", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Nettle Firm Side Sleeper Cushion 22, stays cool for a whole night: 3 meets [1]. \"Stays dry.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Packs into one jacket pocket", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "Nettle Firm Side Sleeper Cushion 22, packs into one jacket pocket: 1 poor [1]. \"Does not fold.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Cover can be washed at 60 °C", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Nettle Firm Side Sleeper Cushion 22, cover can be washed at 60 °C: 3 meets [maker]. \"Washable at 60 °C.\" nettle.example, 2026-01-20, opened." },
+          { "feature": "No smell after the first day", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Nettle Firm Side Sleeper Cushion 22, no smell after the first day: 3 meets [1]. \"No smell after a day.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Keeps its shape for one year", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Nettle Firm Side Sleeper Cushion 22, keeps its shape for one year: 4 good [1]. \"Firm after a year.\" site-a.example, 2026-11-02, opened." }
+        ],
+        "limits": "2 of 2 met",
+        "price": "45 USD"
+      },
+      {
+        "key": "p7",
+        "product": "Olive Feather Free Travel Roll Plus",
+        "maker": "Olive",
+        "label": "",
+        "cells": [
+          { "feature": "Holds the head up in a train", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "Olive Feather Free Travel Roll Plus, holds the head up in a train: 1 poor [1]. \"Slides off the neck.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Stays cool for a whole night", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Olive Feather Free Travel Roll Plus, stays cool for a whole night: 3 meets [1]. \"Cool enough.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Packs into one jacket pocket", "level": 5, "word": "great", "tag": "2+", "text": "5 great [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Olive Feather Free Travel Roll Plus, packs into one jacket pocket: 5 great [2+]. \"Smaller than a fist.\" site-a.example, 2026-11-02, opened. site-b.example, 2026-10-11, opened." },
+          { "feature": "Cover can be washed at 60 °C", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Olive Feather Free Travel Roll Plus, cover can be washed at 60 °C: ? not found." },
+          { "feature": "No smell after the first day", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Olive Feather Free Travel Roll Plus, no smell after the first day: 2 weak [1]. \"Smells for three days.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Keeps its shape for one year", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Olive Feather Free Travel Roll Plus, keeps its shape for one year: ? not found." }
+        ],
+        "limits": "1 not known",
+        "price": "39 USD"
+      },
+      {
+        "key": "p8",
+        "product": "Poplar Memory Foam Half Moon Mark 4",
+        "maker": "Poplar",
+        "label": "",
+        "cells": [
+          { "feature": "Holds the head up in a train", "level": 3, "word": "meets", "tag": "paid", "text": "3 meets [paid]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Poplar Memory Foam Half Moon Mark 4, holds the head up in a train: 3 meets [paid]. \"Comfortable on a long ride.\" site-e.example, 2026-06-06, opened." },
+          { "feature": "Stays cool for a whole night", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "Poplar Memory Foam Half Moon Mark 4, stays cool for a whole night: 1 poor [1]. \"Very warm.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Packs into one jacket pocket", "level": 0, "word": "none", "tag": "1", "text": "0 none [1]", "bar": 0, "strength": "solid", "glyphs": "░░░░░░░░░░░░│░░░░░░░░", "behind": "Poplar Memory Foam Half Moon Mark 4, packs into one jacket pocket: 0 none [1]. \"It cannot be folded.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Cover can be washed at 60 °C", "level": 2, "word": "weak", "tag": "maker", "text": "2 weak [maker]", "bar": 8, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒░░░░│░░░░░░░░", "behind": "Poplar Memory Foam Half Moon Mark 4, cover can be washed at 60 °C: 2 weak [maker]. \"Wash by hand only.\" poplar.example, 2026-01-20, opened." },
+          { "feature": "No smell after the first day", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "Poplar Memory Foam Half Moon Mark 4, no smell after the first day: 1 poor [1]. \"Smells for two weeks.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Keeps its shape for one year", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Poplar Memory Foam Half Moon Mark 4, keeps its shape for one year: 4 good [1]. \"No dent after a year.\" site-a.example, 2026-11-02, opened." }
+        ],
+        "limits": "2 of 2 met",
+        "price": "52 USD"
+      },
+      {
+        "key": "p9",
+        "product": "Quince Inflatable Neck Support Mini",
+        "maker": "Quince",
+        "label": "",
+        "cells": [
+          { "feature": "Holds the head up in a train", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Quince Inflatable Neck Support Mini, holds the head up in a train: 2 weak [1]. \"Too soft for a tall person.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Stays cool for a whole night", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Quince Inflatable Neck Support Mini, stays cool for a whole night: 4 good [1]. \"Air inside, never warm.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Packs into one jacket pocket", "level": 5, "word": "great", "tag": "1", "text": "5 great [1]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Quince Inflatable Neck Support Mini, packs into one jacket pocket: 5 great [1]. \"The size of a phone.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Cover can be washed at 60 °C", "level": null, "word": "page blocked", "tag": "", "text": "? page blocked", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Quince Inflatable Neck Support Mini, cover can be washed at 60 °C: ? page blocked." },
+          { "feature": "No smell after the first day", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Quince Inflatable Neck Support Mini, no smell after the first day: 3 meets [1]. \"A light smell of plastic.\" site-a.example, 2026-11-02, opened." },
+          { "feature": "Keeps its shape for one year", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Quince Inflatable Neck Support Mini, keeps its shape for one year: 2 weak [1]. \"Lost air after four months.\" site-a.example, 2026-11-02, opened." }
+        ],
+        "limits": "2 of 2 met",
+        "price": "19 USD"
+      }
+    ],
+    "against": [
+      {
+        "rival": "p3",
+        "lines": [
+          "Larch Soft Travel Pillow Series 900 (pick) against Mango Cloud Neck Rest for Trains XL",
+          "  Better:      holds the head up in a train, stays cool for a whole night, cover can be washed at 60 °C",
+          "  Cannot say:  packs into one jacket pocket, no smell after the first day"
+        ]
+      }
+    ]
+  },
+  "removed": [
+    {
+      "product": "Rattan Rest",
+      "text": "Breaks the must-have \"weighs less than 400 g\". Page: https://rattan.example/rest",
+      "confirmed": true
+    },
+    {
+      "product": "Sorrel Wedge",
+      "text": "Breaks the profile limit \"no wool\". No page named. Not confirmed.",
+      "confirmed": false
+    }
+  ],
+  "note": ""
+}

@@ -13,8 +13,11 @@ profiles/recipients/*.md
 *.stackdump
 
 # Durable run store — live runs are private; example stays tracked
-store/runs/
-store/index.json
+# (at any depth, so that a wrong working folder cannot put a run into git)
+**/store/runs/
+**/store/index.json
+# a crash can leave a half-written file beside the tracked example
+**/runs/.tmp-*
 
 # Go viewer binary artifacts
 viewer/discern-view

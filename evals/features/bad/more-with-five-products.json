@@ -1,0 +1,126 @@
+{
+  "format": 1,
+  "id": "20261224T183000Z-speaker-for-hotel-rooms",
+  "need": "Speaker for hotel rooms",
+  "state": "ok",
+  "files": {
+    "report": "01667a4e8e1573ee06485a60c7b0de762dbb9952257209b116828360278db339",
+    "compare": "68cef10522c0d7eae283e0085ea7e5432bf2bc67570c76817b9bcbff77cf00dc"
+  },
+  "check": { "version": "0.3.0", "rules": "1a2b3c4d", "line": "Check: no broken rule.", "broken": [] },
+  "outcome": { "code": "RECOMMEND", "words": "Recommended" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "Aster Go",
+  "confidence": 0.77,
+  "heading": "Pick: Aster Go by Aster",
+  "labels": [
+    { "key": "p1", "product": "Aster Go", "maker": "Aster", "label": "pick" },
+    { "key": "p2", "product": "Bramble Tone", "maker": "Bramble", "label": "runner-up" },
+    { "key": "p3", "product": "Cypress Mini", "maker": "Cypress", "label": "runner-up" },
+    { "key": "p4", "product": "Daphne Play", "maker": "Daphne", "label": "" },
+    { "key": "p5", "product": "Erica Sound", "maker": "Erica", "label": "" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).",
+    "Sources: 2 counted as independent (site-a.example, site-b.example), 2 opened. Discern did not check who owns them.",
+    "Newest page about the pick: 2026-10-05.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Safety product: no.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": { "shown": 2, "opened": 2, "stated": 2, "paid": 0, "maker": 0 },
+  "price": "79 USD at Shop B (verify at checkout)",
+  "table": {
+    "known": "We know 12 of 15 answers. 1 of them rests on a search result only.",
+    "bar_key": "█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know  │ from here on it is enough",
+    "key": "[2+] two or more independent sources, page opened. [1] one such source. [paid] a paid page, no independent page opened. [maker] a page of the maker, no independent page opened. [search] seen only in a search result. ? Discern does not know.",
+    "more": "Also compared: \"Elm One\". The viewer shows them.",
+    "features": [
+      { "name": "LDAC support", "mark": "must", "enough": "LDAC with an Android phone" },
+      { "name": "Easy to pack", "mark": "", "enough": "1 coat pocket holds it" },
+      { "name": "Battery life", "mark": "", "enough": "12 hours at half volume" }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "Aster Go",
+        "maker": "Aster",
+        "label": "pick",
+        "cells": [
+          { "feature": "LDAC support", "level": 5, "word": "great", "tag": "2+", "text": "5 great [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Aster Go, LDAC support: 5 great [2+]. \"Plays LDAC from each phone.\" site-a.example, 2026-10-05, opened. site-b.example, 2026-09-12, opened." },
+          { "feature": "Easy to pack", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Aster Go, Easy to pack: 4 good [1]. \"Fits a side pocket.\" site-a.example, 2026-10-05, opened." },
+          { "feature": "Battery life", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Aster Go, battery life: 3 meets [1]. \"12 hours at half volume.\" site-b.example, 2026-09-12, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "79 USD"
+      },
+      {
+        "key": "p2",
+        "product": "Bramble Tone",
+        "maker": "Bramble",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "LDAC support", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Bramble Tone, LDAC support: 3 meets [1]. \"LDAC works with some phones.\" site-a.example, 2026-10-05, opened." },
+          { "feature": "Easy to pack", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Bramble Tone, Easy to pack: ? not found." },
+          { "feature": "Battery life", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Bramble Tone, battery life: 4 good [1]. \"17 hours at half volume.\" site-b.example, 2026-09-12, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "65 USD"
+      },
+      {
+        "key": "p3",
+        "product": "Cypress Mini",
+        "maker": "Cypress",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "LDAC support", "level": 0, "word": "none", "tag": "1", "text": "0 none [1]", "bar": 0, "strength": "solid", "glyphs": "░░░░░░░░░░░░│░░░░░░░░", "behind": "Cypress Mini, LDAC support: 0 none [1]. \"No LDAC.\" site-a.example, 2026-10-05, opened." },
+          { "feature": "Easy to pack", "level": 5, "word": "great", "tag": "1", "text": "5 great [1]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "Cypress Mini, Easy to pack: 5 great [1]. \"As small as a cup.\" site-a.example, 2026-10-05, opened." },
+          { "feature": "Battery life", "level": 2, "word": "weak", "tag": "maker", "text": "2 weak [maker]", "bar": 8, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒░░░░│░░░░░░░░", "behind": "Cypress Mini, battery life: 2 weak [maker]. \"Up to 9 hours.\" cypress.example, 2026-02-02, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "49 USD"
+      },
+      {
+        "key": "p4",
+        "product": "Daphne Play",
+        "maker": "Daphne",
+        "label": "",
+        "cells": [
+          { "feature": "LDAC support", "level": null, "word": "sources differ", "tag": "", "text": "? sources differ", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Daphne Play, LDAC support: ? sources differ." },
+          { "feature": "Easy to pack", "level": 2, "word": "weak", "tag": "1", "text": "2 weak [1]", "bar": 8, "strength": "solid", "glyphs": "████████░░░░│░░░░░░░░", "behind": "Daphne Play, Easy to pack: 2 weak [1]. \"Needs a bag.\" site-b.example, 2026-09-12, opened." },
+          { "feature": "Battery life", "level": null, "word": "not looked up", "tag": "", "text": "? not looked up", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Daphne Play, battery life: ? not looked up." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "88 USD"
+      },
+      {
+        "key": "p5",
+        "product": "Erica Sound",
+        "maker": "Erica",
+        "label": "",
+        "cells": [
+          { "feature": "LDAC support", "level": 2, "word": "weak", "tag": "search", "text": "2 weak [search]", "bar": 8, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒░░░░│░░░░░░░░", "behind": "Erica Sound, LDAC support: 2 weak [search]. \"LDAC is planned.\" site-c.example, 2026-07-07, seen only in a search result." },
+          { "feature": "Easy to pack", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Erica Sound, Easy to pack: 3 meets [1]. \"Fits a coat pocket.\" site-b.example, 2026-09-12, opened." },
+          { "feature": "Battery life", "level": 3, "word": "meets", "tag": "paid", "text": "3 meets [paid]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Erica Sound, battery life: 3 meets [paid]. \"Lasted a weekend.\" site-e.example, 2026-05-20, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "59 USD"
+      }
+    ],
+    "against": [
+      {
+        "rival": "p2",
+        "lines": [
+          "Aster Go (pick) against Bramble Tone",
+          "  Better:      LDAC support",
+          "  Worse:       battery life",
+          "  Cannot say:  Easy to pack"
+        ]
+      }
+    ]
+  },
+  "removed": [],
+  "note": ""
+}

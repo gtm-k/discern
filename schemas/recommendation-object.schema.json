@@ -12,7 +12,17 @@
     "triage": { "$ref": "#/$defs/triage" },
     "candidates": { "type": "array", "items": { "$ref": "#/$defs/candidate" } },
     "shortlist": { "type": "array", "items": { "$ref": "#/$defs/shortlist_item" } },
-    "pick": { "$ref": "#/$defs/product_ref" },
+    "pick": { "$ref": "#/$defs/product_ref", "description": "Left out for a true tie: two or more products that nothing in the record separates." },
+    "pick_basis": {
+      "description": "Why this product was chosen although another one has a better score or better features.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind"],
+      "properties": {
+        "kind": { "enum": ["value", "price", "preference", "availability", "gift_returns"] },
+        "note": { "type": "string" }
+      }
+    },
     "runners_up": { "type": "array", "items": { "$ref": "#/$defs/product_ref" } },
     "rationale": { "type": "string", "minLength": 1 },
     "value_assessment": {
@@ -30,6 +40,27 @@
     "reason_code": { "enum": ["NONE", "INSUFFICIENT_ACCESS", "NO_CONSENSUS", "UNSAFE_BRAND_PROXY", "THIN_EVIDENCE"] },
     "confidence_overall": { "$ref": "#/$defs/confidence" },
     "caveats": { "type": "array", "items": { "type": "string" } },
+    "recorded": {
+      "description": "Written by tools/store.mjs when it saves the run. It replaces a typed value.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["at", "discern_version"],
+      "properties": {
+        "at": { "type": "string", "format": "date-time" },
+        "discern_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+(-[0-9A-Za-z.]+)?$" },
+        "rules": { "type": "string", "pattern": "^[0-9a-f]{8}$", "description": "Revision mark of the rule files that tested this run." },
+        "returns": {
+          "description": "How many subagent returns the save saw, and how many of them could not be read.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["seen", "unreadable"],
+          "properties": {
+            "seen": { "type": "integer", "minimum": 0 },
+            "unreadable": { "type": "integer", "minimum": 0 }
+          }
+        }
+      }
+    },
     "authorization_envelope": {
       "description": "RESERVED for Phase 3 (autonomous purchase). Empty/absent in v1.",
       "type": "object",
@@ -52,7 +83,7 @@
     },
     {
       "if": { "properties": { "outcome": { "enum": ["RECOMMEND", "RECOMMEND_WITH_CAVEATS"] } }, "required": ["outcome"] },
-      "then": { "required": ["pick", "shortlist", "rationale", "value_assessment"] }
+      "then": { "required": ["shortlist", "rationale", "value_assessment"] }
     }
   ],
   "$defs": {
@@ -68,7 +99,7 @@
       "required": ["type"],
       "properties": {
         "type": { "enum": ["self", "recipient"] },
-        "name": { "type": "string", "description": "Recipient label (e.g. 'Mom'); required semantics when type=recipient." },
+        "name": { "type": "string", "description": "Recipient label (e.g. 'Mom'); required semantics when type=recipient. Private: remove before you share this file." },
         "relationship": { "type": "string" },
         "occasion": { "type": "string" }
       },
@@ -93,7 +124,27 @@
             "target": { "type": "number" }
           }
         },
-        "region": { "type": "string" }
+        "region": { "type": "string" },
+        "country": { "type": "string", "pattern": "^[A-Z]{2}$", "description": "Two-letter ISO code of the buyer's country." },
+        "features": {
+          "description": "What the products are compared on, most important first. A yes-or-no need is a limit (must_haves), not a feature.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["name"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1, "maxLength": 28 },
+              "from": { "enum": ["must_have", "nice_to_have", "profile", "category"] },
+              "enough_means": { "type": "string", "description": "What is enough for this buyer, e.g. '20 hours or more between charges'. Private: remove before you share this file." }
+            }
+          }
+        },
+        "profile_filters": {
+          "description": "Text of each profile limit that applies: the limit only, without a reason or a health detail ('no wool'). Private: remove before you share this file.",
+          "type": "array",
+          "items": { "type": "string" }
+        }
       }
     },
     "triage": {
@@ -105,6 +156,7 @@
         "reversibility": { "enum": ["easy", "moderate", "hard"] },
         "commoditization": { "enum": ["commodity", "mixed", "differentiated"] },
         "depth": { "enum": ["light", "standard", "deep"] },
+        "depth_reason": { "type": "string", "description": "Reason for one step less depth than the signals ask for." },
         "safety_relevant": { "type": "boolean" }
       }
     },
@@ -118,8 +170,8 @@
         "date": { "type": "string", "description": "Publish or last-updated date if known." },
         "access_tier": { "enum": ["search", "fetch", "browser", "api"] },
         "source_class": {
-          "enum": ["professional_review", "editorial_roundup", "video_review", "community_forum", "retailer_user_review", "spec_teardown_manufacturer"],
-          "description": "Which Harvest channel this came from (docs/definitions.md §1)."
+          "enum": ["professional_review", "editorial_roundup", "video_review", "community_forum", "retailer_user_review", "independent_teardown", "manufacturer_spec", "spec_teardown_manufacturer"],
+          "description": "Which Harvest channel this came from (docs/definitions.md §1). spec_teardown_manufacturer is the older value: it covers a maker page and a teardown, so it stays readable but proves no independence."
         },
         "extraction_method": { "type": "string" }
       }
@@ -134,6 +186,7 @@
         "provenance": { "$ref": "#/$defs/provenance" },
         "independence_flag": { "type": "boolean" },
         "affiliate_or_sponsored_flag": { "type": "boolean" },
+        "features": { "type": "array", "maxItems": 2, "items": { "type": "string", "minLength": 1 }, "description": "The features (framed_requirements.features[].name) that this claim is about." },
         "claim_confidence": { "$ref": "#/$defs/confidence" }
       }
     },
@@ -168,12 +221,27 @@
         "durable_ids": { "$ref": "#/$defs/durable_ids" },
         "category_taxonomy": { "type": "string" },
         "release_date": { "type": "string" },
-        "evidence": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/evidence" } },
+        "evidence": { "type": "array", "items": { "$ref": "#/$defs/evidence" }, "description": "May be empty for a product that is listed only because it was removed." },
+        "filter_results": { "type": "array", "items": { "$ref": "#/$defs/filter_result" } },
         "recurrence_over_clusters": {
           "type": "integer",
           "minimum": 0,
           "description": "Count of DISTINCT independent source-clusters endorsing this candidate — not raw page count."
         }
+      }
+    },
+    "filter_result": {
+      "description": "The answer to one hard limit, or to the recall question, for one product. 'breaks' removes the product.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "result"],
+      "properties": {
+        "kind": { "enum": ["recall", "must_have", "dealbreaker", "profile_filter"] },
+        "rule": { "type": "string", "description": "The exact words of the limit. May be left out for a recall. Private: remove before you share this file." },
+        "result": { "enum": ["ok", "breaks", "unknown"] },
+        "detail": { "type": "string", "description": "What the page says. Private: remove before you share this file." },
+        "source_url": { "type": "string" },
+        "access_tier": { "enum": ["search", "fetch", "browser", "api"] }
       }
     },
     "counterevidence": {
@@ -192,6 +260,8 @@
       "required": ["product", "fundamentals_card"],
       "properties": {
         "product": { "type": "string", "minLength": 1 },
+        "maker": { "type": "string", "minLength": 1, "description": "Which product, if two have one name." },
+        "durable_ids": { "$ref": "#/$defs/durable_ids" },
         "fundamentals_card": {
           "type": "object",
           "additionalProperties": false,
@@ -207,7 +277,9 @@
                 "required": ["dimension", "finding"],
                 "properties": {
                   "dimension": { "type": "string" },
-                  "finding": { "type": "string" }
+                  "finding": { "type": "string" },
+                  "level": { "type": ["integer", "null"], "minimum": 0, "maximum": 5, "description": "0 none, 1 poor, 2 weak, 3 meets what is enough, 4 good, 5 great. null: not known. dimension then holds the feature name." },
+                  "unknown_reason": { "enum": ["not_found", "blocked", "conflict", "not_checked"] }
                 }
               }
             }
@@ -233,6 +305,10 @@
       "required": ["merchant", "price", "currency", "provenance_tier", "timestamp", "offer_confidence", "verify_at_checkout"],
       "properties": {
         "merchant": { "type": "string", "minLength": 1 },
+        "product": { "type": "string", "minLength": 1, "description": "Which product this price is for." },
+        "maker": { "type": "string", "minLength": 1 },
+        "durable_ids": { "$ref": "#/$defs/durable_ids" },
+        "url": { "type": "string", "description": "The page of this offer." },
         "price": { "type": "number", "minimum": 0 },
         "currency": { "type": "string" },
         "region": { "type": "string" },

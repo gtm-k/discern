@@ -1,0 +1,84 @@
+{
+  "id": "20261230T100000Z-sample-data-quiet-headphones-for-the-tra",
+  "need": "Sample data: quiet headphones for the train",
+  "axes": [
+    "fundamentals",
+    "consensus",
+    "evidence",
+    "clean"
+  ],
+  "dealbreaker_rules": [],
+  "counts": {
+    "considered": 4,
+    "eligible": 3,
+    "removed": 1
+  },
+  "radar_default": {
+    "series": [
+      "Alder Quiet 5",
+      "Birch Hush"
+    ]
+  },
+  "items": [
+    {
+      "product": "Alder Quiet 5",
+      "maker": "Alder",
+      "status": "pick",
+      "disqualified_reason": null,
+      "dealbreaker_rule": null,
+      "durable_unresolved": false,
+      "scores": {
+        "fundamentals": 0.82,
+        "consensus_raw": 2,
+        "consensus_norm": 1,
+        "evidence": 0.7,
+        "clean": 1
+      }
+    },
+    {
+      "product": "Birch Hush",
+      "maker": "Birch",
+      "status": "runner_up",
+      "disqualified_reason": null,
+      "dealbreaker_rule": null,
+      "durable_unresolved": false,
+      "scores": {
+        "fundamentals": 0.7,
+        "consensus_raw": 2,
+        "consensus_norm": 1,
+        "evidence": 0.7,
+        "clean": 1
+      }
+    },
+    {
+      "product": "Elm Drift",
+      "maker": "Elm",
+      "status": "runner_up",
+      "disqualified_reason": null,
+      "dealbreaker_rule": null,
+      "durable_unresolved": false,
+      "scores": {
+        "fundamentals": 0.55,
+        "consensus_raw": 2,
+        "consensus_norm": 1,
+        "evidence": 0.7,
+        "clean": 1
+      }
+    },
+    {
+      "product": "Cedar Calm",
+      "maker": "Cedar",
+      "status": "disqualified",
+      "disqualified_reason": "Removed for a recall. Page: https://recalls.example/notice-1",
+      "dealbreaker_rule": null,
+      "durable_unresolved": false,
+      "scores": {
+        "fundamentals": 0.6,
+        "consensus_raw": 2,
+        "consensus_norm": null,
+        "evidence": 0.7,
+        "clean": null
+      }
+    }
+  ]
+}

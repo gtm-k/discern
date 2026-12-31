@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "id": "2026-02-11-speaker-for-a-balcony",
+  "need": "Speaker for a balcony",
+  "state": "old",
+  "files": {
+    "report": "f659928371a873eb2a2f5e3251511cd3aa0b45754b7ea817aebab6f932fa6ceb",
+    "compare": "0ac6575bfeff6ae123885bd6b9f8ae784635520428fbdf5da7c13d61d0b277cd"
+  },
+  "check": {
+    "version": "0.2.0",
+    "rules": "",
+    "line": "NOT CHECKED: Discern 0.2 saved this run before this check existed.",
+    "broken": []
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "Recommended with caveats" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "Willow Tone 7",
+  "confidence": 0.79,
+  "heading": "Pick: Willow Tone 7 by Willow",
+  "labels": [
+    { "key": "p1", "product": "Willow Tone 7", "maker": "Willow", "label": "pick" },
+    { "key": "p2", "product": "Yew Sound Air", "maker": "Yew", "label": "runner-up" },
+    { "key": "p3", "product": "Zelkova Play", "maker": "Zelkova", "label": "" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: the site of the product safety agency of your country.",
+    "Older run: products that it ruled out can show as eligible. Read the caveats.",
+    "Sources: 2 counted as independent (site-a.example, site-b.example), 1 opened. The agent stated 4. Also 1 paid. Discern did not check who owns them.",
+    "Newest page about the pick: 2026-01-15.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Safety product: no.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": { "shown": 2, "opened": 1, "stated": 4, "paid": 1, "maker": 0 },
+  "price": null,
+  "table": null,
+  "removed": [],
+  "note": "This run has no shared feature list."
+}

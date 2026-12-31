@@ -1,6 +1,12 @@
 {
   "beneficiary": { "type": "self" },
-  "framed_requirements": { "need": "Daily magnesium glycinate supplement", "region": "US" },
+  "framed_requirements": { "need": "Daily magnesium glycinate supplement", "region": "US", "country": "US",
+    "features": [
+      { "name": "purity", "from": "category", "enough_means": "a laboratory with no link to the maker tested it" },
+      { "name": "dose per capsule", "from": "category", "enough_means": "one day needs no more than two capsules" },
+      { "name": "easy to swallow", "from": "category", "enough_means": "small capsules without a coating" }
+    ]
+  },
   "triage": { "stakes": "medium", "reversibility": "moderate", "commoditization": "mixed", "depth": "standard", "safety_relevant": true },
   "candidates": [
     {
@@ -14,8 +20,8 @@
     }
   ],
   "search_universe": {
-    "queries_run": ["best magnesium glycinate supplement"],
-    "sources_hit": ["AffiliateNetA"],
+    "queries_run": ["best magnesium glycinate supplement", "magnesium glycinate forum experiences", "magnesium glycinate capsules catalog"],
+    "sources_hit": ["AffiliateNetA", "https://example.com/brandx"],
     "sources_failed_or_blocked": ["independent 3rd-party purity/lab testing (not found)"],
     "tiers_unavailable": ["api"],
     "budgets_hit": [],

@@ -1,0 +1,1348 @@
+names in many scripts
+
+===== 120 columns, page 1
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro (verify at checkout).
+
+Café 2 (pick) against Café Überzug, señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 1 to 2 of 8
+
+静音耳机 五号 (must). Enough: سماعات هادئة 5
+  Café 2 (pick)               ████████████│████████  5 great [2+]
+  Café Überzug, señal         ████████████│░░░░░░░░  3 meets [1]
+  (runner-up)
+  静音耳机 五号               ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות. Enough: Family 👨‍👩‍👧 set
+  Café 2 (pick)               ████████░░░░│░░░░░░░░  2 weak [1]
+  Café Überzug, señal         ████████░░░░│░░░░░░░░  2 weak [1]
+  (runner-up)
+  静音耳机 五号               ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added). Enough: 15.6" case, 40 < 50 dB & dry
+  Café 2 (pick)               ████████████│░░░░░░░░  3 meets [1]
+  Café Überzug, señal         ████████████│░░░░░░░░  3 meets [1]
+  (runner-up)
+  静音耳机 五号               ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [maker]
+
+Hard limits and price seen
+  Café 2 (pick)               1 of 1 met  120 USD
+  Café Überzug, señal         1 of 1 met  119 USD
+  (runner-up)
+  静音耳机 五号               1 of 1 met  118 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened. ? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products),
+    www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2 opened. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+                                                               Fundamentals  Consensus  Evidence   Clean    
+runner-up  Café Überzug, señal · 15.6" case, 40 < 50 dB & dry  0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+pick       Café 2 · Alder™ Quiet® 5                            0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+           静音耳机 五号 · Café Überzug, señal                 0.72 ███░     2    ███░  0.72 ███░  0.90 ████
+           سماعات هادئة 5‎ · Café 2                             0.65 ███░     3    ████  0.63 ███░  0.90 ████
+           אוזניות 5‏ שקטות‎ · 静音耳机 五号                     0.58 ██░░     0    ░░░░  0.54 ██░░  0.90 ████
+           Family 👨‍👩‍👧 set · سماعات هادئة 5‎                      0.51 ██░░     1    █░░░  0.45 ██░░  0.90 ████
+           Cel·la Pro · אוזניות 5‏ שקטות‎                        0.44 ██░░     2    ███░  0.36 █░░░  0.90 ████
+           15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧 set        0.37 █░░░     3    ████  0.27 █░░░  0.90 ████
+           Alder™ Quiet® 5 · Cel·la Pro                        0.30 █░░░     0    ░░░░  0.18 █░░░  0.90 ████
+
+===== 100 columns, page 1
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro (verify at checkout).
+
+Café 2 (pick) against Café Überzug, señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 1 to 2 of 8
+
+静音耳机 五号 (must). Enough: سماعات هادئة 5
+  Café 2 (pick)               ████████████│████████  5 great [2+]
+  Café Überzug, señal         ████████████│░░░░░░░░  3 meets [1]
+  (runner-up)
+  静音耳机 五号               ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות. Enough: Family 👨‍👩‍👧 set
+  Café 2 (pick)               ████████░░░░│░░░░░░░░  2 weak [1]
+  Café Überzug, señal         ████████░░░░│░░░░░░░░  2 weak [1]
+  (runner-up)
+  静音耳机 五号               ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added). Enough: 15.6" case, 40 < 50 dB & dry
+  Café 2 (pick)               ████████████│░░░░░░░░  3 meets [1]
+  Café Überzug, señal         ████████████│░░░░░░░░  3 meets [1]
+  (runner-up)
+  静音耳机 五号               ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [maker]
+
+Hard limits and price seen
+  Café 2 (pick)               1 of 1 met  120 USD
+  Café Überzug, señal         1 of 1 met  119 USD
+  (runner-up)
+  静音耳机 五号               1 of 1 met  118 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened. ? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls
+    (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars,
+    tires, child seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2 opened. Discern did not
+    check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Café Überzug, señal · 15.6" case, 40 < 50 dB & dry (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Café 2 · Alder™ Quiet® 5 (pick)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+静音耳机 五号 · Café Überzug, señal
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+سماعات هادئة 5 · Café 2
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+אוזניות 5‏ שקטות · 静音耳机 五号
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Family 👨‍👩‍👧 set · سماعات هادئة 5
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Cel·la Pro · אוזניות 5‏ שקטות
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧 set
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Alder™ Quiet® 5 · Cel·la Pro
+  Fund 0.30 · Cons 0 · Evid 0.18 · Clean 0.90
+
+===== 80 columns, page 1
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro (verify at checkout).
+
+Café 2 (pick) against Café Überzug, señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 1 to 2 of 8
+
+静音耳机 五号 (must). Enough: سماعات هادئة 5
+  Café 2 (pick)               ████████████│████████  5 great [2+]
+  Café Überzug, señal         ████████████│░░░░░░░░  3 meets [1]
+  (runner-up)
+  静音耳机 五号               ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות. Enough: Family 👨‍👩‍👧 set
+  Café 2 (pick)               ████████░░░░│░░░░░░░░  2 weak [1]
+  Café Überzug, señal         ████████░░░░│░░░░░░░░  2 weak [1]
+  (runner-up)
+  静音耳机 五号               ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added). Enough: 15.6" case, 40 < 50 dB & dry
+  Café 2 (pick)               ████████████│░░░░░░░░  3 meets [1]
+  Café Überzug, señal         ████████████│░░░░░░░░  3 meets [1]
+  (runner-up)
+  静音耳机 五号               ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [maker]
+
+Hard limits and price seen
+  Café 2 (pick)               1 of 1 met  120 USD
+  Café Überzug, señal         1 of 1 met  119 USD
+  (runner-up)
+  静音耳机 五号               1 of 1 met  118 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2
+    opened. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Café Überzug, señal · 15.6" case, 40 < 50 dB & dry (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Café 2 · Alder™ Quiet® 5 (pick)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+静音耳机 五号 · Café Überzug, señal
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+سماعات هادئة 5 · Café 2
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+אוזניות 5‏ שקטות · 静音耳机 五号
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Family 👨‍👩‍👧 set · سماعات هادئة 5
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Cel·la Pro · אוזניות 5‏ שקטות
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧 set
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Alder™ Quiet® 5 · Cel·la Pro
+  Fund 0.30 · Cons 0 · Evid 0.18 · Clean 0.90
+
+===== 80 columns, page 2
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro (verify at checkout).
+
+Café 2 (pick) against Café Überzug, señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 3 to 4 of 8
+
+静音耳机 五号 (must). Enough: سماعات هادئة 5
+  Café 2 (pick)               ████████████│████████  5 great [2+]
+  سماعات هادئة 5‎              ████████████│░░░░░░░░  3 meets [1]
+  אוזניות 5‏ שקטות‎             ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות. Enough: Family 👨‍👩‍👧 set
+  Café 2 (pick)               ████████░░░░│░░░░░░░░  2 weak [1]
+  سماعات هادئة 5‎              ············│········  ? not found
+  אוזניות 5‏ שקטות‎             ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added). Enough: 15.6" case, 40 < 50 dB & dry
+  Café 2 (pick)               ████████████│░░░░░░░░  3 meets [1]
+  سماعات هادئة 5‎              ████████████│░░░░░░░░  3 meets [1]
+  אוזניות 5‏ שקטות‎             ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+  Café 2 (pick)               1 of 1 met  120 USD
+  سماعات هادئة 5‎              1 of 1 met  117 USD
+  אוזניות 5‏ שקטות‎             1 of 1 met  116 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2
+    opened. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Café Überzug, señal · 15.6" case, 40 < 50 dB & dry (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Café 2 · Alder™ Quiet® 5 (pick)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+静音耳机 五号 · Café Überzug, señal
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+سماعات هادئة 5 · Café 2
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+אוזניות 5‏ שקטות · 静音耳机 五号
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Family 👨‍👩‍👧 set · سماعات هادئة 5
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Cel·la Pro · אוזניות 5‏ שקטות
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧 set
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Alder™ Quiet® 5 · Cel·la Pro
+  Fund 0.30 · Cons 0 · Evid 0.18 · Clean 0.90
+
+===== 80 columns, page 3
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro (verify at checkout).
+
+Café 2 (pick) against Café Überzug, señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 5 to 6 of 8
+
+静音耳机 五号 (must). Enough: سماعات هادئة 5
+  Café 2 (pick)               ████████████│████████  5 great [2+]
+  Family 👨‍👩‍👧 set               ████████████│░░░░░░░░  3 meets [1]
+  Cel·la Pro                  ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות. Enough: Family 👨‍👩‍👧 set
+  Café 2 (pick)               ████████░░░░│░░░░░░░░  2 weak [1]
+  Family 👨‍👩‍👧 set               ████████░░░░│░░░░░░░░  2 weak [1]
+  Cel·la Pro                  ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added). Enough: 15.6" case, 40 < 50 dB & dry
+  Café 2 (pick)               ████████████│░░░░░░░░  3 meets [1]
+  Family 👨‍👩‍👧 set               ████████████│░░░░░░░░  3 meets [1]
+  Cel·la Pro                  ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+  Café 2 (pick)               1 of 1 met  120 USD
+  Family 👨‍👩‍👧 set               1 of 1 met  115 USD
+  Cel·la Pro                  1 of 1 met  114 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2
+    opened. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Café Überzug, señal · 15.6" case, 40 < 50 dB & dry (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Café 2 · Alder™ Quiet® 5 (pick)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+静音耳机 五号 · Café Überzug, señal
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+سماعات هادئة 5 · Café 2
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+אוזניות 5‏ שקטות · 静音耳机 五号
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Family 👨‍👩‍👧 set · سماعات هادئة 5
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Cel·la Pro · אוזניות 5‏ שקטות
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧 set
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Alder™ Quiet® 5 · Cel·la Pro
+  Fund 0.30 · Cons 0 · Evid 0.18 · Clean 0.90
+
+===== 80 columns, page 4
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro (verify at checkout).
+
+Café 2 (pick) against Café Überzug, señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 7 to 8 of 8
+
+静音耳机 五号 (must). Enough: سماعات هادئة 5
+  Café 2 (pick)               ████████████│████████  5 great [2+]
+  15.6" case, 40 < 50 dB &    ████████████│░░░░░░░░  3 meets [1]
+  dry
+  Alder™ Quiet® 5             ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות. Enough: Family 👨‍👩‍👧 set
+  Café 2 (pick)               ████████░░░░│░░░░░░░░  2 weak [1]
+  15.6" case, 40 < 50 dB &    ············│········  ? not found
+  dry
+  Alder™ Quiet® 5             ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added). Enough: 15.6" case, 40 < 50 dB & dry
+  Café 2 (pick)               ████████████│░░░░░░░░  3 meets [1]
+  15.6" case, 40 < 50 dB &    ████████████│░░░░░░░░  3 meets [1]
+  dry
+  Alder™ Quiet® 5             ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+  Café 2 (pick)               1 of 1 met  120 USD
+  15.6" case, 40 < 50 dB &    1 of 1 met  113 USD
+  dry
+  Alder™ Quiet® 5             1 of 1 met  112 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2
+    opened. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Café Überzug, señal · 15.6" case, 40 < 50 dB & dry (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Café 2 · Alder™ Quiet® 5 (pick)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+静音耳机 五号 · Café Überzug, señal
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+سماعات هادئة 5 · Café 2
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+אוזניות 5‏ שקטות · 静音耳机 五号
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Family 👨‍👩‍👧 set · سماعات هادئة 5
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Cel·la Pro · אוזניות 5‏ שקטות
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧 set
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Alder™ Quiet® 5 · Cel·la Pro
+  Fund 0.30 · Cons 0 · Evid 0.18 · Clean 0.90
+
+===== 75 columns, page 1
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro (verify at checkout).
+
+Café 2 (pick) against Café Überzug, señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 1 to 2 of 8
+
+静音耳机 五号 (must). Enough: سماعات هادئة 5
+  Café 2 (pick)               ████████████│████████  5 great [2+]
+  Café Überzug, señal         ████████████│░░░░░░░░  3 meets [1]
+  (runner-up)
+  静音耳机 五号               ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות. Enough: Family 👨‍👩‍👧 set
+  Café 2 (pick)               ████████░░░░│░░░░░░░░  2 weak [1]
+  Café Überzug, señal         ████████░░░░│░░░░░░░░  2 weak [1]
+  (runner-up)
+  静音耳机 五号               ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added). Enough: 15.6" case, 40 < 50 dB & dry
+  Café 2 (pick)               ████████████│░░░░░░░░  3 meets [1]
+  Café Überzug, señal         ████████████│░░░░░░░░  3 meets [1]
+  (runner-up)
+  静音耳机 五号               ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [maker]
+
+Hard limits and price seen
+  Café 2 (pick)               1 of 1 met  120 USD
+  Café Überzug, señal         1 of 1 met  119 USD
+  (runner-up)
+  静音耳机 五号               1 of 1 met  118 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2
+    opened. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Café Überzug, señal · 15.6" case, 40 < 50 dB & dry (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Café 2 · Alder™ Quiet® 5 (pick)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+静音耳机 五号 · Café Überzug, señal
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+سماعات هادئة 5 · Café 2
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+אוזניות 5‏ שקטות · 静音耳机 五号
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Family 👨‍👩‍👧 set · سماعات هادئة 5
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Cel·la Pro · אוזניות 5‏ שקטות
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧 set
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Alder™ Quiet® 5 · Cel·la Pro
+  Fund 0.30 · Cons 0 · Evid 0.18 · Clean 0.90
+
+===== 74 columns, page 1
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro (verify at checkout).
+
+Café 2 (pick) against Café Überzug, señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 1 to 2 of 8
+
+静音耳机 五号 (must)
+Enough: سماعات هادئة 5
+ Café 2 (pick)
+ ████████████│████████  5 great [2+]
+ Café Überzug, señal (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ 静音耳机 五号
+ ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות
+Enough: Family 👨‍👩‍👧 set
+ Café 2 (pick)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ Café Überzug, señal (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ 静音耳机 五号
+ ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added)
+Enough: 15.6" case, 40 < 50 dB & dry
+ Café 2 (pick)
+ ████████████│░░░░░░░░  3 meets [1]
+ Café Überzug, señal (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ 静音耳机 五号
+ ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [maker]
+
+Hard limits and price seen
+ Café 2 (pick)
+ 1 of 1 met  120 USD
+ Café Überzug, señal (runner-up)
+ 1 of 1 met  119 USD
+ 静音耳机 五号
+ 1 of 1 met  118 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 2
+    opened. Discern did not check who owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Café Überzug, señal · 15.6" case, 40 < 50 dB & dry (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Café 2 · Alder™ Quiet® 5 (pick)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+静音耳机 五号 · Café Überzug, señal
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+سماعات هادئة 5 · Café 2
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+אוזניות 5‏ שקטות · 静音耳机 五号
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Family 👨‍👩‍👧 set · سماعات هادئة 5
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Cel·la Pro · אוזניות 5‏ שקטות
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧 set
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Alder™ Quiet® 5 · Cel·la Pro
+  Fund 0.30 · Cons 0 · Evid 0.18 · Clean 0.90
+
+===== 60 columns, page 1
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro (verify at
+checkout).
+
+Café 2 (pick) against Café Überzug, señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 1 to 2 of 8
+
+静音耳机 五号 (must)
+Enough: سماعات هادئة 5
+ Café 2 (pick)
+ ████████████│████████  5 great [2+]
+ Café Überzug, señal (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ 静音耳机 五号
+ ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות
+Enough: Family 👨‍👩‍👧 set
+ Café 2 (pick)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ Café Überzug, señal (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ 静音耳机 五号
+ ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added)
+Enough: 15.6" case, 40 < 50 dB & dry
+ Café 2 (pick)
+ ████████████│░░░░░░░░  3 meets [1]
+ Café Überzug, señal (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ 静音耳机 五号
+ ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [maker]
+
+Hard limits and price seen
+ Café 2 (pick)
+ 1 of 1 met  120 USD
+ Café Überzug, señal (runner-up)
+ 1 of 1 met  119 USD
+ 静音耳机 五号
+ 1 of 1 met  118 USD
+
+█ rests on independent pages that were opened
+▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened.
+[1] one such source.
+[maker] a page of the maker, no independent page opened.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this. Look yourself
+    before you buy: www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food, medicine, medical
+    devices), www.nhtsa.gov/recalls (cars, tires, child
+    seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent (site-a.example,
+    site-b.example), 2 opened. Discern did not check who
+    owns them.
+  - Newest page about the pick: 2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Café Überzug, señal · 15.6" case, 40 < 50 dB & dry
+  (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Café 2 · Alder™ Quiet® 5 (pick)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+静音耳机 五号 · Café Überzug, señal
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+سماعات هادئة 5 · Café 2
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+אוזניות 5‏ שקטות · 静音耳机 五号
+  Fund 0.58 · Cons 0 · Evid 0.54 · Clean 0.90
+Family 👨‍👩‍👧 set · سماعات هادئة 5
+  Fund 0.51 · Cons 1 · Evid 0.45 · Clean 0.90
+Cel·la Pro · אוזניות 5‏ שקטות
+  Fund 0.44 · Cons 2 · Evid 0.36 · Clean 0.90
+15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧 set
+  Fund 0.37 · Cons 3 · Evid 0.27 · Clean 0.90
+Alder™ Quiet® 5 · Cel·la Pro
+  Fund 0.30 · Cons 0 · Evid 0.18 · Clean 0.90
+
+===== 40 columns, page 1
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro
+(verify at checkout).
+
+Café 2 (pick) against Café Überzug,
+  señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 1 to 2 of 8
+
+静音耳机 五号 (must)
+Enough: سماعات هادئة 5
+ Café 2 (pick)
+ ████████████│████████  5 great [2+]
+ Café Überzug, señal (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ 静音耳机 五号
+ ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות
+Enough: Family 👨‍👩‍👧 set
+ Café 2 (pick)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ Café Überzug, señal (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ 静音耳机 五号
+ ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added)
+Enough: 15.6" case, 40 < 50 dB & dry
+ Café 2 (pick)
+ ████████████│░░░░░░░░  3 meets [1]
+ Café Überzug, señal (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ 静音耳机 五号
+ ▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░  4 good [maker]
+
+Hard limits and price seen
+ Café 2 (pick)
+ 1 of 1 met  120 USD
+ Café Überzug, señal (runner-up)
+ 1 of 1 met  119 USD
+ 静音耳机 五号
+ 1 of 1 met  118 USD
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources,
+  page opened.
+[1] one such source.
+[maker] a page of the maker, no
+  independent page opened.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent
+    (site-a.example, site-b.example), 2
+    opened. Discern did not check who
+    owns them.
+  - Newest page about the pick:
+    2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none
+    recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Café Überzug, señal · 15.6" case, 40 <
+  50 dB & dry (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Café 2 · Alder™ Quiet® 5 (pick)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+静音耳机 五号 · Café Überzug, señal
+  Fund 0.72 · Cons 2 · Evid 0.72 ·
+  Clean 0.90
+سماعات هادئة 5 · Café 2
+  Fund 0.65 · Cons 3 · Evid 0.63 ·
+  Clean 0.90
+אוזניות 5‏ שקטות · 静音耳机 五号
+  Fund 0.58 · Cons 0 · Evid 0.54 ·
+  Clean 0.90
+Family 👨‍👩‍👧 set · سماعات هادئة 5
+  Fund 0.51 · Cons 1 · Evid 0.45 ·
+  Clean 0.90
+Cel·la Pro · אוזניות 5‏ שקטות
+  Fund 0.44 · Cons 2 · Evid 0.36 ·
+  Clean 0.90
+15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧
+  set
+  Fund 0.37 · Cons 3 · Evid 0.27 ·
+  Clean 0.90
+Alder™ Quiet® 5 · Cel·la Pro
+  Fund 0.30 · Cons 0 · Evid 0.18 ·
+  Clean 0.90
+
+===== 40 columns, page 2
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro
+(verify at checkout).
+
+Café 2 (pick) against Café Überzug,
+  señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 3 to 4 of 8
+
+静音耳机 五号 (must)
+Enough: سماعات هادئة 5
+ Café 2 (pick)
+ ████████████│████████  5 great [2+]
+ سماعات هادئة 5
+ ████████████│░░░░░░░░  3 meets [1]
+ אוזניות 5‏ שקטות
+ ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות
+Enough: Family 👨‍👩‍👧 set
+ Café 2 (pick)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ سماعات هادئة 5
+ ············│········  ? not found
+ אוזניות 5‏ שקטות
+ ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added)
+Enough: 15.6" case, 40 < 50 dB & dry
+ Café 2 (pick)
+ ████████████│░░░░░░░░  3 meets [1]
+ سماعات هادئة 5
+ ████████████│░░░░░░░░  3 meets [1]
+ אוזניות 5‏ שקטות
+ ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+ Café 2 (pick)
+ 1 of 1 met  120 USD
+ سماعات هادئة 5
+ 1 of 1 met  117 USD
+ אוזניות 5‏ שקטות
+ 1 of 1 met  116 USD
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources,
+  page opened.
+[1] one such source.
+[maker] a page of the maker, no
+  independent page opened.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent
+    (site-a.example, site-b.example), 2
+    opened. Discern did not check who
+    owns them.
+  - Newest page about the pick:
+    2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none
+    recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Café Überzug, señal · 15.6" case, 40 <
+  50 dB & dry (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Café 2 · Alder™ Quiet® 5 (pick)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+静音耳机 五号 · Café Überzug, señal
+  Fund 0.72 · Cons 2 · Evid 0.72 ·
+  Clean 0.90
+سماعات هادئة 5 · Café 2
+  Fund 0.65 · Cons 3 · Evid 0.63 ·
+  Clean 0.90
+אוזניות 5‏ שקטות · 静音耳机 五号
+  Fund 0.58 · Cons 0 · Evid 0.54 ·
+  Clean 0.90
+Family 👨‍👩‍👧 set · سماعات هادئة 5
+  Fund 0.51 · Cons 1 · Evid 0.45 ·
+  Clean 0.90
+Cel·la Pro · אוזניות 5‏ שקטות
+  Fund 0.44 · Cons 2 · Evid 0.36 ·
+  Clean 0.90
+15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧
+  set
+  Fund 0.37 · Cons 3 · Evid 0.27 ·
+  Clean 0.90
+Alder™ Quiet® 5 · Cel·la Pro
+  Fund 0.30 · Cons 0 · Evid 0.18 ·
+  Clean 0.90
+
+===== 40 columns, page 3
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro
+(verify at checkout).
+
+Café 2 (pick) against Café Überzug,
+  señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 5 to 6 of 8
+
+静音耳机 五号 (must)
+Enough: سماعات هادئة 5
+ Café 2 (pick)
+ ████████████│████████  5 great [2+]
+ Family 👨‍👩‍👧 set
+ ████████████│░░░░░░░░  3 meets [1]
+ Cel·la Pro
+ ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות
+Enough: Family 👨‍👩‍👧 set
+ Café 2 (pick)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ Family 👨‍👩‍👧 set
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ Cel·la Pro
+ ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added)
+Enough: 15.6" case, 40 < 50 dB & dry
+ Café 2 (pick)
+ ████████████│░░░░░░░░  3 meets [1]
+ Family 👨‍👩‍👧 set
+ ████████████│░░░░░░░░  3 meets [1]
+ Cel·la Pro
+ ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+ Café 2 (pick)
+ 1 of 1 met  120 USD
+ Family 👨‍👩‍👧 set
+ 1 of 1 met  115 USD
+ Cel·la Pro
+ 1 of 1 met  114 USD
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources,
+  page opened.
+[1] one such source.
+[maker] a page of the maker, no
+  independent page opened.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent
+    (site-a.example, site-b.example), 2
+    opened. Discern did not check who
+    owns them.
+  - Newest page about the pick:
+    2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none
+    recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Café Überzug, señal · 15.6" case, 40 <
+  50 dB & dry (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Café 2 · Alder™ Quiet® 5 (pick)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+静音耳机 五号 · Café Überzug, señal
+  Fund 0.72 · Cons 2 · Evid 0.72 ·
+  Clean 0.90
+سماعات هادئة 5 · Café 2
+  Fund 0.65 · Cons 3 · Evid 0.63 ·
+  Clean 0.90
+אוזניות 5‏ שקטות · 静音耳机 五号
+  Fund 0.58 · Cons 0 · Evid 0.54 ·
+  Clean 0.90
+Family 👨‍👩‍👧 set · سماعات هادئة 5
+  Fund 0.51 · Cons 1 · Evid 0.45 ·
+  Clean 0.90
+Cel·la Pro · אוזניות 5‏ שקטות
+  Fund 0.44 · Cons 2 · Evid 0.36 ·
+  Clean 0.90
+15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧
+  set
+  Fund 0.37 · Cons 3 · Evid 0.27 ·
+  Clean 0.90
+Alder™ Quiet® 5 · Cel·la Pro
+  Fund 0.30 · Cons 0 · Evid 0.18 ·
+  Clean 0.90
+
+===== 40 columns, page 4
+Café Überzug, señal
+Check: no broken rule.
+
+Pick: Café 2 by Alder™ Quiet® 5
+Recommended with caveats
+Confidence: 0.68
+Price of the pick: 120 USD at Cel·la Pro
+(verify at checkout).
+
+Café 2 (pick) against Café Überzug,
+  señal
+  Better:      静音耳机 五号
+
+We know 25 of 27 answers.
+Rivals 7 to 8 of 8
+
+静音耳机 五号 (must)
+Enough: سماعات هادئة 5
+ Café 2 (pick)
+ ████████████│████████  5 great [2+]
+ 15.6" case, 40 < 50 dB & dry
+ ████████████│░░░░░░░░  3 meets [1]
+ Alder™ Quiet® 5
+ ████████████│░░░░░░░░  3 meets [1]
+אוזניות 5‏ שקטות
+Enough: Family 👨‍👩‍👧 set
+ Café 2 (pick)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ 15.6" case, 40 < 50 dB & dry
+ ············│········  ? not found
+ Alder™ Quiet® 5
+ ████████░░░░│░░░░░░░░  2 weak [1]
+15.6" 40 < 50 dB & dry (added)
+Enough: 15.6" case, 40 < 50 dB & dry
+ Café 2 (pick)
+ ████████████│░░░░░░░░  3 meets [1]
+ 15.6" case, 40 < 50 dB & dry
+ ████████████│░░░░░░░░  3 meets [1]
+ Alder™ Quiet® 5
+ ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+ Café 2 (pick)
+ 1 of 1 met  120 USD
+ 15.6" case, 40 < 50 dB & dry
+ 1 of 1 met  113 USD
+ Alder™ Quiet® 5
+ 1 of 1 met  112 USD
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources,
+  page opened.
+[1] one such source.
+[maker] a page of the maker, no
+  independent page opened.
+? Discern does not know.
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Café Überzug, señal
+  - Café 2
+  - 静音耳机 五号
+  - سماعات هادئة 5
+  - אוזניות 5‏ שקטות
+  - Family 👨‍👩‍👧 set
+  - Cel·la Pro
+  - 15.6" case, 40 < 50 dB & dry
+  - Alder™ Quiet® 5
+  - Sources: 2 counted as independent
+    (site-a.example, site-b.example), 2
+    opened. Discern did not check who
+    owns them.
+  - Newest page about the pick:
+    2026-11-02.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none
+    recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T161500Z-names-of-all-kinds.html
+
+All products
+9 considered · 9 not removed · 0 removed
+dealbreaker rules:
+  - no remote control
+
+Café Überzug, señal · 15.6" case, 40 <
+  50 dB & dry (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Café 2 · Alder™ Quiet® 5 (pick)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+静音耳机 五号 · Café Überzug, señal
+  Fund 0.72 · Cons 2 · Evid 0.72 ·
+  Clean 0.90
+سماعات هادئة 5 · Café 2
+  Fund 0.65 · Cons 3 · Evid 0.63 ·
+  Clean 0.90
+אוזניות 5‏ שקטות · 静音耳机 五号
+  Fund 0.58 · Cons 0 · Evid 0.54 ·
+  Clean 0.90
+Family 👨‍👩‍👧 set · سماعات هادئة 5
+  Fund 0.51 · Cons 1 · Evid 0.45 ·
+  Clean 0.90
+Cel·la Pro · אוזניות 5‏ שקטות
+  Fund 0.44 · Cons 2 · Evid 0.36 ·
+  Clean 0.90
+15.6" case, 40 < 50 dB & dry · Family 👨‍👩‍👧
+  set
+  Fund 0.37 · Cons 3 · Evid 0.27 ·
+  Clean 0.90
+Alder™ Quiet® 5 · Cel·la Pro
+  Fund 0.30 · Cons 0 · Evid 0.18 ·
+  Clean 0.90

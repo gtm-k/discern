@@ -1,81 +1,33 @@
-// Discern Phase 4 — offer calibration + human-readable rendering.
-// (docs: skills/discern/SKILL.md "Sourcing"; docs/render.md; docs/definitions.md §6-§7.)
+// The report that a person reads (docs/render.md).
 //
-// Two responsibilities, both at the LOGIC layer (mirroring Phase 3's claim-confidence calibration in
-// decision.mjs rather than tightening the GO'd schema):
-//   1. offerConfidenceViolation / offerViolations — the OFFER analog of decision.mjs::claimConfidence*,
-//      enforcing that every offer carries a calibrated confidence, that a scraped (non-authoritative)
-//      price is always marked verify_at_checkout, and that a scraped price never claims the high band.
-//   2. renderReport — turn a Recommendation Object into the report a human reads: the grid, the pick +
-//      rationale, runners-up, offers with provenance + per-offer confidence band + verify-at-checkout,
-//      per-claim confidence, caveats, the outcome, and the real search_universe.
+// reportText puts it together. On top stands the opening text of lines.mjs. Below it stands the body, in one fixed order:
+// need and budget, the chart, the pick with its reasons, removed products, the grid, runners-up, offers, caveats, the search
+// record and the end line.
 //
-// Actor-observability (the user sees ONLY the rendered report): renderReport runs
-// offerConfidenceViolation on every offer at render time, so the user and the test gate get the SAME
-// signal — a miscalibrated or scraped-high-band offer reaches the user only as "⚠ uncalibrated", never
-// as a trusted confidence band. The verify-at-checkout warning is additionally derived from the
-// provenance tier itself (not just the data flag), so a mis-flagged scraped price still carries the
-// caveat. A malformed/absent offer is surfaced as a visible gap, never silently dropped or crashed on.
+// Every value comes from the result of evaluate. Only texts that nobody works out come from the record: reasons, value
+// text, card summaries, the details of an offer, caveats and the search record. Two rules hold for each text of a record:
+//   - It goes through mdText, or as a part of the chart through cellText. So it stays on one line, and no Markdown display
+//     makes a heading, a link or an image of it.
+//   - If the result withholds price and shops, no free text about a finalist prints but a caveat, and that one without the
+//     amounts and shops.
+// The user sees only this report. So an element that cannot be read is counted here, and an offer that breaks a rule of
+// offerConfidenceViolation says so in place of its confidence. Such an offer never becomes the price of the pick.
 
+import { chartOf } from "./chart.mjs";
+import { cleanText, mdText, plural, quoted } from "./clean.mjs";
 import { rankCandidates } from "./grid.mjs";
-import { rankingModel } from "./decision.mjs";
-import { isDisqualified } from "./disqualify.mjs";
+import { dateOf, isRecord, listOf } from "./identity.mjs";
+import { PAGE_WORDS } from "./limits.mjs";
+import { confidenceBand, fileInStore, linesOf, RUNNING, versionOf } from "./lines.mjs";
+import { amountText, caveatFilter, currencyOf, isScrapedTier, offerConfidenceViolation } from "./offers.mjs";
+import { evaluate, resultNotTested } from "./rules.mjs";
 
-const HIGH_BAND = 0.8; // docs/definitions.md §6: confidence >= 0.80 is the "high" band.
-const KNOWN_TIERS = new Set(["search", "fetch", "browser", "api"]); // schema offer.provenance_tier enum.
+export { confidenceBand, isScrapedTier, offerConfidenceViolation };
 
-/**
- * Map a 0..1 confidence to its named band (docs/definitions.md §6). A missing / non-numeric value is
- * "unknown" — never silently rendered as if it were high.
- */
-export function confidenceBand(x) {
-  if (typeof x !== "number" || !Number.isFinite(x)) return "unknown"; // NaN and ±Infinity are never a band.
-  if (x >= HIGH_BAND) return "high";
-  if (x >= 0.5) return "moderate";
-  if (x >= 0.2) return "low";
-  return "negligible";
-}
-
-/** Authoritative = a merchant/aggregator `api` tier. Every other tier is scraped / non-authoritative. */
-export function isScrapedTier(tier) {
-  return tier !== "api";
-}
-
-/** A valid record element: a plain object, not null and not an array. Used to filter untrusted input. */
-const isRecord = (o) => !!o && typeof o === "object" && !Array.isArray(o);
-
-/**
- * Coerce an interpolated leaf to a safe display string. Primitives render as text; anything else
- * (object/array/null/undefined) renders as the fallback — never a leaked "[object Object]"/"undefined".
- */
-const safeStr = (v, fallback = "⚠ unavailable") => {
-  const t = typeof v;
-  if (t === "string") return v;
-  if (t === "number" || t === "boolean") return String(v);
-  return fallback;
-};
-
-/**
- * Returns a violation string when a single offer's confidence/provenance is miscalibrated, else null
- * (docs/definitions.md §7). The OFFER analog of decision.mjs::claimConfidenceViolation:
- *   - offer_confidence missing / non-numeric / out of [0,1];
- *   - a scraped (non-api) price not marked verify_at_checkout;
- *   - a scraped price claiming the high (>=0.80) band — a scraped point-in-time price can't be near-certain.
- * Authoritative (api) offers may omit verify_at_checkout and may sit in the high band.
- */
-export function offerConfidenceViolation(offer) {
-  const c = offer?.offer_confidence;
-  if (typeof c !== "number" || Number.isNaN(c)) return "missing or non-numeric offer_confidence";
-  if (c < 0 || c > 1) return `offer_confidence ${c} out of range [0,1]`;
-  if (!KNOWN_TIERS.has(offer.provenance_tier)) // unknown provenance can't be trusted (fail-closed).
-    return `unknown or missing provenance_tier "${offer.provenance_tier}"`;
-  const scraped = isScrapedTier(offer.provenance_tier); // any non-api tier is scraped.
-  if (scraped && offer.verify_at_checkout !== true)
-    return `scraped (${offer.provenance_tier ?? "unknown"}) price must be marked verify_at_checkout`;
-  if (scraped && c >= HIGH_BAND)
-    return `scraped (${offer.provenance_tier ?? "unknown"}) price cannot reach the high confidence band, got ${c}`;
-  return null;
-}
+/** A typed value as text. A value that is no text, number or boolean, and an empty one, gives the fallback. */
+const safeStr = (value, fallback = "⚠ unavailable") => (["string", "number", "boolean"].includes(typeof value) ? String(value) : "") || fallback;
+/** A text of the record for the report. */
+const md = (value, fallback) => mdText(safeStr(value, fallback)) || mdText(safeStr(undefined, fallback));
 
 /** All per-offer calibration violations across a Recommendation Object (empty array = all calibrated). */
 export function offerViolations(rec) {
@@ -88,224 +40,273 @@ export function offerViolations(rec) {
   return out;
 }
 
-// --- Rendering -------------------------------------------------------------------------------------
+/** An address of the record as a code span, or an empty text for one that is not http or https. */
+const addressText = (url) => mdText(url).match(/^`https?:.*/i)?.[0] ?? "";
 
-const conf = (x) => `${confidenceBand(x)} (${typeof x === "number" ? x.toFixed(2) : "n/a"})`;
-const orNone = (arr) => (Array.isArray(arr) && arr.length ? arr.map((x) => safeStr(x)).join(", ") : "none");
+const bullets = (lines) => lines.map((line) => "- " + line).join("\n");
+const malformed = (list) => listOf(list).filter((one) => !isRecord(one)).length;
 
-/** The shortlist item matching a product — the pick joins to its fundamentals card by product name. */
-function shortlistFor(rec, product) {
-  return (Array.isArray(rec.shortlist) ? rec.shortlist : [])
-    .filter(isRecord)
-    .find((s) => s.product === product) ?? null;
+// --- Parts of every report ---------------------------------------------------------------------------------------------------
+
+/** The opening text of lines.mjs in Markdown: each line is a paragraph or an item of a list. */
+function openingParts({ check, heading, below, broken, facts }) {
+  const list = (texts, sign) => (texts.length ? [texts.map((text, i) => sign(i) + mdText(text)).join("\n")] : []);
+  return [
+    `**${mdText(check.line)}** ${mdText(check.rest)}`, `**${mdText(heading)}.** ${mdText(below)}`.trimEnd(),
+    ...list(broken, (i) => `${i + 1}. `), ...list(facts, () => "- "),
+  ];
+}
+
+function needPart(rec, view) {
+  const typed = isRecord(rec?.framed_requirements) ? rec.framed_requirements : {};
+  const budget = isRecord(typed.budget) ? typed.budget : {};
+  const code = view?.budget.currency ?? currencyOf(budget.currency);
+  const [max, target] = [budget.max, budget.target].map((value) => (Number.isFinite(value) ? mdText(amountText(value, code, budget.currency)) : null));
+  const amount = max === null ? target && "target " + target : "up to " + max + (target === null ? "" : " (target " + target + ")");
+  const limits = [amount && "Budget: " + amount, typed.region && "Region: " + md(typed.region)].filter(Boolean).join(" · ");
+  return ["## Need", md(typed.need, "not recorded"), limits].filter(Boolean).join("\n");
+}
+
+/** The chart, or why there is none, and at the end why there is no comparison file. */
+function comparePart(result, noComparison) {
+  const { note, block, below } = chartOf(result);
+  const chart = note ? mdText(note) : ["", "```", ...block, "```", "", bullets(below.map(mdText))].join("\n");
+  return "## How they compare\n" + chart + (noComparison && "\n\n" + mdText(noComparison));
 }
 
 /**
- * A compact "Best price" bit for the at-a-glance header: the lowest-priced offer, with the
- * verify-at-checkout caveat when the price is scraped. Empty for non-recommend outcomes or when
- * no offer carries a finite price (the Offers section still shows the full sourcing picture).
+ * What makes a caveat ready if price and shops are withheld. A pick that only has the name of a removed product is no
+ * finalist. But it counts as that product, so the amounts and shops of that one are withheld too.
  */
-function bestPriceBit(rec, recommendFamily) {
-  if (!recommendFamily) return "";
-  const priced = (Array.isArray(rec.offers) ? rec.offers : [])
-    .filter((o) => isRecord(o) && Number.isFinite(o.price))
-    .sort((a, b) => a.price - b.price);
-  const o = priced[0];
-  if (!o) return "";
-  const cur = o.currency ? ` ${safeStr(o.currency, "")}` : "";
-  const verify = o.verify_at_checkout === true || isScrapedTier(o.provenance_tier) ? " (verify at checkout)" : "";
-  return `**Best price:** ${o.price}${cur}${verify}`;
+function withheldCaveat(rec, view) {
+  const named = view?.removed[view.references.pick?.removed];
+  return caveatFilter(rec, named ? { ...view, finalists: [...view.finalists, named.key] } : view);
 }
 
-function renderBudget(req) {
-  const b = req?.budget;
-  const bits = [];
-  if (b) {
-    const cur = b.currency ? ` ${safeStr(b.currency, "")}` : "";
-    if (typeof b.max === "number") bits.push(`Budget: up to ${b.max}${cur}${typeof b.target === "number" ? ` (target ${b.target})` : ""}`);
-    else if (typeof b.target === "number") bits.push(`Budget: target ${b.target}${cur}`);
-  }
-  if (req?.region) bits.push(`Region: ${safeStr(req.region)}`);
-  return bits.join(" · ");
+function caveatsPart(rec, ready) {
+  const caveats = listOf(rec?.caveats);
+  return caveats.length ? "## Caveats\n" + bullets(caveats.map((one) => md(ready(safeStr(one))))) : "";
 }
 
-/** Ranked grid rows joined back to their candidate (evidence) and shortlist item (counterevidence). */
-function renderGrid(rec, lines) {
-  // Filter to well-formed records so a malformed (non-array, or null/array element) candidates/shortlist
-  // degrades to an empty/partial grid instead of throwing and blanking the whole report. Any dropped
-  // element is surfaced (observable), never silently swallowed.
-  const candRaw = Array.isArray(rec.candidates) ? rec.candidates : [];
-  const shortRaw = Array.isArray(rec.shortlist) ? rec.shortlist : [];
-  const candidates = candRaw.filter(isRecord);
-  // Also sanitize each shortlist item's nested counterevidence to a record array, so rankingModel's
-  // recall scan (decision.mjs) can't choke on a null/non-array element deep in the structure.
-  const shortlist = shortRaw.filter(isRecord).map((s) => ({
-    ...s,
-    counterevidence: (Array.isArray(s.counterevidence) ? s.counterevidence : []).filter(isRecord),
-  }));
-  const dropped = (candRaw.length - candidates.length) + (shortRaw.length - shortlist.length);
-  const ranked = rankCandidates(rankingModel({ ...rec, candidates, shortlist }));
-  if (!ranked.length && !dropped) return;
-  const candByProduct = new Map(candidates.map((c) => [c.product, c]));
-  const shortByProduct = new Map(shortlist.map((s) => [s.product, s]));
-  lines.push("## The grid (ranked by fundamentals, then independent recurrence)");
-  ranked.forEach((row, i) => {
-    const flags = [];
-    if (row.recalled) flags.push("RECALLED — disqualified");
-    // Derive the disqualified marker from the SHARED predicate on this item's counterevidence — the
-    // same "renderer recomputes the check itself" discipline renderOffers uses for
-    // offerConfidenceViolation — so the prose grid, the decision engine, and the comparison tableau
-    // stay in lockstep on what "disqualified" means (disqualify.mjs; design §6a/§13).
-    if (isDisqualified(shortByProduct.get(row.product)?.counterevidence)) flags.push("DISQUALIFIED — dealbreaker");
-    if (row.joinMissing) flags.push("identity join failed");
-    lines.push(
-      `${i + 1}. ${safeStr(row.product, "<unknown>")}${row.maker ? ` by ${safeStr(row.maker)}` : ""} — fundamentals ${safeStr(row.fundamentals_score)} · ` +
-      `independent clusters ${safeStr(row.recurrence_over_clusters)}${flags.length ? ` · ${flags.join(" · ")}` : ""}`,
-    );
-    for (const ev of candByProduct.get(row.product)?.evidence ?? []) {
-      if (!isRecord(ev)) { lines.push(`   - ⚠ malformed evidence omitted`); continue; }
-      lines.push(`   - "${safeStr(ev.claim, "<no claim>")}" — ${conf(ev.claim_confidence)}`);
-    }
-    for (const ce of shortByProduct.get(row.product)?.counterevidence ?? []) {
-      if (!isRecord(ce)) { lines.push(`   - ⚠ malformed counterevidence omitted`); continue; }
-      lines.push(`   - counterevidence (${safeStr(ce.kind, "unspecified")}): ${safeStr(ce.detail, "unspecified")}${ce.source ? ` [${safeStr(ce.source)}]` : ""}`);
-    }
-  });
-  if (dropped) lines.push(`⚠ ${dropped} malformed candidate record(s) omitted`);
-  lines.push("");
+/** The search record. A field that nobody filled in is not the same as an empty list. */
+function searchPart(rec) {
+  const typed = isRecord(rec?.search_universe) ? rec.search_universe : {};
+  const list = (value) => (Array.isArray(value) ? value.map((one) => md(one)).join(", ") || "none" : "not recorded");
+  return [
+    "## Search universe",
+    "Queries run: " + list(typed.queries_run),
+    "Sources hit: " + list(typed.sources_hit),
+    "Failed/blocked: " + list(typed.sources_failed_or_blocked),
+    "Tiers unavailable: " + list(typed.tiers_unavailable),
+    "Budgets hit: " + list(typed.budgets_hit),
+    "Fetches used: " + (Number.isFinite(typed.fetches_used) ? typed.fetches_used : "not recorded"),
+    "Angles swept: " + list(typed.angles_swept),
+  ].join("\n");
 }
 
-function renderOffers(rec, lines, recommendFamily) {
-  const offers = Array.isArray(rec.offers) ? rec.offers : [];
-  // Never surface a "where to buy" buy signal under a non-recommend outcome. If offers were nonetheless
-  // present on such an object, say so (observable) rather than directing a purchase.
-  if (!recommendFamily) {
-    if (offers.length)
-      lines.push("## Offers", `${offers.length} offer(s) seen during search withheld — outcome is ${rec.outcome ?? "unknown"}, no recommendation made.`, "");
-    return;
-  }
-  if (!offers.length) {
-    // A recommend-family outcome with no sourced offers is a visible gap, not a silent omission —
-    // including a tie (no single pick), where the absence of sourcing is itself load-bearing.
-    lines.push("## Offers (where to buy)", "No offers sourced — see Search universe below.", "");
-    return;
-  }
-  lines.push("## Offers (where to buy)");
-  for (const o of offers) {
-    if (!isRecord(o)) { lines.push("- ⚠ malformed offer omitted"); continue; } // never deref a bad element
-    const violation = offerConfidenceViolation(o); // renderer runs the SAME check the gate uses.
-    const priceStr = Number.isFinite(o.price) ? `${o.price}${o.currency ? ` ${safeStr(o.currency, "")}` : ""}` : "price unavailable";
-    const parts = [
-      `${safeStr(o.merchant, "<unknown merchant>")} — ${priceStr}`,
-      `provenance: ${safeStr(o.provenance_tier, "unknown")}`,
-      // An uncalibrated offer never shows a trusted band — it shows WHY it can't be trusted.
-      violation ? `⚠ uncalibrated (${violation})` : `confidence: ${conf(o.offer_confidence)}`,
-    ];
-    if (o.timestamp) parts.push(`as of ${safeStr(o.timestamp)}`);
-    if (o.region) parts.push(`region: ${safeStr(o.region)}`);
-    if (o.returns) parts.push(`returns: ${safeStr(o.returns)}`);
-    if (o.warranty) parts.push(`warranty: ${safeStr(o.warranty)}`);
-    // User-observability defense: warn on any scraped tier even if the data flag is (wrongly) unset.
-    if (o.verify_at_checkout === true || isScrapedTier(o.provenance_tier)) parts.push("⚠ verify at checkout");
-    lines.push(`- ${parts.join(" · ")}`);
-  }
-  lines.push("");
+/** Where the reasons are that a report does not show. */
+function placeOfReasons({ id, name, store, saved }) {
+  const place = saved ? "the saved record: " + fileInStore(store, `runs/${id}.json`)
+    : name ? "the draft: " + fileInStore(store, `runs/drafts/${name}/record.json`) : "the record";
+  return mdText("The agent's reasons are in " + place + ".");
 }
+
+function endLine({ id, store, saved }, count) {
+  return saved ? `End of report. Run ${id}, ${count} lines. Saved in ${fileInStore(store, `runs/${id}.md`)}.` : `End of report. ${count} lines. Not saved.`;
+}
+
+// --- Parts of a report whose record could be tested ------------------------------------------------------------------------------
+
+/** The paragraphs of a long text. */
+const paragraphsOf = (text) => (text === undefined || text === null ? [] : safeStr(text).replace(/\r\n?/g, "\n").split(/\n(?:[^\S\n]*\n)+/).map(mdText).filter(Boolean));
+
+const cardOf = (rec, entries) => entries.map((i) => rec.shortlist[i].fundamentals_card).find(isRecord) ?? null;
+
+/** What the card says for a product. An entry with no answer and one with no finding are no reason. */
+function whyItWins(product, sign) {
+  const entries = product.feature_entries.filter((one) => !(one.unknown_reason !== null && one.level === null) && mdText(one.finding));
+  return entries.length ? [sign + " Why it wins", bullets(entries.map((one) => "**" + md(one.feature, "—") + "** — " + mdText(one.finding)))] : [];
+}
+
+/** The pick with its reasons, or where the reasons are. It is left out if nobody wrote one. */
+function pickPart(rec, { view, policy, withheld }, { heading }, ctx) {
+  const finalists = view.finalists.map((key) => view.products.find((product) => product.key === key));
+  const cards = finalists.map((product) => cardOf(rec, product.shortlist));
+  const reasons = paragraphsOf(rec.rationale);
+  const { summary, value_per_dollar: perDollar } = isRecord(rec.value_assessment) ? rec.value_assessment : {};
+  if (!reasons.length && !summary && !cards.some(Boolean)) return "";
+  if (withheld) return "## Reasons\n\n" + placeOfReasons(ctx);
+  const isOne = finalists.length === 1;
+  return [
+    "## " + (policy === "tie" ? "Tied products" : mdText(heading).replace(": ", " — ")),
+    ...finalists.flatMap((product, i) => [
+      isOne ? "" : "### " + mdText(product.full), md(cards[i]?.summary, ""), ...whyItWins(product, isOne ? "###" : "####"),
+    ]),
+    ...(summary ? ["### Value", md(summary) + (perDollar ? " (value-per-dollar: " + md(perDollar) + ")" : "")] : []),
+    ...(reasons.length ? ["### Full reasoning", ...reasons] : []),
+  ].filter(Boolean).join("\n\n");
+}
+
+const removedPart = ({ removed }) => (removed.length ? "## Removed products\n" + bullets(removed.map((one) => mdText(one.cited + ": " + one.text))) : "");
+
+/** Does this reference fit no product of the run, and can it also not mean a removed one? */
+const isLoose = (one) => one.key === null && !one.can_mean.length;
+
+const FITS_NONE = "does not fit one product of this run";
+const KIND = { paid: "paid", maker: "maker or spec page" };
+
+function confidenceText({ counts, confidence: { shown, typed, reason } }) {
+  if (!counts) return "no value: " + reason;
+  if (shown === null) return "not stated";
+  return confidenceBand(shown) + " (" + shown.toFixed(2) + (reason === null ? "" : "; the agent stated " + typed.toFixed(2) + ", " + reason) + ")";
+}
+
+/** A claim, how sure it is, its page, the date of the page, and how it was read. */
+function claimLine(one, isHidden) {
+  const page = [isHidden ? "" : addressText(one.url), one.date, PAGE_WORDS[one.page], isHidden ? "" : KIND[one.kind]].filter(Boolean);
+  return (isHidden ? "The text is in the record." : md(one.claim, "⚠ no claim")) + " — " + mdText(confidenceText(one)) + ". Page: " + page.join(", ") + ".";
+}
+
+const againstLine = ({ kind, detail, source }) => "counterevidence (" + md(kind, "unspecified") + "): " + md(detail, "unspecified") + (source ? " — source: " + md(source) : "");
 
 /**
- * Render a Recommendation Object into a human report. Honest by construction: an INSUFFICIENT_EVIDENCE
- * object prints its reason_code and the grid of what was considered but NO fabricated pick; the real
- * search_universe (including failed/blocked sources and unavailable tiers) is always surfaced.
+ * The grid, best product first: each product of the shortlist and each finalist, or each candidate if there is no
+ * shortlist. A removed product is not here. An entry of the shortlist that fits no product of the run has its own row.
  */
-export function renderReport(rec) {
-  if (!rec || typeof rec !== "object")
-    return "# Discern recommendation\n\n⚠ No recommendation object to render.";
-  const lines = ["# Discern recommendation", ""];
+function gridPart(rec, { view, withheld }) {
+  const { finalists, products, references } = view;
+  const rowOf = (product) => {
+    const isFinalist = finalists.includes(product.key), isHidden = withheld && isFinalist;
+    const reason = cleanText(product.id_unresolved_reason).trim().replace(/\.$/, "");
+    const count = product.candidates.reduce((sum, i) => sum + malformed(rec.candidates[i].evidence), 0);
+    return {
+      name: product.full, fundamentals_score: product.score, recurrence_over_clusters: product.sources.shown,
+      lines: [
+        ...(product.id_unresolved && !isHidden ? ["Product number not confirmed" + (reason && ": " + mdText(reason)) + "."] : []),
+        isFinalist ? "" : md(cardOf(rec, product.shortlist)?.summary, ""),
+        ...product.evidence.map((one) => claimLine(one, isHidden)),
+        count ? "⚠ malformed evidence omitted (" + count + ")" : "",
+        ...(isHidden ? [] : (product.counterevidence ?? []).map(againstLine)),
+      ],
+    };
+  };
+  // Such an entry can be about the product that the heading names, so its texts are withheld too.
+  const looseRow = (one) => {
+    const { fundamentals_card: card, counterevidence } = rec.shortlist[one.index];
+    return {
+      name: one.full, fundamentals_score: Number.isFinite(card?.fundamentals_score) ? card.fundamentals_score : null, recurrence_over_clusters: 0,
+      lines: [FITS_NONE, ...(withheld ? [] : [md(card?.summary, ""), ...listOf(counterevidence).filter(isRecord).map(againstLine)])],
+    };
+  };
+  const inUse = products.filter((product) => !product.removed && (!references.shortlist.length || product.shortlist.length || finalists.includes(product.key)));
+  const byEntry = [...inUse].sort((a, b) => (a.shortlist[0] ?? Infinity) - (b.shortlist[0] ?? Infinity) || 0);
+  const rows = rankCandidates([...byEntry.map(rowOf), ...references.shortlist.filter(isLoose).map(looseRow)]);
+  const dropped = malformed(rec.candidates) + malformed(rec.shortlist);
+  if (!rows.length && !dropped) return "";
+  return [
+    "## The grid (ranked by fundamentals, then independent sources)",
+    ...rows.flatMap(({ name, fundamentals_score: score, recurrence_over_clusters: sources, lines }, i) => {
+      const sign = i + 1 + ". ";
+      return [
+        sign + mdText(name) + " — " + (score === null ? "not scored" : "fundamentals " + score.toFixed(2)) + " · independent sources: " + sources,
+        ...lines.filter(Boolean).map((line) => " ".repeat(sign.length) + "- " + line),
+      ];
+    }),
+    ...(dropped ? ["", "⚠ " + dropped + " malformed candidate " + plural(dropped, "record", "records") + " omitted"] : []),
+  ].join("\n");
+}
 
-  // Backstop: the targeted guards below handle every known malformed shape gracefully, but the renderer's
-  // contract is to NEVER throw to the (user-facing) caller. The whole body — header through the final
-  // join — is wrapped, so any residual throw degrades to the partial report built so far plus a note.
-  try {
-  const recommendFamily = rec.outcome === "RECOMMEND" || rec.outcome === "RECOMMEND_WITH_CAVEATS";
-  const head = [`**Outcome:** ${safeStr(rec.outcome, "(missing outcome)")}`];
-  if (rec.reason_code && rec.reason_code !== "NONE") head.push(`**Reason:** ${safeStr(rec.reason_code)}`);
-  head.push(`**Overall confidence:** ${conf(rec.confidence_overall)}`);
-  const price = bestPriceBit(rec, recommendFamily); // at-a-glance: the answer + its price in one line
-  if (price) head.push(price);
-  lines.push(head.join("  ·  "), "");
+function runnersUpPart(rec, { view }) {
+  const count = malformed(rec.runners_up);
+  const lines = [
+    ...view.references.runners_up.filter((one) => one.removed === null && (one.key === null ? isLoose(one) : !view.finalists.includes(one.key)))
+      .map((one) => mdText(one.full) + (one.key === null ? " — " + FITS_NONE : "")),
+    ...(count ? ["⚠ malformed runner-up omitted (" + count + ")"] : []),
+  ];
+  return lines.length ? "## Runners-up\n" + bullets(lines) : "";
+}
 
-  if (rec.framed_requirements?.need) {
-    lines.push("## Need", safeStr(rec.framed_requirements.need));
-    const b = renderBudget(rec.framed_requirements);
-    if (b) lines.push(b);
-    lines.push("");
+/** One offer. An offer that is not calibrated shows no band: it says why nobody can trust it. */
+function offerLine(offer, { key, named, full, url, page, text }) {
+  const violation = offerConfidenceViolation(offer), address = addressText(url);
+  return [
+    (key !== null || named ? mdText(full) + ": " : "") + md(offer.merchant, "unknown shop") + " — " + mdText(text ?? "price unavailable"),
+    address && "page: " + address + (page === "failed" ? ", " + PAGE_WORDS.failed : ""),
+    "provenance: " + md(offer.provenance_tier, "unknown"),
+    violation ? "⚠ uncalibrated (" + mdText(violation) + ")" : "confidence: " + confidenceBand(offer.offer_confidence) + " (" + offer.offer_confidence.toFixed(2) + ")",
+    dateOf(offer.timestamp) === null ? "" : "as of " + dateOf(offer.timestamp),
+    ...["region", "returns", "warranty"].map((name) => (offer[name] ? name + ": " + md(offer[name]) : "")),
+    // Also if the record does not say so.
+    offer.verify_at_checkout === true || isScrapedTier(offer.provenance_tier) ? "⚠ verify at checkout" : "",
+  ].filter(Boolean).join(" · ");
+}
+
+/** The offers in up to three lists. An offer that does not print is counted. */
+function offersPart(rec, { view, policy, withheld }) {
+  const count = listOf(rec.offers).length;
+  if (policy === "insufficient")
+    return count ? count + " " + plural(count, "offer was seen. It is", "offers were seen. They are") + " not shown, because there is no recommendation." : "";
+  if (!count) return "## Offers\nNo offers sourced — see Search universe below.";
+  const [own, others, unknown, removed] = [[], [], [], new Map()];
+  for (const one of view.references.offers) {
+    const meant = one.key === null ? one.can_mean.map((place) => view.removed[place]) : view.removed.filter((product) => product.key === one.key);
+    const gone = meant.find((product) => !view.finalists.includes(product.key));
+    if (gone) removed.set(gone, (removed.get(gone) ?? 0) + 1);
+    else (one.key === null ? unknown : view.finalists.includes(one.key) ? own : others).push(one);
   }
+  const list = (offers) => bullets(offers.map((one) => offerLine(rec.offers[one.index], one)));
+  const hidden = [...removed].map(([product, n]) => n + " " + plural(n, "offer", "offers") + " of " + quoted(product.shown));
+  const parts = [
+    withheld ? "" : list(own),
+    others.length ? "### Offers of other products\n" + (policy === "unmatched" ? "The pick fits none of these products.\n\n" : "") + list(others) : "",
+    !unknown.length ? ""
+      : withheld ? unknown.length + " " + plural(unknown.length, "offer fits no product. It is not shown, because it", "offers fit no product. They are not shown, because one of them") + " can be for the product above."
+        : "### Offers that fit no product\n" + list(unknown),
+    hidden.length ? mdText("Not shown, because the product was removed: " + hidden.join(", ") + ".") : "",
+    malformed(rec.offers) ? "⚠ malformed offer omitted (" + malformed(rec.offers) + ")" : "",
+  ].filter(Boolean);
+  return parts.length ? "## Offers\n" + parts.join("\n\n") : "";
+}
 
-  // A pick is presented ONLY for a RECOMMEND-family outcome with a well-formed pick (a real product) —
-  // never under INSUFFICIENT_EVIDENCE, and never a stray/garbled pick rendered as "## Pick — undefined".
-  if (recommendFamily && isRecord(rec.pick) && rec.pick.product) {
-    lines.push(`## Pick — ${safeStr(rec.pick.product)}${rec.pick.maker ? ` by ${safeStr(rec.pick.maker)}` : ""}`);
-    // Scannable-first (docs/render.md §3): lead with the pick's fundamentals-card summary, then the
-    // structured teardown as "Why it wins" bullets (dimension → finding — the data the method already
-    // produced but the report used to discard), then value, and ONLY then the full prose rationale,
-    // demoted under "Full reasoning" so the reader grasps the bullets before the paragraph.
-    const card = isRecord(shortlistFor(rec, rec.pick.product)?.fundamentals_card)
-      ? shortlistFor(rec, rec.pick.product).fundamentals_card : null;
-    if (card?.summary) lines.push(safeStr(card.summary), "");
-    const fundamentals = (Array.isArray(card?.fundamentals) ? card.fundamentals : []).filter(isRecord);
-    if (fundamentals.length) {
-      // `###` sub-headings (block-level) rather than `**bold**` (inline): they read as distinct
-      // sections AND don't merge into the following paragraph the way inline bold does.
-      lines.push("### Why it wins", "");
-      for (const f of fundamentals) lines.push(`- **${safeStr(f.dimension, "—")}** — ${safeStr(f.finding, "")}`);
-      lines.push("");
-    }
-    if (rec.value_assessment?.summary)
-      lines.push("### Value",
-        `${safeStr(rec.value_assessment.summary)}${rec.value_assessment.value_per_dollar ? ` (value-per-dollar: ${safeStr(rec.value_assessment.value_per_dollar)})` : ""}`, "");
-    if (rec.rationale) lines.push("### Full reasoning", "", safeStr(rec.rationale), "");
-  } else {
-    lines.push("## No single pick");
-    if (recommendFamily) {
-      lines.push("No single pick is presented — the top candidates are tied or none could be resolved; see the grid.");
-    } else {
-      const reason = rec.reason_code && rec.reason_code !== "NONE" ? safeStr(rec.reason_code) : "unspecified (reason_code missing)";
-      lines.push(`Outcome is ${safeStr(rec.outcome, "unknown")} — ${reason}. No pick is presented.`);
-    }
-    lines.push("");
-  }
+// --- The whole report --------------------------------------------------------------------------------------------------------------
 
-  renderGrid(rec, lines);
+/**
+ * The report of a record, or an error if it cannot be made. "ctx" is { version, id, name, store, saved, reason, session,
+ * delivered, returns, no_comparison, result }:
+ *   version        the version that saved the run. For a draft and a new save the one of this Discern
+ *   id, saved      the id of the run, and if it is saved. "reason" says why not
+ *   name, store    the name of the request, and the folder of the store
+ *   session        the checks file or the session, for the number of checks
+ *   delivered      what the buyer got at the save, for a saved run
+ *   returns        { seen, unreadable }: the helper returns
+ *   no_comparison  why a saved run has no comparison file, or null
+ *   result         the result of evaluate. Without it, the record is tested here
+ * Without "ctx" the record is a draft that is not saved. A record that could not be tested has only the parts that show no
+ * value of the view, no price and no shop.
+ */
+export function reportText(rec, ctx = {}) {
+  const all = { saved: false, reason: "this is a draft", ...ctx, version: versionOf(ctx.version ?? RUNNING) };
+  const result = ctx.result ?? evaluate(rec, { version: all.version });
+  const { view, policy, withheld } = result;
+  const text = linesOf(rec, result, all);
+  const report = [
+    ...openingParts(text),
+    needPart(rec, view),
+    view === null ? "Outcome: " + text.words + "." : "",
+    comparePart(result, text.no_comparison),
+    ...(view === null ? [] : [
+      pickPart(rec, result, text, all), removedPart(view), gridPart(rec, result), policy === "insufficient" ? "" : runnersUpPart(rec, result), offersPart(rec, result),
+    ]),
+    caveatsPart(rec, withheld ? withheldCaveat(rec, view) : (caveat) => caveat),
+    searchPart(rec),
+    view === null ? placeOfReasons(all) : "",
+  ].filter(Boolean).join("\n\n");
+  return report + "\n\n" + mdText(endLine(all, report.split("\n").length + 2));
+}
 
-  // Runners-up are recommendations too — only surface them when the outcome actually recommends.
-  if (recommendFamily && Array.isArray(rec.runners_up) && rec.runners_up.length) {
-    lines.push("## Runners-up");
-    for (const r of rec.runners_up) {
-      if (!isRecord(r)) { lines.push("- ⚠ malformed runner-up omitted"); continue; }
-      lines.push(`- ${safeStr(r.product, "<unknown>")}${r.maker ? ` by ${safeStr(r.maker)}` : ""}`);
-    }
-    lines.push("");
-  }
-
-  renderOffers(rec, lines, recommendFamily);
-
-  if (Array.isArray(rec.caveats) && rec.caveats.length) {
-    lines.push("## Caveats");
-    for (const c of rec.caveats) lines.push(`- ${safeStr(c)}`);
-    lines.push("");
-  }
-
-  const su = rec.search_universe ?? {};
-  lines.push("## Search universe");
-  lines.push(`Queries run: ${orNone(su.queries_run)}`);
-  lines.push(`Sources hit: ${orNone(su.sources_hit)}`);
-  lines.push(`Failed/blocked: ${orNone(su.sources_failed_or_blocked)}`);
-  lines.push(`Tiers unavailable: ${orNone(su.tiers_unavailable)}`);
-  lines.push(`Budgets hit: ${orNone(su.budgets_hit)}`);
-  lines.push(`Fetches used: ${typeof su.fetches_used === "number" ? su.fetches_used : "n/a"}`);
-  lines.push(`Angles swept: ${orNone(su.angles_swept)}`);
-  return lines.join("\n");
-  } catch {
-    return lines.join("\n") + "\n\n⚠ Part of this report could not be rendered (malformed data).";
-  }
+/** The report of a record. It never throws: if the report cannot be made, it is the one of a record that could not be tested. */
+export function renderReport(rec, ctx) {
+  try { return reportText(rec, ctx); } catch { /* the record has a form that nobody expected */ }
+  const untested = { ...ctx, result: resultNotTested(ctx?.result?.recalls) };
+  try { return reportText(rec, untested); } catch { return reportText({}, untested); }
 }

@@ -1,0 +1,951 @@
+a removed product
+
+===== 120 columns, page 1
+Quiet headphones for long train rides
+Check: no broken rule.
+
+Pick: Alder Quiet 5 by Alder
+Recommended with caveats
+Confidence: 0.70
+Price of the pick: 198 USD at Shop B (verify at checkout).
+
+Alder Quiet 5 (pick) against Birch Hush
+  Better:      noise cancelling, iPhone controls
+  Maybe worse: battery life (the pick has only a search result)
+  Cannot say:  comfort, folds small
+
+We know 15 of 20 answers. 1 of them rests on a search result only.
+Rivals 1 to 2 of 3
+
+Noise cancelling (must). Enough: 20 dB or more against steady engine noise
+  Alder Quiet 5 (pick)        ████████████│████████  5 great [2+]
+  Birch Hush (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+  Cedar Calm Pro (runner-up)  ████████░░░░│░░░░░░░░  2 weak [1]
+Battery life. Enough: 20 hours or more between charges
+  Alder Quiet 5 (pick)        ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [search]
+  Birch Hush (runner-up)      ████████████│████░░░░  4 good [1]
+  Cedar Calm Pro (runner-up)  ············│········  ? not found
+Comfort. Enough: 3 hours without pressure
+  Alder Quiet 5 (pick)        ████████████│████░░░░  4 good [1]
+  Birch Hush (runner-up)      ············│········  ? sources differ
+  Cedar Calm Pro (runner-up)  ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+Folds small. Enough: 1 coat pocket holds it
+  Alder Quiet 5 (pick)        ············│········  ? not looked up
+  Birch Hush (runner-up)      ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Cedar Calm Pro (runner-up)  ░░░░░░░░░░░░│░░░░░░░░  0 none [1]
+iPhone controls (added). Enough: 3 buttons that work with an iPhone
+  Alder Quiet 5 (pick)        ████████████│░░░░░░░░  3 meets [2+]
+  Birch Hush (runner-up)      ████████░░░░│░░░░░░░░  2 weak [1]
+  Cedar Calm Pro (runner-up)  ············│········  ? no source
+
+Hard limits and price seen
+  Alder Quiet 5 (pick)        2 of 2 met   198 USD
+  Birch Hush (runner-up)      2 of 2 met   159 USD
+  Cedar Calm Pro (runner-up)  1 not known  not found
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source. [paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened. [search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Elm One
+    Removed for a recall. Page: https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products),
+    www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Removed for a recall: "Elm One" by Elm. Page: https://www.cpsc.gov/Recalls/2026/Elm-One-sample. Compare the model.
+  - Sources: 3 counted as independent (site-a.example, site-b.example, site-c.example), 2 opened. The agent stated 4.
+    Also 1 paid. Discern did not check who owns them.
+  - Newest page about the pick: 2026-08-02.
+  - Helper returns: 3 read, 1 could not be read. Discern did not compare them with this report.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T101500Z-quiet-headphones.html
+
+All products
+5 considered · 4 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+                                      Fundamentals  Consensus  Evidence   Clean    
+pick       Alder Quiet 5 · Alder      0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+runner-up  Birch Hush · Birch         0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+runner-up  Cedar Calm Pro · Cedar     0.72 ███░     2    ███░  0.72 ███░  0.90 ████
+           Dogwood Still 2 · Dogwood  0.65 ███░     3    ████  0.63 ███░  0.90 ████
+✗ removed  Elm One [recall]           —             0          0.54 ██░░  —        
+    ↳ Removed for a recall. Page: https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+===== 100 columns, page 1
+Quiet headphones for long train rides
+Check: no broken rule.
+
+Pick: Alder Quiet 5 by Alder
+Recommended with caveats
+Confidence: 0.70
+Price of the pick: 198 USD at Shop B (verify at checkout).
+
+Alder Quiet 5 (pick) against Birch Hush
+  Better:      noise cancelling, iPhone controls
+  Maybe worse: battery life (the pick has only a search result)
+  Cannot say:  comfort, folds small
+
+We know 15 of 20 answers. 1 of them rests on a search result only.
+Rivals 1 to 2 of 3
+
+Noise cancelling (must). Enough: 20 dB or more against steady engine noise
+  Alder Quiet 5 (pick)        ████████████│████████  5 great [2+]
+  Birch Hush (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+  Cedar Calm Pro (runner-up)  ████████░░░░│░░░░░░░░  2 weak [1]
+Battery life. Enough: 20 hours or more between charges
+  Alder Quiet 5 (pick)        ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [search]
+  Birch Hush (runner-up)      ████████████│████░░░░  4 good [1]
+  Cedar Calm Pro (runner-up)  ············│········  ? not found
+Comfort. Enough: 3 hours without pressure
+  Alder Quiet 5 (pick)        ████████████│████░░░░  4 good [1]
+  Birch Hush (runner-up)      ············│········  ? sources differ
+  Cedar Calm Pro (runner-up)  ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+Folds small. Enough: 1 coat pocket holds it
+  Alder Quiet 5 (pick)        ············│········  ? not looked up
+  Birch Hush (runner-up)      ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Cedar Calm Pro (runner-up)  ░░░░░░░░░░░░│░░░░░░░░  0 none [1]
+iPhone controls (added). Enough: 3 buttons that work with an iPhone
+  Alder Quiet 5 (pick)        ████████████│░░░░░░░░  3 meets [2+]
+  Birch Hush (runner-up)      ████████░░░░│░░░░░░░░  2 weak [1]
+  Cedar Calm Pro (runner-up)  ············│········  ? no source
+
+Hard limits and price seen
+  Alder Quiet 5 (pick)        2 of 2 met   198 USD
+  Birch Hush (runner-up)      2 of 2 met   159 USD
+  Cedar Calm Pro (runner-up)  1 not known  not found
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened. [search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Elm One
+    Removed for a recall. Page: https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls
+    (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars,
+    tires, child seats).
+  - Removed for a recall: "Elm One" by Elm. Page: https://www.cpsc.gov/Recalls/2026/Elm-One-sample.
+    Compare the model.
+  - Sources: 3 counted as independent (site-a.example, site-b.example, site-c.example), 2 opened.
+    The agent stated 4. Also 1 paid. Discern did not check who owns them.
+  - Newest page about the pick: 2026-08-02.
+  - Helper returns: 3 read, 1 could not be read. Discern did not compare them with this report.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T101500Z-quiet-headphones.html
+
+All products
+5 considered · 4 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+                                      Fundamentals  Consensus  Evidence   Clean    
+pick       Alder Quiet 5 · Alder      0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+runner-up  Birch Hush · Birch         0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+runner-up  Cedar Calm Pro · Cedar     0.72 ███░     2    ███░  0.72 ███░  0.90 ████
+           Dogwood Still 2 · Dogwood  0.65 ███░     3    ████  0.63 ███░  0.90 ████
+✗ removed  Elm One [recall]           —             0          0.54 ██░░  —        
+    ↳ Removed for a recall. Page: https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+===== 80 columns, page 1
+Quiet headphones for long train rides
+Check: no broken rule.
+
+Pick: Alder Quiet 5 by Alder
+Recommended with caveats
+Confidence: 0.70
+Price of the pick: 198 USD at Shop B (verify at checkout).
+
+Alder Quiet 5 (pick) against Birch Hush
+  Better:      noise cancelling, iPhone controls
+  Maybe worse: battery life (the pick has only a search result)
+  Cannot say:  comfort, folds small
+
+We know 15 of 20 answers. 1 of them rests on a search result only.
+Rivals 1 to 2 of 3
+
+Noise cancelling (must). Enough: 20 dB or more against steady engine noise
+  Alder Quiet 5 (pick)        ████████████│████████  5 great [2+]
+  Birch Hush (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+  Cedar Calm Pro (runner-up)  ████████░░░░│░░░░░░░░  2 weak [1]
+Battery life. Enough: 20 hours or more between charges
+  Alder Quiet 5 (pick)        ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [search]
+  Birch Hush (runner-up)      ████████████│████░░░░  4 good [1]
+  Cedar Calm Pro (runner-up)  ············│········  ? not found
+Comfort. Enough: 3 hours without pressure
+  Alder Quiet 5 (pick)        ████████████│████░░░░  4 good [1]
+  Birch Hush (runner-up)      ············│········  ? sources differ
+  Cedar Calm Pro (runner-up)  ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+Folds small. Enough: 1 coat pocket holds it
+  Alder Quiet 5 (pick)        ············│········  ? not looked up
+  Birch Hush (runner-up)      ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Cedar Calm Pro (runner-up)  ░░░░░░░░░░░░│░░░░░░░░  0 none [1]
+iPhone controls (added). Enough: 3 buttons that work with an iPhone
+  Alder Quiet 5 (pick)        ████████████│░░░░░░░░  3 meets [2+]
+  Birch Hush (runner-up)      ████████░░░░│░░░░░░░░  2 weak [1]
+  Cedar Calm Pro (runner-up)  ············│········  ? no source
+
+Hard limits and price seen
+  Alder Quiet 5 (pick)        2 of 2 met   198 USD
+  Birch Hush (runner-up)      2 of 2 met   159 USD
+  Cedar Calm Pro (runner-up)  1 not known  not found
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Elm One
+    Removed for a recall. Page: https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Removed for a recall: "Elm One" by Elm. Page:
+    https://www.cpsc.gov/Recalls/2026/Elm-One-sample. Compare the model.
+  - Sources: 3 counted as independent (site-a.example, site-b.example,
+    site-c.example), 2 opened. The agent stated 4. Also 1 paid. Discern did not
+    check who owns them.
+  - Newest page about the pick: 2026-08-02.
+  - Helper returns: 3 read, 1 could not be read. Discern did not compare them
+    with this report.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T101500Z-quiet-headphones.html
+
+All products
+5 considered · 4 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Alder Quiet 5 · Alder (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Birch Hush · Birch (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Cedar Calm Pro · Cedar (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+Dogwood Still 2 · Dogwood
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Elm One [recall] (✗ removed)
+  Fund — · Cons 0 · Evid 0.54 · Clean —
+    ↳ Removed for a recall. Page:
+      https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+===== 80 columns, page 2
+Quiet headphones for long train rides
+Check: no broken rule.
+
+Pick: Alder Quiet 5 by Alder
+Recommended with caveats
+Confidence: 0.70
+Price of the pick: 198 USD at Shop B (verify at checkout).
+
+Alder Quiet 5 (pick) against Birch Hush
+  Better:      noise cancelling, iPhone controls
+  Maybe worse: battery life (the pick has only a search result)
+  Cannot say:  comfort, folds small
+
+We know 15 of 20 answers. 1 of them rests on a search result only.
+Rival 3 of 3
+
+Noise cancelling (must). Enough: 20 dB or more against steady engine noise
+  Alder Quiet 5 (pick)        ████████████│████████  5 great [2+]
+  Dogwood Still 2             ▒▒▒▒░░░░░░░░│░░░░░░░░  1 poor [paid]
+Battery life. Enough: 20 hours or more between charges
+  Alder Quiet 5 (pick)        ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [search]
+  Dogwood Still 2             ▒▒▒▒▒▒▒▒░░░░│░░░░░░░░  2 weak [maker]
+Comfort. Enough: 3 hours without pressure
+  Alder Quiet 5 (pick)        ████████████│████░░░░  4 good [1]
+  Dogwood Still 2             ████████████│████░░░░  4 good [1]
+Folds small. Enough: 1 coat pocket holds it
+  Alder Quiet 5 (pick)        ············│········  ? not looked up
+  Dogwood Still 2             ············│········  ? page blocked
+iPhone controls (added). Enough: 3 buttons that work with an iPhone
+  Alder Quiet 5 (pick)        ████████████│░░░░░░░░  3 meets [2+]
+  Dogwood Still 2             ████████████│████████  5 great [1]
+
+Hard limits and price seen
+  Alder Quiet 5 (pick)        2 of 2 met  198 USD
+  Dogwood Still 2             2 of 2 met  210 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Elm One
+    Removed for a recall. Page: https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Removed for a recall: "Elm One" by Elm. Page:
+    https://www.cpsc.gov/Recalls/2026/Elm-One-sample. Compare the model.
+  - Sources: 3 counted as independent (site-a.example, site-b.example,
+    site-c.example), 2 opened. The agent stated 4. Also 1 paid. Discern did not
+    check who owns them.
+  - Newest page about the pick: 2026-08-02.
+  - Helper returns: 3 read, 1 could not be read. Discern did not compare them
+    with this report.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T101500Z-quiet-headphones.html
+
+All products
+5 considered · 4 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Alder Quiet 5 · Alder (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Birch Hush · Birch (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Cedar Calm Pro · Cedar (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+Dogwood Still 2 · Dogwood
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Elm One [recall] (✗ removed)
+  Fund — · Cons 0 · Evid 0.54 · Clean —
+    ↳ Removed for a recall. Page:
+      https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+===== 75 columns, page 1
+Quiet headphones for long train rides
+Check: no broken rule.
+
+Pick: Alder Quiet 5 by Alder
+Recommended with caveats
+Confidence: 0.70
+Price of the pick: 198 USD at Shop B (verify at checkout).
+
+Alder Quiet 5 (pick) against Birch Hush
+  Better:      noise cancelling, iPhone controls
+  Maybe worse: battery life (the pick has only a search result)
+  Cannot say:  comfort, folds small
+
+We know 15 of 20 answers. 1 of them rests on a search result only.
+Rivals 1 to 2 of 3
+
+Noise cancelling (must). Enough: 20 dB or more against steady engine noise
+  Alder Quiet 5 (pick)        ████████████│████████  5 great [2+]
+  Birch Hush (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+  Cedar Calm Pro (runner-up)  ████████░░░░│░░░░░░░░  2 weak [1]
+Battery life. Enough: 20 hours or more between charges
+  Alder Quiet 5 (pick)        ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [search]
+  Birch Hush (runner-up)      ████████████│████░░░░  4 good [1]
+  Cedar Calm Pro (runner-up)  ············│········  ? not found
+Comfort. Enough: 3 hours without pressure
+  Alder Quiet 5 (pick)        ████████████│████░░░░  4 good [1]
+  Birch Hush (runner-up)      ············│········  ? sources differ
+  Cedar Calm Pro (runner-up)  ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+Folds small. Enough: 1 coat pocket holds it
+  Alder Quiet 5 (pick)        ············│········  ? not looked up
+  Birch Hush (runner-up)      ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Cedar Calm Pro (runner-up)  ░░░░░░░░░░░░│░░░░░░░░  0 none [1]
+iPhone controls (added). Enough: 3 buttons that work with an iPhone
+  Alder Quiet 5 (pick)        ████████████│░░░░░░░░  3 meets [2+]
+  Birch Hush (runner-up)      ████████░░░░│░░░░░░░░  2 weak [1]
+  Cedar Calm Pro (runner-up)  ············│········  ? no source
+
+Hard limits and price seen
+  Alder Quiet 5 (pick)        2 of 2 met   198 USD
+  Birch Hush (runner-up)      2 of 2 met   159 USD
+  Cedar Calm Pro (runner-up)  1 not known  not found
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Elm One
+    Removed for a recall. Page:
+    https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Removed for a recall: "Elm One" by Elm. Page:
+    https://www.cpsc.gov/Recalls/2026/Elm-One-sample. Compare the model.
+  - Sources: 3 counted as independent (site-a.example, site-b.example,
+    site-c.example), 2 opened. The agent stated 4. Also 1 paid. Discern did
+    not check who owns them.
+  - Newest page about the pick: 2026-08-02.
+  - Helper returns: 3 read, 1 could not be read. Discern did not compare
+    them with this report.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T101500Z-quiet-headphones.html
+
+All products
+5 considered · 4 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Alder Quiet 5 · Alder (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Birch Hush · Birch (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Cedar Calm Pro · Cedar (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+Dogwood Still 2 · Dogwood
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Elm One [recall] (✗ removed)
+  Fund — · Cons 0 · Evid 0.54 · Clean —
+    ↳ Removed for a recall. Page:
+      https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+===== 74 columns, page 1
+Quiet headphones for long train rides
+Check: no broken rule.
+
+Pick: Alder Quiet 5 by Alder
+Recommended with caveats
+Confidence: 0.70
+Price of the pick: 198 USD at Shop B (verify at checkout).
+
+Alder Quiet 5 (pick) against Birch Hush
+  Better:      noise cancelling, iPhone controls
+  Maybe worse: battery life (the pick has only a search result)
+  Cannot say:  comfort, folds small
+
+We know 15 of 20 answers. 1 of them rests on a search result only.
+Rivals 1 to 2 of 3
+
+Noise cancelling (must)
+Enough: 20 dB or more against steady engine noise
+ Alder Quiet 5 (pick)
+ ████████████│████████  5 great [2+]
+ Birch Hush (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ Cedar Calm Pro (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+Battery life
+Enough: 20 hours or more between charges
+ Alder Quiet 5 (pick)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [search]
+ Birch Hush (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Cedar Calm Pro (runner-up)
+ ············│········  ? not found
+Comfort
+Enough: 3 hours without pressure
+ Alder Quiet 5 (pick)
+ ████████████│████░░░░  4 good [1]
+ Birch Hush (runner-up)
+ ············│········  ? sources differ
+ Cedar Calm Pro (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+Folds small
+Enough: 1 coat pocket holds it
+ Alder Quiet 5 (pick)
+ ············│········  ? not looked up
+ Birch Hush (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Cedar Calm Pro (runner-up)
+ ░░░░░░░░░░░░│░░░░░░░░  0 none [1]
+iPhone controls (added)
+Enough: 3 buttons that work with an iPhone
+ Alder Quiet 5 (pick)
+ ████████████│░░░░░░░░  3 meets [2+]
+ Birch Hush (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ Cedar Calm Pro (runner-up)
+ ············│········  ? no source
+
+Hard limits and price seen
+ Alder Quiet 5 (pick)
+ 2 of 2 met  198 USD
+ Birch Hush (runner-up)
+ 2 of 2 met  159 USD
+ Cedar Calm Pro (runner-up)
+ 1 not known  not found
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result. ? Discern does not know.
+
+Removed products
+  ✗ Elm One
+    Removed for a recall. Page:
+    https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Removed for a recall: "Elm One" by Elm. Page:
+    https://www.cpsc.gov/Recalls/2026/Elm-One-sample. Compare the model.
+  - Sources: 3 counted as independent (site-a.example, site-b.example,
+    site-c.example), 2 opened. The agent stated 4. Also 1 paid. Discern
+    did not check who owns them.
+  - Newest page about the pick: 2026-08-02.
+  - Helper returns: 3 read, 1 could not be read. Discern did not compare
+    them with this report.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T101500Z-quiet-headphones.html
+
+All products
+5 considered · 4 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Alder Quiet 5 · Alder (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Birch Hush · Birch (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Cedar Calm Pro · Cedar (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+Dogwood Still 2 · Dogwood
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Elm One [recall] (✗ removed)
+  Fund — · Cons 0 · Evid 0.54 · Clean —
+    ↳ Removed for a recall. Page:
+      https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+===== 60 columns, page 1
+Quiet headphones for long train rides
+Check: no broken rule.
+
+Pick: Alder Quiet 5 by Alder
+Recommended with caveats
+Confidence: 0.70
+Price of the pick: 198 USD at Shop B (verify at checkout).
+
+Alder Quiet 5 (pick) against Birch Hush
+  Better:      noise cancelling, iPhone controls
+  Maybe worse: battery life (the pick has only a search
+               result)
+  Cannot say:  comfort, folds small
+
+We know 15 of 20 answers. 1 of them rests on a search result
+only.
+Rivals 1 to 2 of 3
+
+Noise cancelling (must)
+Enough: 20 dB or more against steady engine noise
+ Alder Quiet 5 (pick)
+ ████████████│████████  5 great [2+]
+ Birch Hush (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ Cedar Calm Pro (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+Battery life
+Enough: 20 hours or more between charges
+ Alder Quiet 5 (pick)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [search]
+ Birch Hush (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Cedar Calm Pro (runner-up)
+ ············│········  ? not found
+Comfort
+Enough: 3 hours without pressure
+ Alder Quiet 5 (pick)
+ ████████████│████░░░░  4 good [1]
+ Birch Hush (runner-up)
+ ············│········  ? sources differ
+ Cedar Calm Pro (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+Folds small
+Enough: 1 coat pocket holds it
+ Alder Quiet 5 (pick)
+ ············│········  ? not looked up
+ Birch Hush (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Cedar Calm Pro (runner-up)
+ ░░░░░░░░░░░░│░░░░░░░░  0 none [1]
+iPhone controls (added)
+Enough: 3 buttons that work with an iPhone
+ Alder Quiet 5 (pick)
+ ████████████│░░░░░░░░  3 meets [2+]
+ Birch Hush (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ Cedar Calm Pro (runner-up)
+ ············│········  ? no source
+
+Hard limits and price seen
+ Alder Quiet 5 (pick)
+ 2 of 2 met  198 USD
+ Birch Hush (runner-up)
+ 2 of 2 met  159 USD
+ Cedar Calm Pro (runner-up)
+ 1 not known  not found
+
+█ rests on independent pages that were opened
+▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened.
+[1] one such source.
+[paid] a paid page, no independent page opened.
+[maker] a page of the maker, no independent page opened.
+[search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Elm One
+    Removed for a recall. Page:
+    https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself
+    before you buy: www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food, medicine, medical
+    devices), www.nhtsa.gov/recalls (cars, tires, child
+    seats).
+  - Removed for a recall: "Elm One" by Elm. Page:
+    https://www.cpsc.gov/Recalls/2026/Elm-One-sample.
+    Compare the model.
+  - Sources: 3 counted as independent (site-a.example,
+    site-b.example, site-c.example), 2 opened. The agent
+    stated 4. Also 1 paid. Discern did not check who owns
+    them.
+  - Newest page about the pick: 2026-08-02.
+  - Helper returns: 3 read, 1 could not be read. Discern did
+    not compare them with this report.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T101500Z-quiet-headphones.html
+
+All products
+5 considered · 4 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Alder Quiet 5 · Alder (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Birch Hush · Birch (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Cedar Calm Pro · Cedar (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 · Clean 0.90
+Dogwood Still 2 · Dogwood
+  Fund 0.65 · Cons 3 · Evid 0.63 · Clean 0.90
+Elm One [recall] (✗ removed)
+  Fund — · Cons 0 · Evid 0.54 · Clean —
+    ↳ Removed for a recall. Page:
+      https://www.cpsc.gov/Recalls/2026/Elm-One-sample
+
+===== 40 columns, page 1
+Quiet headphones for long train rides
+Check: no broken rule.
+
+Pick: Alder Quiet 5 by Alder
+Recommended with caveats
+Confidence: 0.70
+Price of the pick: 198 USD at Shop B
+(verify at checkout).
+
+Alder Quiet 5 (pick) against Birch Hush
+  Better:      noise cancelling, iPhone
+               controls
+  Maybe worse: battery life (the pick
+               has only a search result)
+  Cannot say:  comfort, folds small
+
+We know 15 of 20 answers. 1 of them
+rests on a search result only.
+Rivals 1 to 2 of 3
+
+Noise cancelling (must)
+Enough: 20 dB or more against steady
+  engine noise
+ Alder Quiet 5 (pick)
+ ████████████│████████  5 great [2+]
+ Birch Hush (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+ Cedar Calm Pro (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+Battery life
+Enough: 20 hours or more between charges
+ Alder Quiet 5 (pick)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [search]
+ Birch Hush (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Cedar Calm Pro (runner-up)
+ ············│········  ? not found
+Comfort
+Enough: 3 hours without pressure
+ Alder Quiet 5 (pick)
+ ████████████│████░░░░  4 good [1]
+ Birch Hush (runner-up)
+ ············│········  ? sources differ
+ Cedar Calm Pro (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [paid]
+Folds small
+Enough: 1 coat pocket holds it
+ Alder Quiet 5 (pick)
+ ············│········  ? not looked up
+ Birch Hush (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Cedar Calm Pro (runner-up)
+ ░░░░░░░░░░░░│░░░░░░░░  0 none [1]
+iPhone controls (added)
+Enough: 3 buttons that work with an
+  iPhone
+ Alder Quiet 5 (pick)
+ ████████████│░░░░░░░░  3 meets [2+]
+ Birch Hush (runner-up)
+ ████████░░░░│░░░░░░░░  2 weak [1]
+ Cedar Calm Pro (runner-up)
+ ············│········  ? no source
+
+Hard limits and price seen
+ Alder Quiet 5 (pick)
+ 2 of 2 met  198 USD
+ Birch Hush (runner-up)
+ 2 of 2 met  159 USD
+ Cedar Calm Pro (runner-up)
+ 1 not known  not found
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources,
+  page opened.
+[1] one such source.
+[paid] a paid page, no independent page
+  opened.
+[maker] a page of the maker, no
+  independent page opened.
+[search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Elm One
+    Removed for a recall. Page:
+    https://www.cpsc.gov/Recalls/2026/El
+    m-One-sample
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Removed for a recall: "Elm One" by
+    Elm. Page:
+    https://www.cpsc.gov/Recalls/2026/El
+    m-One-sample. Compare the model.
+  - Sources: 3 counted as independent
+    (site-a.example, site-b.example,
+    site-c.example), 2 opened. The agent
+    stated 4. Also 1 paid. Discern did
+    not check who owns them.
+  - Newest page about the pick:
+    2026-08-02.
+  - Helper returns: 3 read, 1 could not
+    be read. Discern did not compare
+    them with this report.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none
+    recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T101500Z-quiet-headphones.html
+
+All products
+5 considered · 4 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Alder Quiet 5 · Alder (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Birch Hush · Birch (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+Cedar Calm Pro · Cedar (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 ·
+  Clean 0.90
+Dogwood Still 2 · Dogwood
+  Fund 0.65 · Cons 3 · Evid 0.63 ·
+  Clean 0.90
+Elm One [recall] (✗ removed)
+  Fund — · Cons 0 · Evid 0.54 · Clean —
+    ↳ Removed for a recall. Page:
+      https://www.cpsc.gov/Recalls/2026/
+      Elm-One-sample
+
+===== 40 columns, page 2
+Quiet headphones for long train rides
+Check: no broken rule.
+
+Pick: Alder Quiet 5 by Alder
+Recommended with caveats
+Confidence: 0.70
+Price of the pick: 198 USD at Shop B
+(verify at checkout).
+
+Alder Quiet 5 (pick) against Birch Hush
+  Better:      noise cancelling, iPhone
+               controls
+  Maybe worse: battery life (the pick
+               has only a search result)
+  Cannot say:  comfort, folds small
+
+We know 15 of 20 answers. 1 of them
+rests on a search result only.
+Rival 3 of 3
+
+Noise cancelling (must)
+Enough: 20 dB or more against steady
+  engine noise
+ Alder Quiet 5 (pick)
+ ████████████│████████  5 great [2+]
+ Dogwood Still 2
+ ▒▒▒▒░░░░░░░░│░░░░░░░░  1 poor [paid]
+Battery life
+Enough: 20 hours or more between charges
+ Alder Quiet 5 (pick)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [search]
+ Dogwood Still 2
+ ▒▒▒▒▒▒▒▒░░░░│░░░░░░░░  2 weak [maker]
+Comfort
+Enough: 3 hours without pressure
+ Alder Quiet 5 (pick)
+ ████████████│████░░░░  4 good [1]
+ Dogwood Still 2
+ ████████████│████░░░░  4 good [1]
+Folds small
+Enough: 1 coat pocket holds it
+ Alder Quiet 5 (pick)
+ ············│········  ? not looked up
+ Dogwood Still 2
+ ············│········  ? page blocked
+iPhone controls (added)
+Enough: 3 buttons that work with an
+  iPhone
+ Alder Quiet 5 (pick)
+ ████████████│░░░░░░░░  3 meets [2+]
+ Dogwood Still 2
+ ████████████│████████  5 great [1]
+
+Hard limits and price seen
+ Alder Quiet 5 (pick)
+ 2 of 2 met  198 USD
+ Dogwood Still 2
+ 2 of 2 met  210 USD
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources,
+  page opened.
+[1] one such source.
+[paid] a paid page, no independent page
+  opened.
+[maker] a page of the maker, no
+  independent page opened.
+[search] seen only in a search result.
+? Discern does not know.
+
+Removed products
+  ✗ Elm One
+    Removed for a recall. Page:
+    https://www.cpsc.gov/Recalls/2026/El
+    m-One-sample
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Removed for a recall: "Elm One" by
+    Elm. Page:
+    https://www.cpsc.gov/Recalls/2026/El
+    m-One-sample. Compare the model.
+  - Sources: 3 counted as independent
+    (site-a.example, site-b.example,
+    site-c.example), 2 opened. The agent
+    stated 4. Also 1 paid. Discern did
+    not check who owns them.
+  - Newest page about the pick:
+    2026-08-02.
+  - Helper returns: 3 read, 1 could not
+    be read. Discern did not compare
+    them with this report.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none
+    recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T101500Z-quiet-headphones.html
+
+All products
+5 considered · 4 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Alder Quiet 5 · Alder (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Birch Hush · Birch (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+Cedar Calm Pro · Cedar (runner-up)
+  Fund 0.72 · Cons 2 · Evid 0.72 ·
+  Clean 0.90
+Dogwood Still 2 · Dogwood
+  Fund 0.65 · Cons 3 · Evid 0.63 ·
+  Clean 0.90
+Elm One [recall] (✗ removed)
+  Fund — · Cons 0 · Evid 0.54 · Clean —
+    ↳ Removed for a recall. Page:
+      https://www.cpsc.gov/Recalls/2026/
+      Elm-One-sample

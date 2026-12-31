@@ -1,6 +1,9 @@
 package ui
 
-import "testing"
+import (
+	"math"
+	"testing"
+)
 
 // TestBrailleSet pins the dot-bit mapping: Set(0,0) is dot 1 (0x01), so the cell
 // renders as U+2801 "⠁". A canvas is otherwise all blank braille (U+2800).
@@ -74,7 +77,7 @@ func TestAxisVertex(t *testing.T) {
 // golden was captured from the reviewed implementation; a geometry regression
 // (angle table, Bresenham, canvas packing) changes this string.
 func TestRadarGridGolden(t *testing.T) {
-	s0 := radarSeries{Label: "pick", V: [4]float64{1, 1, 1, 1}}   // full diamond
+	s0 := radarSeries{Label: "pick", V: [4]float64{1, 1, 1, 1}}          // full diamond
 	s1 := radarSeries{Label: "rival", V: [4]float64{0.5, 0.5, 0.5, 0.5}} // half diamond
 	got := radarGrid(s0, s1, 8, 4)
 
@@ -95,5 +98,32 @@ func TestRadarGridGolden(t *testing.T) {
 		"⠀⠀⠀⠑⠔⠁⠀⠀"
 	if got != want {
 		t.Errorf("radar grid golden mismatch:\n got %q\nwant %q", got, want)
+	}
+}
+
+// A value that is not recorded has no corner, and no line goes to it. A line to the center would say that it is zero.
+// The drawing has exactly the lines between two neighbors that are both recorded.
+func TestRadarDrawsNoLineToAMissingValue(t *testing.T) {
+	const size, middle, radius = 24, 23.5, 22.5 // 48 by 48 dots
+	values := [4]float64{0.9, 0.6, 0.8, 0.7}
+	nothing := radarSeries{V: [4]float64{math.NaN(), math.NaN(), math.NaN(), math.NaN()}}
+	for missing := range 16 {
+		drawn, want := radarSeries{V: values}, newBrailleCanvas(size, size/2)
+		is := func(i int) bool { return missing>>(i%4)&1 == 0 }
+		for i := range 4 {
+			if !is(i) {
+				drawn.V[i] = math.NaN()
+				continue
+			}
+			x, y := axisVertex(middle, middle, radius, values[i], i)
+			want.Set(x, y)
+			if is(i + 1) {
+				toX, toY := axisVertex(middle, middle, radius, values[(i+1)%4], (i+1)%4)
+				want.line(x, y, toX, toY)
+			}
+		}
+		if got := radarGrid(drawn, nothing, size, size/2); got != want.String() {
+			t.Errorf("the values %v: got\n%s\nwant\n%s", drawn.V, got, want)
+		}
 	}
 }

@@ -1,0 +1,3 @@
+# LF on every system. A SHA-256 is worked out from the bytes of a file, so a checkout must not change them.
+* text=auto eol=lf
+*.woff2 binary

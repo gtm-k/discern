@@ -1,0 +1,571 @@
+a withheld pick
+
+===== 120 columns, page 1
+! Kettle for a small kitchen
+WARNING: "Hazel Boil 2" was removed for a recall.
+  - "Hazel Boil 2" was removed for a recall.
+  - "Hazel Boil 2" has no entry for the limit "switches off by itself".
+  - 1 offer names no product.
+
+Not recommended: Hazel Boil 2 by Hazel
+Price and shops are withheld.
+
+Iris Kettle One (runner-up) against Juniper Pour
+  Better:      heats fast
+  Cannot say:  quiet
+
+We know 5 of 6 answers.
+
+Heats fast (must). Enough: 3 minutes or less for 1 litre
+  Iris Kettle One (runner-up) ████████████│████░░░░  4 good [1]
+  Juniper Pour (runner-up)    ████████████│░░░░░░░░  3 meets [1]
+Quiet. Enough: 60 dB or less
+  Iris Kettle One (runner-up) ████████████│░░░░░░░░  3 meets [2+]
+  Juniper Pour (runner-up)    ············│········  ? not found
+Easy to clean. Enough: 1 opening that a hand fits into
+  Iris Kettle One (runner-up) ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Juniper Pour (runner-up)    ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+  Iris Kettle One (runner-up) 1 of 1 met  52 USD
+  Juniper Pour (runner-up)    1 of 1 met  39 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened. ? Discern does not know.
+
+Removed products
+  ✗ Hazel Boil 2
+    Removed for a recall. Page: https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products),
+    www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Not known about the pick: must-have "switches off by itself".
+  - Removed for a recall: "Hazel Boil 2" by Hazel. Page: https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample. Compare
+    the model.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 1 opened. Also 1 from the maker. Discern did not
+    check who owns them.
+  - Newest page about the pick: 2026-09-01.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T111500Z-kettle-for-a-small-kitchen.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+                                   Fundamentals  Consensus  Evidence   Clean    
+runner-up  Iris Kettle One · Iris  0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+runner-up  Juniper Pour · Juniper  0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+✗ removed  Hazel Boil 2 [recall]   —             2          0.72 ███░  —        
+    ↳ Removed for a recall. Page: https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample
+
+===== 100 columns, page 1
+! Kettle for a small kitchen
+WARNING: "Hazel Boil 2" was removed for a recall.
+  - "Hazel Boil 2" was removed for a recall.
+  - "Hazel Boil 2" has no entry for the limit "switches off by itself".
+  - 1 offer names no product.
+
+Not recommended: Hazel Boil 2 by Hazel
+Price and shops are withheld.
+
+Iris Kettle One (runner-up) against Juniper Pour
+  Better:      heats fast
+  Cannot say:  quiet
+
+We know 5 of 6 answers.
+
+Heats fast (must). Enough: 3 minutes or less for 1 litre
+  Iris Kettle One (runner-up) ████████████│████░░░░  4 good [1]
+  Juniper Pour (runner-up)    ████████████│░░░░░░░░  3 meets [1]
+Quiet. Enough: 60 dB or less
+  Iris Kettle One (runner-up) ████████████│░░░░░░░░  3 meets [2+]
+  Juniper Pour (runner-up)    ············│········  ? not found
+Easy to clean. Enough: 1 opening that a hand fits into
+  Iris Kettle One (runner-up) ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Juniper Pour (runner-up)    ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+  Iris Kettle One (runner-up) 1 of 1 met  52 USD
+  Juniper Pour (runner-up)    1 of 1 met  39 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened. ? Discern does not know.
+
+Removed products
+  ✗ Hazel Boil 2
+    Removed for a recall. Page: https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls
+    (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars,
+    tires, child seats).
+  - Not known about the pick: must-have "switches off by itself".
+  - Removed for a recall: "Hazel Boil 2" by Hazel. Page:
+    https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample. Compare the model.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 1 opened. Also 1 from the
+    maker. Discern did not check who owns them.
+  - Newest page about the pick: 2026-09-01.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T111500Z-kettle-for-a-small-kitchen.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+                                   Fundamentals  Consensus  Evidence   Clean    
+runner-up  Iris Kettle One · Iris  0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+runner-up  Juniper Pour · Juniper  0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+✗ removed  Hazel Boil 2 [recall]   —             2          0.72 ███░  —        
+    ↳ Removed for a recall. Page: https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample
+
+===== 80 columns, page 1
+! Kettle for a small kitchen
+WARNING: "Hazel Boil 2" was removed for a recall.
+  - "Hazel Boil 2" was removed for a recall.
+  - "Hazel Boil 2" has no entry for the limit "switches off by itself".
+  - 1 offer names no product.
+
+Not recommended: Hazel Boil 2 by Hazel
+Price and shops are withheld.
+
+Iris Kettle One (runner-up) against Juniper Pour
+  Better:      heats fast
+  Cannot say:  quiet
+
+We know 5 of 6 answers.
+
+Heats fast (must). Enough: 3 minutes or less for 1 litre
+  Iris Kettle One (runner-up) ████████████│████░░░░  4 good [1]
+  Juniper Pour (runner-up)    ████████████│░░░░░░░░  3 meets [1]
+Quiet. Enough: 60 dB or less
+  Iris Kettle One (runner-up) ████████████│░░░░░░░░  3 meets [2+]
+  Juniper Pour (runner-up)    ············│········  ? not found
+Easy to clean. Enough: 1 opening that a hand fits into
+  Iris Kettle One (runner-up) ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Juniper Pour (runner-up)    ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+  Iris Kettle One (runner-up) 1 of 1 met  52 USD
+  Juniper Pour (runner-up)    1 of 1 met  39 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened.
+? Discern does not know.
+
+Removed products
+  ✗ Hazel Boil 2
+    Removed for a recall. Page:
+    https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Not known about the pick: must-have "switches off by itself".
+  - Removed for a recall: "Hazel Boil 2" by Hazel. Page:
+    https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample. Compare the model.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 1
+    opened. Also 1 from the maker. Discern did not check who owns them.
+  - Newest page about the pick: 2026-09-01.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T111500Z-kettle-for-a-small-kitchen.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+                                   Fundamentals  Consensus  Evidence   Clean    
+runner-up  Iris Kettle One · Iris  0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+runner-up  Juniper Pour · Juniper  0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+✗ removed  Hazel Boil 2 [recall]   —             2          0.72 ███░  —        
+    ↳ Removed for a recall. Page:
+      https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample
+
+===== 75 columns, page 1
+! Kettle for a small kitchen
+WARNING: "Hazel Boil 2" was removed for a recall.
+  - "Hazel Boil 2" was removed for a recall.
+  - "Hazel Boil 2" has no entry for the limit "switches off by itself".
+  - 1 offer names no product.
+
+Not recommended: Hazel Boil 2 by Hazel
+Price and shops are withheld.
+
+Iris Kettle One (runner-up) against Juniper Pour
+  Better:      heats fast
+  Cannot say:  quiet
+
+We know 5 of 6 answers.
+
+Heats fast (must). Enough: 3 minutes or less for 1 litre
+  Iris Kettle One (runner-up) ████████████│████░░░░  4 good [1]
+  Juniper Pour (runner-up)    ████████████│░░░░░░░░  3 meets [1]
+Quiet. Enough: 60 dB or less
+  Iris Kettle One (runner-up) ████████████│░░░░░░░░  3 meets [2+]
+  Juniper Pour (runner-up)    ············│········  ? not found
+Easy to clean. Enough: 1 opening that a hand fits into
+  Iris Kettle One (runner-up) ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+  Juniper Pour (runner-up)    ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+  Iris Kettle One (runner-up) 1 of 1 met  52 USD
+  Juniper Pour (runner-up)    1 of 1 met  39 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened.
+? Discern does not know.
+
+Removed products
+  ✗ Hazel Boil 2
+    Removed for a recall. Page:
+    https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Not known about the pick: must-have "switches off by itself".
+  - Removed for a recall: "Hazel Boil 2" by Hazel. Page:
+    https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample. Compare the
+    model.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 1
+    opened. Also 1 from the maker. Discern did not check who owns them.
+  - Newest page about the pick: 2026-09-01.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T111500Z-kettle-for-a-small-kitchen.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Iris Kettle One · Iris (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Juniper Pour · Juniper (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Hazel Boil 2 [recall] (✗ removed)
+  Fund — · Cons 2 · Evid 0.72 · Clean —
+    ↳ Removed for a recall. Page:
+      https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample
+
+===== 74 columns, page 1
+! Kettle for a small kitchen
+WARNING: "Hazel Boil 2" was removed for a recall.
+  - "Hazel Boil 2" was removed for a recall.
+  - "Hazel Boil 2" has no entry for the limit "switches off by itself".
+  - 1 offer names no product.
+
+Not recommended: Hazel Boil 2 by Hazel
+Price and shops are withheld.
+
+Iris Kettle One (runner-up) against Juniper Pour
+  Better:      heats fast
+  Cannot say:  quiet
+
+We know 5 of 6 answers.
+
+Heats fast (must)
+Enough: 3 minutes or less for 1 litre
+ Iris Kettle One (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Juniper Pour (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+Quiet
+Enough: 60 dB or less
+ Iris Kettle One (runner-up)
+ ████████████│░░░░░░░░  3 meets [2+]
+ Juniper Pour (runner-up)
+ ············│········  ? not found
+Easy to clean
+Enough: 1 opening that a hand fits into
+ Iris Kettle One (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Juniper Pour (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+ Iris Kettle One (runner-up)
+ 1 of 1 met  52 USD
+ Juniper Pour (runner-up)
+ 1 of 1 met  39 USD
+
+█ rests on independent pages that were opened  ▒ rests on weaker evidence
+· Discern does not know  │ from here on it is enough
+[2+] two or more independent sources, page opened. [1] one such source.
+[maker] a page of the maker, no independent page opened.
+? Discern does not know.
+
+Removed products
+  ✗ Hazel Boil 2
+    Removed for a recall. Page:
+    https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Not known about the pick: must-have "switches off by itself".
+  - Removed for a recall: "Hazel Boil 2" by Hazel. Page:
+    https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample. Compare the
+    model.
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 1
+    opened. Also 1 from the maker. Discern did not check who owns them.
+  - Newest page about the pick: 2026-09-01.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T111500Z-kettle-for-a-small-kitchen.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Iris Kettle One · Iris (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Juniper Pour · Juniper (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Hazel Boil 2 [recall] (✗ removed)
+  Fund — · Cons 2 · Evid 0.72 · Clean —
+    ↳ Removed for a recall. Page:
+      https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample
+
+===== 60 columns, page 1
+! Kettle for a small kitchen
+WARNING: "Hazel Boil 2" was removed for a recall.
+  - "Hazel Boil 2" was removed for a recall.
+  - "Hazel Boil 2" has no entry for the limit "switches off
+    by itself".
+  - 1 offer names no product.
+
+Not recommended: Hazel Boil 2 by Hazel
+Price and shops are withheld.
+
+Iris Kettle One (runner-up) against Juniper Pour
+  Better:      heats fast
+  Cannot say:  quiet
+
+We know 5 of 6 answers.
+
+Heats fast (must)
+Enough: 3 minutes or less for 1 litre
+ Iris Kettle One (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Juniper Pour (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+Quiet
+Enough: 60 dB or less
+ Iris Kettle One (runner-up)
+ ████████████│░░░░░░░░  3 meets [2+]
+ Juniper Pour (runner-up)
+ ············│········  ? not found
+Easy to clean
+Enough: 1 opening that a hand fits into
+ Iris Kettle One (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Juniper Pour (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+ Iris Kettle One (runner-up)
+ 1 of 1 met  52 USD
+ Juniper Pour (runner-up)
+ 1 of 1 met  39 USD
+
+█ rests on independent pages that were opened
+▒ rests on weaker evidence  · Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources, page opened.
+[1] one such source.
+[maker] a page of the maker, no independent page opened.
+? Discern does not know.
+
+Removed products
+  ✗ Hazel Boil 2
+    Removed for a recall. Page:
+    https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample
+
+Facts
+  - Recall: Discern does not check this. Look yourself
+    before you buy: www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food, medicine, medical
+    devices), www.nhtsa.gov/recalls (cars, tires, child
+    seats).
+  - Not known about the pick: must-have "switches off by
+    itself".
+  - Removed for a recall: "Hazel Boil 2" by Hazel. Page:
+    https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample.
+    Compare the model.
+  - Sources: 2 counted as independent (site-a.example,
+    site-b.example), 1 opened. Also 1 from the maker.
+    Discern did not check who owns them.
+  - Newest page about the pick: 2026-09-01.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T111500Z-kettle-for-a-small-kitchen.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Iris Kettle One · Iris (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Juniper Pour · Juniper (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Hazel Boil 2 [recall] (✗ removed)
+  Fund — · Cons 2 · Evid 0.72 · Clean —
+    ↳ Removed for a recall. Page:
+      https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample
+
+===== 40 columns, page 1
+! Kettle for a small kitchen
+WARNING: "Hazel Boil 2" was removed for
+a recall.
+  - "Hazel Boil 2" was removed for a
+    recall.
+  - "Hazel Boil 2" has no entry for the
+    limit "switches off by itself".
+  - 1 offer names no product.
+
+Not recommended: Hazel Boil 2 by Hazel
+Price and shops are withheld.
+
+Iris Kettle One (runner-up) against
+  Juniper Pour
+  Better:      heats fast
+  Cannot say:  quiet
+
+We know 5 of 6 answers.
+
+Heats fast (must)
+Enough: 3 minutes or less for 1 litre
+ Iris Kettle One (runner-up)
+ ████████████│████░░░░  4 good [1]
+ Juniper Pour (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+Quiet
+Enough: 60 dB or less
+ Iris Kettle One (runner-up)
+ ████████████│░░░░░░░░  3 meets [2+]
+ Juniper Pour (runner-up)
+ ············│········  ? not found
+Easy to clean
+Enough: 1 opening that a hand fits into
+ Iris Kettle One (runner-up)
+ ▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░  3 meets [maker]
+ Juniper Pour (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+ Iris Kettle One (runner-up)
+ 1 of 1 met  52 USD
+ Juniper Pour (runner-up)
+ 1 of 1 met  39 USD
+
+█ rests on independent pages that were
+  opened
+▒ rests on weaker evidence
+· Discern does not know
+│ from here on it is enough
+[2+] two or more independent sources,
+  page opened.
+[1] one such source.
+[maker] a page of the maker, no
+  independent page opened.
+? Discern does not know.
+
+Removed products
+  ✗ Hazel Boil 2
+    Removed for a recall. Page:
+    https://www.cpsc.gov/Recalls/2026/Ha
+    zel-Boil-2-sample
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Not known about the pick: must-have
+    "switches off by itself".
+  - Removed for a recall: "Hazel Boil 2"
+    by Hazel. Page:
+    https://www.cpsc.gov/Recalls/2026/Ha
+    zel-Boil-2-sample. Compare the
+    model.
+  - Sources: 2 counted as independent
+    (site-a.example, site-b.example), 1
+    opened. Also 1 from the maker.
+    Discern did not check who owns them.
+  - Newest page about the pick:
+    2026-09-01.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none
+    recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T111500Z-kettle-for-a-small-kitc
+hen.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Iris Kettle One · Iris (runner-up)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Juniper Pour · Juniper (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+Hazel Boil 2 [recall] (✗ removed)
+  Fund — · Cons 2 · Evid 0.72 · Clean —
+    ↳ Removed for a recall. Page:
+      https://www.cpsc.gov/Recalls/2026/
+      Hazel-Boil-2-sample

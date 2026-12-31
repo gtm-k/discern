@@ -1,0 +1,97 @@
+{
+  "format": 1,
+  "id": "20261224T111500Z-kettle-for-a-small-kitchen",
+  "need": "Kettle for a small kitchen",
+  "state": "ok",
+  "files": {
+    "report": "ac345b43d8f47b3f5967fdc306784434a609c62608b0209ce2d10731849be95a",
+    "compare": "e9415aae62950beeb3c0b1952aa31d5d1e88de37d866aaf18d33084c6522cf7b"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "WARNING: \"Hazel Boil 2\" was removed for a recall.",
+    "broken": [
+      { "part": "removed.pick", "about": "pick", "text": "\"Hazel Boil 2\" was removed for a recall." },
+      { "part": "tested.limits", "about": "pick", "text": "\"Hazel Boil 2\" has no entry for the limit \"switches off by itself\"." },
+      { "part": "names.offer", "about": "record", "text": "1 offer names no product." }
+    ]
+  },
+  "outcome": { "code": "RECOMMEND", "words": "Not recommended" },
+  "policy": "removed",
+  "withheld": true,
+  "pick": null,
+  "confidence": 0.62,
+  "heading": "Not recommended: Hazel Boil 2 by Hazel",
+  "labels": [
+    { "key": "p1", "product": "Hazel Boil 2", "maker": "Hazel", "label": "" },
+    { "key": "p2", "product": "Iris Kettle One", "maker": "Iris", "label": "runner-up" },
+    { "key": "p3", "product": "Juniper Pour", "maker": "Juniper", "label": "runner-up" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).",
+    "Not known about the pick: must-have \"switches off by itself\".",
+    "Removed for a recall: \"Hazel Boil 2\" by Hazel. Page: https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample. Compare the model.",
+    "Sources: 2 counted as independent (site-a.example, site-b.example), 1 opened. Also 1 from the maker. Discern did not check who owns them.",
+    "Newest page about the pick: 2026-09-01.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Safety product: no.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": { "shown": 2, "opened": 1, "stated": 2, "paid": 0, "maker": 1 },
+  "price": null,
+  "table": {
+    "known": "We know 5 of 6 answers.",
+    "bar_key": "█ rests on independent pages that were opened  ▒ rests on weaker evidence  · Discern does not know  │ from here on it is enough",
+    "key": "[2+] two or more independent sources, page opened. [1] one such source. [maker] a page of the maker, no independent page opened. ? Discern does not know.",
+    "more": "",
+    "features": [
+      { "name": "Heats fast", "mark": "must", "enough": "3 minutes or less for 1 litre" },
+      { "name": "Quiet", "mark": "", "enough": "60 dB or less" },
+      { "name": "Easy to clean", "mark": "", "enough": "1 opening that a hand fits into" }
+    ],
+    "products": [
+      {
+        "key": "p2",
+        "product": "Iris Kettle One",
+        "maker": "Iris",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Heats fast", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Iris Kettle One, heats fast: 4 good [1]. \"1 litre in 2 minutes 20.\" site-a.example, 2026-09-01, opened." },
+          { "feature": "Quiet", "level": 3, "word": "meets", "tag": "2+", "text": "3 meets [2+]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Iris Kettle One, quiet: 3 meets [2+]. \"57 dB at one metre.\" site-a.example, 2026-09-01, opened. site-b.example, 2026-08-14, opened." },
+          { "feature": "Easy to clean", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Iris Kettle One, easy to clean: 3 meets [maker]. \"Wide opening.\" iris.example, 2026-02-20, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "52 USD"
+      },
+      {
+        "key": "p3",
+        "product": "Juniper Pour",
+        "maker": "Juniper",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Heats fast", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Juniper Pour, heats fast: 3 meets [1]. \"1 litre in 2 minutes 55.\" site-a.example, 2026-09-01, opened." },
+          { "feature": "Quiet", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "Juniper Pour, quiet: ? not found." },
+          { "feature": "Easy to clean", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Juniper Pour, easy to clean: 3 meets [1]. \"A hand fits in.\" site-b.example, 2026-08-14, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "39 USD"
+      }
+    ],
+    "against": [
+      {
+        "rival": "p3",
+        "lines": ["Iris Kettle One (runner-up) against Juniper Pour", "  Better:      heats fast", "  Cannot say:  quiet"]
+      }
+    ]
+  },
+  "removed": [
+    {
+      "product": "Hazel Boil 2",
+      "text": "Removed for a recall. Page: https://www.cpsc.gov/Recalls/2026/Hazel-Boil-2-sample",
+      "confirmed": null
+    }
+  ],
+  "note": ""
+}

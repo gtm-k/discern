@@ -94,6 +94,1153 @@
           "budgets_hit": []
         }
       }
+    },
+    {
+      "label": "FAIL two terms, one of them in no query, although the angle is declared",
+      "expect_violation": true,
+      "expect_match": "'ldac' not reflected",
+      "expect_count": 1,
+      "expect_terms": ["ldac","anc"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["LDAC codec support","effective ANC"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["best ANC headphones","ANC headphones test","reddit ANC picks"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a price in USD gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["price under $300 USD"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["best headphones","headphones test","reddit picks"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a price in EUR gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["under 300 EUR"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["best headphones","headphones test","reddit picks"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS amounts with a unit give no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["at least 65W","under 30 DB","20000 MAH"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["best headphones","headphones test","reddit picks"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS stressed words give no term, the acronym beside them does",
+      "expect_violation": false,
+      "expect_terms": ["pfas"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["must NOT contain PFAS"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["best pan","pan without PFAS","reddit pan picks"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a code with a digit is a term",
+      "expect_violation": true,
+      "expect_match": "'ipx7'",
+      "expect_count": 1,
+      "expect_terms": ["ipx7"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["IPX7 water resistance"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["best speaker","speaker test","reddit speaker picks"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a code with a digit and a point is found",
+      "expect_violation": false,
+      "expect_terms": ["hdmi2.1"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["HDMI2.1 port"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["best soundbar","soundbar HDMI2.1","reddit soundbar picks"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a word of another alphabet that no query holds",
+      "expect_violation": true,
+      "expect_match": "'übergröße'",
+      "expect_count": 1,
+      "expect_terms": ["übergröße"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["übergröße"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["sofa cover","sofa überzug test","sofa überzug forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a word of another alphabet that a query holds",
+      "expect_violation": false,
+      "expect_terms": ["übergröße"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["übergröße"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["sofa cover","sofa überzug übergröße","sofa überzug forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL one query for four declared angles",
+      "expect_violation": true,
+      "expect_match": "4 angles are declared and only 1 different query ran",
+      "expect_count": 1,
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": [] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community","catalog"],
+          "queries_run": ["best headphones"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL the same query twice counts once",
+      "expect_violation": true,
+      "expect_match": "only 2 different queries ran",
+      "expect_count": 1,
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": [] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["best headphones","Best  headphones ","reddit picks"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL the limit of one site does not excuse a missing angle",
+      "expect_violation": true,
+      "expect_match": "swept 1 distinct",
+      "expect_count": 1,
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": [] },
+        "search_universe": {
+          "angles_swept": ["roundup"],
+          "queries_run": ["best headphones"],
+          "budgets_hit": ["per_domain_fetches:lab-one.example"]
+        }
+      }
+    },
+    {
+      "label": "FAIL a refused budget setting does not excuse a missing angle",
+      "expect_violation": true,
+      "expect_match": "swept 1 distinct",
+      "expect_count": 1,
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": [] },
+        "search_universe": {
+          "angles_swept": ["roundup"],
+          "queries_run": ["best headphones"],
+          "budgets_hit": ["invalid_budget:max_fetches"]
+        }
+      }
+    },
+    {
+      "label": "PASS the limit of the run excuses a missing angle",
+      "expect_violation": false,
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": [] },
+        "search_universe": {
+          "angles_swept": ["roundup"],
+          "queries_run": ["best headphones"],
+          "budgets_hit": ["per_domain_fetches:lab-one.example","max_fetches"]
+        }
+      }
+    },
+    {
+      "label": "PASS a Japanese word joined to an acronym",
+      "expect_violation": false,
+      "expect_terms": ["ldac"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["LDAC support"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["ヘッドホン おすすめ","LDAC対応 ヘッドホン","ヘッドホン 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a Japanese word joined to the next word",
+      "expect_violation": false,
+      "expect_terms": ["防水"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["防水"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["イヤホン おすすめ","防水イヤホン","イヤホン 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a Korean word with an ending",
+      "expect_violation": false,
+      "expect_terms": ["방수"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["방수"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["이어폰 추천","방수가 되는 이어폰","이어폰 후기"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a Thai word between two words without a space",
+      "expect_violation": false,
+      "expect_terms": ["กันน้ำ"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["กันน้ำ"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["หูฟัง แนะนำ","หูฟังกันน้ำราคาถูก","หูฟัง รีวิว"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a Japanese word that ends with a long sound, before Latin letters",
+      "expect_violation": false,
+      "expect_terms": ["スピーカー"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["スピーカー"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["音響 おすすめ","スピーカーUSB","音響 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a Japanese word that no query holds",
+      "expect_violation": true,
+      "expect_match": "'防水'",
+      "expect_count": 1,
+      "expect_terms": ["防水"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["防水"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["イヤホン おすすめ","イヤホン 比較","イヤホン 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a Latin letter before the acronym blocks it, also with a Japanese word behind it",
+      "expect_violation": true,
+      "expect_match": "'anc'",
+      "expect_count": 1,
+      "expect_terms": ["anc"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["ANC"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["ヘッドホン おすすめ","balANC対応 ヘッドホン","ヘッドホン 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL one declared angle and no query",
+      "expect_violation": true,
+      "expect_match": "1 angle is declared and only 0 different queries ran",
+      "expect_count": 1,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": [] },
+        "search_universe": {
+          "angles_swept": ["roundup"],
+          "queries_run": [" "],
+          "budgets_hit": ["max_fetches"]
+        }
+      }
+    },
+    {
+      "label": "FAIL one angle of three",
+      "expect_violation": true,
+      "expect_match": "swept 1 distinct angle, need",
+      "expect_count": 1,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": [] },
+        "search_universe": {
+          "angles_swept": ["roundup"],
+          "queries_run": ["best headphones"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a word of one sign, in letters that are not Latin",
+      "expect_violation": true,
+      "expect_match": "'棉'",
+      "expect_count": 1,
+      "expect_terms": ["棉"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["棉"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["床单 推荐","床单 测评","床单 论坛"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a word of one sign that a query holds",
+      "expect_violation": false,
+      "expect_terms": ["棉"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["棉"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["床单 推荐","纯棉床单","床单 论坛"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS each currency code beside a number gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["under 300 BHD","KWD 90 at most","max 45000 RSD (delivered)","300bhd"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["sofa cover","sofa cover test","sofa cover forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a maker that shares its letters with a currency is a term",
+      "expect_violation": true,
+      "expect_match": "'amd'",
+      "expect_count": 1,
+      "expect_terms": ["amd"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["AMD processor"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["quiet laptop","laptop test","laptop forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS one Latin letter gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["x"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["sofa cover","sofa cover test","sofa cover forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS an acronym joined to a Japanese or a Chinese word gives the acronym only",
+      "expect_violation": false,
+      "expect_terms": ["ldac","ipx7","aac","hdmi2.1"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["LDAC対応","IPX7防水","支持AAC","HDMI2.1対応"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["ヘッドホン おすすめ","LDAC IPX7 ヘッドホン","AAC HDMI2.1 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a number joined to a unit in another script gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["20時間以上","300円以下","20시간","300BHD以下"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["ヘッドホン おすすめ","ヘッドホン 比較","ヘッドホン 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS words of joined scripts alone are not split",
+      "expect_violation": false,
+      "expect_terms": ["お手入れ簡単","防水ケース"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["お手入れ簡単","防水ケース"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["お手入れ簡単なソファ","防水ケース 比較","ソファ 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a mark behind the word belongs to a longer word",
+      "expect_violation": true,
+      "expect_match": "'जल'",
+      "expect_count": 1,
+      "expect_terms": ["जल"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["जल"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["लकड़ी जलाने वाला चूल्हा","चूल्हा तुलना","चूल्हा मंच"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a mark before the word belongs to a longer word",
+      "expect_violation": true,
+      "expect_match": "'नल'",
+      "expect_count": 1,
+      "expect_terms": ["नल"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["नल"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["पानीनल","नली की तुलना","नली मंच"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS the same word alone",
+      "expect_violation": false,
+      "expect_terms": ["जल"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["जल"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["जल शोधक","शोधक तुलना","शोधक मंच"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS an emoji beside the acronym does not block it",
+      "expect_violation": false,
+      "expect_terms": ["ldac"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["LDAC support"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["best headphones","❤️LDAC❤️ headphones","headphones forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS an acronym joined to a Japanese word, in a phrase",
+      "expect_violation": false,
+      "expect_terms": ["ldac"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["LDAC対応 イヤホン"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["イヤホン おすすめ","LDAC イヤホン","イヤホン 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a price or a weight written as one word gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["under USD300","200g","200 g","under US$300","A$90","usd300","at most 1.5kg"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["tent","tent test","tent forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a number of another word is not the price of a maker",
+      "expect_violation": false,
+      "expect_terms": ["ipx7","amd","ram"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["IPX7 AMD processor","AMD, 16 GB RAM","AMD 16 GB","AMD/16 cores"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["quiet laptop","AMD laptop IPX7","laptop RAM forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS each radio standard is a term",
+      "expect_violation": false,
+      "expect_terms": ["5g"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["5G support"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["phone","5G phone","phone forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a price joined to an acronym takes away only itself",
+      "expect_violation": false,
+      "expect_terms": ["anc","ldac","ipx7"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["ANC/LDAC$300","LDAC€300","IPX7$300","LDAC¥30000"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["best ANC headphones","LDAC headphones","IPX7 headphones forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL the acronym before a price is in no query",
+      "expect_violation": true,
+      "expect_match": "'ldac' not reflected",
+      "expect_count": 1,
+      "expect_terms": ["anc","ldac"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["ANC/LDAC$300"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["best ANC headphones","ANC headphones test","reddit ANC picks"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a price for each unit gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["under USD 300/GB","EUR 0.30 / kWh","USD 5/kg at most","USD 300, kg"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["disk","disk test","disk forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS the letters before a currency sign give no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["US$300","under HK$2,000","NT$9000","MX$500","USD$300","CN¥2000","CAD$ 300","US$300以下"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["tent","tent test","tent forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a word of two scripts without an acronym is one word",
+      "expect_violation": false,
+      "expect_terms": ["iphone対応","wi-fi対応","qi充電","tシャツ","bluetooth対応","qi충전","vネック"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["iPhone対応","Wi-Fi対応","Qi充電","Tシャツ","Bluetooth対応","Qi충전","Vネック"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["iPhone対応 Wi-Fi対応 ケース","Qi充電 Bluetooth対応 iPhone","メンズTシャツ Vネック Qi충전"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a word of two scripts that no query holds",
+      "expect_violation": true,
+      "expect_match": "'tシャツ'",
+      "expect_count": 1,
+      "expect_terms": ["tシャツ"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["Tシャツ"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["綿 シャツ","シャツ 比較","シャツ 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS an amount, a price or a stressed word joined to another script gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["20時間以上","約20時間","65W充電","充電65W","144fps以上","1.5ℓ以上","USD300以下","usd300以下","300bhd以下","USD-300以下","kg単位","NOT対応","iPhone対応 ケース"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["ヘッドホン おすすめ","ヘッドホン 比較","ヘッドホン 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS other common marks before a currency sign give no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["under CDN$300","under CAN$ 300","AUS$300","under NTD$9000","under GH₵300","under NIS₪300","STG£300","USA$300","BR$300","CO$ 300","BD$300","RS₹300","TL₺300","CDN$300以下"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["tent","tent test","tent forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a word for the price before a currency sign gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["MAX$300","UNDER$ 300","BELOW€300","RRP£300","MSRP$300","YEN¥3000"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["tent","tent test","tent forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS an acronym before a price stays a term, and so does the word MAX without one",
+      "expect_violation": false,
+      "expect_terms": ["oled","ssd","anc","max"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["OLED$1500","SSD€100","ANC, CDN$300","MAX cooling"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["best OLED TV","SSD test","ANC MAX forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a sign + between a number and its unit does not make a maker a currency",
+      "expect_violation": false,
+      "expect_terms": ["amd","ram"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["AMD 16+ GB RAM"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["quiet laptop","AMD laptop","laptop RAM forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a maker before a number of MHz with a sign + is in no query",
+      "expect_violation": true,
+      "expect_match": "'amd'",
+      "expect_count": 1,
+      "expect_terms": ["amd"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["AMD 6000+ MHz"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["quiet laptop","laptop test","laptop forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a maker before a number of Hz with a sign + is in no query",
+      "expect_violation": true,
+      "expect_match": "'amd'",
+      "expect_count": 1,
+      "expect_terms": ["amd"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["AMD 144+ Hz"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["quiet laptop","laptop test","laptop forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a maker before a number with a sign ~ behind it is in no query",
+      "expect_violation": true,
+      "expect_match": "'amd'",
+      "expect_count": 1,
+      "expect_terms": ["amd"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["AMD 16~ GB"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["quiet laptop","laptop test","laptop forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a unit behind a sign that begins something new or makes a rate is not the unit of the price",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["USD 300+/GB","USD 300／GB","USD 300⁄GB","USD 300, GB","USD 300、GB","USD 300; kg","USD 300: kg","USD 300. GB","USD 300 (kg)","USD 300 | kg","USD 300 & kg","USD 300 · kg"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["disk","disk test","disk forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a sign that belongs to no number leaves the price its currency code",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["USD 50・Mサイズ","USD 300・GB","USD 50･Mサイズ","USD 50‧M","under USD 300 + G-Sync","under USD 300 + min 2 years warranty","under USD 300 + V-neck","under EUR 500 + H-frame","under USD 50 \"M\" size","under USD 50 “M” size","under USD 50 'M' size","USD 50 ¦ M","USD 300 @ GB","USD 300 → GB","USD 300 - GB"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["monitor","monitor test","monitor forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a maker before a number with ±, a wide + or a dash before its unit is in no query",
+      "expect_violation": true,
+      "expect_match": "'cup'",
+      "expect_count": 8,
+      "expect_terms": ["amd","pen","top","mop","cup","bam","sos","gel"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["AMD 16+GB","PEN 3.5± GHz","TOP 144＋ Hz","MOP 16～ GB","CUP 16〜 GB","BAM 16-GB","SOS 16–GB","GEL 16 GB"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["quiet laptop","laptop test","laptop forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a number behind 第 names a generation or an edition, and the word stays whole",
+      "expect_violation": false,
+      "expect_terms": ["第3世代","第5世代","第10世代ipad","第2.1版","最新第３世代"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["第3世代","第5世代","第10世代iPad","第2.1版","最新第３世代"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["第3世代 第5世代 タブレット","第10世代iPad 第2.1版","最新第３世代 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a generation that no query holds",
+      "expect_violation": true,
+      "expect_match": "'第3世代'",
+      "expect_count": 1,
+      "expect_terms": ["第3世代"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["第3世代"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["タブレット おすすめ","タブレット 第5世代","タブレット 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS an amount in a word with 第 or with another word before the number gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["最大3台","約20時間","20時間以上","充電65W","USD-300以下","第3世代300円以下","第3世代65W","3第","価格次第300円以下"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["タブレット おすすめ","タブレット 比較","タブレット 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a word for a limit or a sum before a currency sign gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["OVER$300","UPTO$300","LIMIT$300","TOTAL$300","OVER€ 300"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["tent","tent test","tent forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a phrase without an acronym gives no term, in each language",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["light and quiet","leicht und leise","軽くて 静か","हल्का और शांत"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["bag","light bag test","bag forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL one word in four languages, and each query has only a longer word or a part of it",
+      "expect_violation": true,
+      "expect_match": "'waterproof' not reflected",
+      "expect_count": 4,
+      "expect_terms": ["waterproof","wasserdicht","防水","जलरोधी"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["waterproof","wasserdicht","防水","जलरोधी"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["water proof tent","wasserdichtes Zelt","जलरोधीपन 水 テント"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL acronyms of other alphabets, and each query has only a longer word",
+      "expect_violation": true,
+      "expect_match": "'tüv' not reflected",
+      "expect_count": 2,
+      "expect_terms": ["tüv","гост"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["TÜV geprüft","ГОСТ сертификат"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["helm test","TÜVplus helm","шлем ГОСТовый"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a Lao, a Khmer and a Myanmar word joined to an acronym",
+      "expect_violation": false,
+      "expect_terms": ["ldac","anc","ipx7"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["LDAC support","ANC support","IPX7 rating"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["ຫູຟັງLDAC","ANCកាស","နားကြပ်IPX7ရေစိုခံ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a Hindi word joined to the acronym makes a longer word",
+      "expect_violation": true,
+      "expect_match": "'ldac' not reflected",
+      "expect_count": 1,
+      "expect_terms": ["ldac"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["LDAC support"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["हेडफ़ोन","LDACवाला हेडफ़ोन","हेडफ़ोन मंच"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a Hindi word behind a hyphen does not block the acronym",
+      "expect_violation": false,
+      "expect_terms": ["ldac"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["LDAC support"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["हेडफ़ोन","LDAC-वाला हेडफ़ोन","हेडफ़ोन मंच"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a word that holds a number at any place is an amount and gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["max500g以下","max20時間","iPhone15対応","iPhone15","max500g","20-hour","2-in-1","4k","wi-fi6","20-Stunden-Akku","Akku-20h","iPhone15-Hülle","20घंटे","२०घंटे","अधिकतम20घंटे","최대20시간","제3세대","m²"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["bag","light bag test","bag forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL an acronym beside an amount, and an acronym that holds a number, stay terms",
+      "expect_violation": true,
+      "expect_match": "'ipx7' not reflected",
+      "expect_count": 5,
+      "expect_terms": ["ipx7","usb4","ps5","hdmi2.1","5g"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["IPX7防水20時間以上","USB4対応","PS5-Halterung","max3m HDMI2.1","5G फ़ोन"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["bag","light bag test","bag forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL each generation that no query holds",
+      "expect_violation": true,
+      "expect_match": "'第12世代' not reflected",
+      "expect_count": 3,
+      "expect_terms": ["第12世代","第12世代core","第3世代第2版"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["第12世代","第12世代Core","第3世代第2版"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["ノートPC","ノートPC 第3世代","ノートPC 口コミ"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a generation with one more number is an amount",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["第3世代500g","第3世代500g以下","最大500g第3世代","第3世代2台","第3-4世代","3世代","第3世代iPhone15"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["bag","light bag test","bag forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a maker before a number with each kind of dash or hyphen before its unit is in no query",
+      "expect_violation": true,
+      "expect_match": "'cup' not reflected",
+      "expect_count": 11,
+      "expect_terms": ["amd","pen","top","mop","cup","bam","sos","gel","mad","sar","pkr"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["AMD 16\u2010GB","PEN 16\u2011GB","TOP 16\u2012GB","MOP 16\u2015GB","CUP 16\u2212GB","BAM 16\u00adGB","SOS 16\ufe63GB","GEL 16\uff0dGB","MAD 16\u3030GB","SAR 16\u207bGB","PKR 1.5\u2011kg model"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["quiet laptop","laptop test","laptop forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a dash with a space at one of its sides begins something new",
+      "expect_violation": false,
+      "expect_terms": ["ram"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["USD 300 \u2011 GB","USD 300\u2011 GB","USD 300 \u2011GB","USD 300 \u2212 GB","under USD 300 \u2014 G-Sync","USD 300 \u301c GB","AMD 300 \u2010 GB RAM"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["laptop","laptop RAM","laptop forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a maker before a number with its own unit, in each language",
+      "expect_violation": true,
+      "expect_match": "'amd' not reflected",
+      "expect_count": 5,
+      "expect_terms": ["amd","pen","cup","top","mop"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["AMD 16 GB रैम","PEN 3,5 GHz Prozessor","CUP 16GBメモリ","TOP 1,5\u2011kg-Modell","MOP १६ GB"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["quiet laptop","laptop test","laptop forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "FAIL a maker and a number with a sign between them are two things",
+      "expect_violation": true,
+      "expect_match": "'amd' not reflected",
+      "expect_count": 4,
+      "expect_terms": ["amd","pen","cup","top"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["AMD · 16 cores","PEN、16コア","CUP，16核","TOP／16 cores"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["quiet laptop","laptop test","laptop forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS prices as people write them in each language give no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["unter 300,- EUR","höchstens CHF 300.-","Preis in EUR: 300","unter 2.000,50 EUR","ab 300+ EUR","300~ JPY","300 INR से कम","INR २००० तक","300 JPY以下","under USD 2,000","under \"300\" USD"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["bag","light bag test","bag forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a rate in each language gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["EUR 0,30/kWh höchstens","INR 300/GB से कम","USD 300/GB以下","CHF 3,50 / kg","USD 300+／kg"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["bag","light bag test","bag forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a number with a comma and its unit gives no term",
+      "expect_violation": false,
+      "expect_terms": [],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["mindestens 2,5G","höchstens 1,5KG","1,5KW以下"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["bag","light bag test","bag forum"],
+          "budgets_hit": []
+        }
+      }
+    },
+    {
+      "label": "PASS a limit from the profile and a dealbreaker give no term",
+      "expect_violation": false,
+      "expect_terms": ["anc"],
+      "input": {
+        "triage": { "depth": "standard" },
+        "framed_requirements": { "must_haves": ["ANC"], "dealbreakers": ["PFAS"], "profile_filters": ["LATEX"] },
+        "search_universe": {
+          "angles_swept": ["roundup","requirement","community"],
+          "queries_run": ["headphones","ANC headphones","headphones forum"],
+          "budgets_hit": []
+        }
+      }
     }
   ]
 }

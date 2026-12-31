@@ -1,0 +1,241 @@
+{
+  "format": 1,
+  "id": "20261230T100000Z-sample-data-quiet-headphones-for-the-tra",
+  "need": "Sample data: quiet headphones for the train",
+  "state": "ok",
+  "files": {
+    "report": "b122a2e0c3c08c6a2d2ce91f556f2c9c827a849b84fe31397aceda8fe5dfafe4",
+    "compare": "37b289a890024a4929f18adca6a8b131db9127808187118afccbc5aa5534691d"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "5a3b1e00",
+    "line": "Check: no broken rule.",
+    "broken": []
+  },
+  "outcome": {
+    "code": "RECOMMEND",
+    "words": "Recommended"
+  },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "Alder Quiet 5",
+  "confidence": 0.7,
+  "heading": "Pick: Alder Quiet 5 by Alder",
+  "labels": [
+    {
+      "key": "p1",
+      "product": "Alder Quiet 5",
+      "maker": "Alder",
+      "label": "pick"
+    },
+    {
+      "key": "p2",
+      "product": "Birch Hush",
+      "maker": "Birch",
+      "label": "runner-up"
+    },
+    {
+      "key": "p3",
+      "product": "Elm Drift",
+      "maker": "Elm",
+      "label": "runner-up"
+    },
+    {
+      "key": "p4",
+      "product": "Cedar Calm",
+      "maker": "Cedar",
+      "label": ""
+    }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).",
+    "Removed for a recall: \"Cedar Calm\" by Cedar. Page: https://recalls.example/notice-1. Compare the model.",
+    "Sources: 2 counted as independent (lab-one.example, forum-one.example), 2 opened. Discern did not check who owns them.",
+    "Newest page about the pick: 2026-08.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Safety product: no.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": {
+    "shown": 2,
+    "opened": 2,
+    "stated": 2,
+    "paid": 0,
+    "maker": 0
+  },
+  "price": "298 USD at ShopQ (verify at checkout)",
+  "table": {
+    "known": "We know 8 of 9 answers.",
+    "bar_key": "█ rests on independent pages that were opened  · Discern does not know  │ from here on it is enough",
+    "key": "[1] one independent source, page opened. ? Discern does not know.",
+    "more": "",
+    "features": [
+      {
+        "name": "Noise cancelling",
+        "mark": "must",
+        "enough": "blocks steady engine noise"
+      },
+      {
+        "name": "Battery life",
+        "mark": "",
+        "enough": "20 hours or more between charges"
+      },
+      {
+        "name": "Comfort",
+        "mark": "",
+        "enough": "no pressure after two hours"
+      }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "Alder Quiet 5",
+        "maker": "Alder",
+        "label": "pick",
+        "cells": [
+          {
+            "feature": "Noise cancelling",
+            "level": 5,
+            "word": "great",
+            "tag": "1",
+            "text": "5 great [1]",
+            "bar": 20,
+            "strength": "solid",
+            "glyphs": "████████████│████████",
+            "behind": "Alder Quiet 5, noise cancelling: 5 great [1]. \"Blocks steady engine noise.\" lab-one.example, 2026-08, opened."
+          },
+          {
+            "feature": "Battery life",
+            "level": 4,
+            "word": "good",
+            "tag": "1",
+            "text": "4 good [1]",
+            "bar": 16,
+            "strength": "solid",
+            "glyphs": "████████████│████░░░░",
+            "behind": "Alder Quiet 5, battery life: 4 good [1]. \"Ran for 31 hours.\" lab-one.example, 2026-08, opened."
+          },
+          {
+            "feature": "Comfort",
+            "level": 3,
+            "word": "meets",
+            "tag": "1",
+            "text": "3 meets [1]",
+            "bar": 12,
+            "strength": "solid",
+            "glyphs": "████████████│░░░░░░░░",
+            "behind": "Alder Quiet 5, comfort: 3 meets [1]. \"No pressure after two hours.\" forum-one.example, 2026-08, opened."
+          }
+        ],
+        "limits": "1 of 1 met",
+        "price": "298 USD"
+      },
+      {
+        "key": "p2",
+        "product": "Birch Hush",
+        "maker": "Birch",
+        "label": "runner-up",
+        "cells": [
+          {
+            "feature": "Noise cancelling",
+            "level": 4,
+            "word": "good",
+            "tag": "1",
+            "text": "4 good [1]",
+            "bar": 16,
+            "strength": "solid",
+            "glyphs": "████████████│████░░░░",
+            "behind": "Birch Hush, noise cancelling: 4 good [1]. \"Blocks most of the engine noise.\" lab-two.example, 2026-08, opened."
+          },
+          {
+            "feature": "Battery life",
+            "level": 3,
+            "word": "meets",
+            "tag": "1",
+            "text": "3 meets [1]",
+            "bar": 12,
+            "strength": "solid",
+            "glyphs": "████████████│░░░░░░░░",
+            "behind": "Birch Hush, battery life: 3 meets [1]. \"Ran for 24 hours.\" lab-two.example, 2026-08, opened."
+          },
+          {
+            "feature": "Comfort",
+            "level": 4,
+            "word": "good",
+            "tag": "1",
+            "text": "4 good [1]",
+            "bar": 16,
+            "strength": "solid",
+            "glyphs": "████████████│████░░░░",
+            "behind": "Birch Hush, comfort: 4 good [1]. \"Light, with no pressure after two hours.\" forum-two.example, 2026-08, opened."
+          }
+        ],
+        "limits": "1 of 1 met",
+        "price": "199 USD"
+      },
+      {
+        "key": "p3",
+        "product": "Elm Drift",
+        "maker": "Elm",
+        "label": "runner-up",
+        "cells": [
+          {
+            "feature": "Noise cancelling",
+            "level": 2,
+            "word": "weak",
+            "tag": "1",
+            "text": "2 weak [1]",
+            "bar": 8,
+            "strength": "solid",
+            "glyphs": "████████░░░░│░░░░░░░░",
+            "behind": "Elm Drift, noise cancelling: 2 weak [1]. \"Lets some engine noise through.\" lab-four.example, 2026-08, opened."
+          },
+          {
+            "feature": "Battery life",
+            "level": 5,
+            "word": "great",
+            "tag": "1",
+            "text": "5 great [1]",
+            "bar": 20,
+            "strength": "solid",
+            "glyphs": "████████████│████████",
+            "behind": "Elm Drift, battery life: 5 great [1]. \"Ran for 42 hours.\" lab-four.example, 2026-08, opened."
+          },
+          {
+            "feature": "Comfort",
+            "level": null,
+            "word": "not looked up",
+            "tag": "",
+            "text": "? not looked up",
+            "bar": null,
+            "strength": "none",
+            "glyphs": "············│········",
+            "behind": "Elm Drift, comfort: ? not looked up."
+          }
+        ],
+        "limits": "1 of 1 met",
+        "price": "149 USD"
+      }
+    ],
+    "against": [
+      {
+        "rival": "p2",
+        "lines": [
+          "Alder Quiet 5 (pick) against Birch Hush",
+          "  Better:      noise cancelling, battery life",
+          "  Worse:       comfort"
+        ]
+      }
+    ]
+  },
+  "removed": [
+    {
+      "product": "Cedar Calm",
+      "text": "Removed for a recall. Page: https://recalls.example/notice-1",
+      "confirmed": null
+    }
+  ],
+  "note": ""
+}

@@ -1,0 +1,460 @@
+{
+  "beneficiary": {
+    "type": "self"
+  },
+  "framed_requirements": {
+    "need": "Sample data: quiet headphones for the train",
+    "must_haves": [
+      "folds small"
+    ],
+    "budget": {
+      "max": 350,
+      "currency": "USD"
+    },
+    "country": "US",
+    "features": [
+      {
+        "name": "noise cancelling",
+        "from": "must_have",
+        "enough_means": "blocks steady engine noise"
+      },
+      {
+        "name": "battery life",
+        "from": "nice_to_have",
+        "enough_means": "20 hours or more between charges"
+      },
+      {
+        "name": "comfort",
+        "from": "nice_to_have",
+        "enough_means": "no pressure after two hours"
+      }
+    ]
+  },
+  "triage": {
+    "stakes": "medium",
+    "reversibility": "easy",
+    "commoditization": "differentiated",
+    "depth": "standard",
+    "safety_relevant": false
+  },
+  "candidates": [
+    {
+      "product": "Alder Quiet 5",
+      "maker": "Alder",
+      "durable_ids": {
+        "model_no": "AQ5"
+      },
+      "evidence": [
+        {
+          "claim": "It blocks steady engine noise and ran for 31 hours.",
+          "source_cluster_id": "lab-one",
+          "provenance": {
+            "url": "https://lab-one.example/alder-quiet-5",
+            "owner": "Lab One",
+            "date": "2026-08",
+            "access_tier": "fetch",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "features": [
+            "noise cancelling",
+            "battery life"
+          ],
+          "claim_confidence": 0.7
+        },
+        {
+          "claim": "Two users wear it for a full work day.",
+          "source_cluster_id": "forum-one",
+          "provenance": {
+            "url": "https://forum-one.example/alder-quiet-5",
+            "owner": "Forum One",
+            "date": "2026-08",
+            "access_tier": "fetch",
+            "source_class": "community_forum"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "features": [
+            "comfort"
+          ],
+          "claim_confidence": 0.7
+        }
+      ],
+      "recurrence_over_clusters": 2,
+      "filter_results": [
+        {
+          "kind": "must_have",
+          "rule": "folds small",
+          "result": "ok",
+          "detail": "It folds flat.",
+          "source_url": "https://lab-one.example/alder-quiet-5",
+          "access_tier": "fetch"
+        }
+      ]
+    },
+    {
+      "product": "Birch Hush",
+      "maker": "Birch",
+      "durable_ids": {
+        "model_no": "BH1"
+      },
+      "evidence": [
+        {
+          "claim": "It blocks most of the engine noise and ran for 24 hours.",
+          "source_cluster_id": "lab-two",
+          "provenance": {
+            "url": "https://lab-two.example/birch-hush",
+            "owner": "Lab Two",
+            "date": "2026-08",
+            "access_tier": "fetch",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "features": [
+            "noise cancelling",
+            "battery life"
+          ],
+          "claim_confidence": 0.7
+        },
+        {
+          "claim": "Users report no pressure after two hours.",
+          "source_cluster_id": "forum-two",
+          "provenance": {
+            "url": "https://forum-two.example/birch-hush",
+            "owner": "Forum Two",
+            "date": "2026-08",
+            "access_tier": "fetch",
+            "source_class": "community_forum"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "features": [
+            "comfort"
+          ],
+          "claim_confidence": 0.7
+        }
+      ],
+      "recurrence_over_clusters": 2,
+      "filter_results": [
+        {
+          "kind": "must_have",
+          "rule": "folds small",
+          "result": "ok",
+          "detail": "It folds flat.",
+          "source_url": "https://lab-two.example/birch-hush",
+          "access_tier": "fetch"
+        }
+      ]
+    },
+    {
+      "product": "Elm Drift",
+      "maker": "Elm",
+      "durable_ids": {
+        "model_no": "ED2"
+      },
+      "evidence": [
+        {
+          "claim": "It lets some engine noise through and ran for 42 hours.",
+          "source_cluster_id": "lab-four",
+          "provenance": {
+            "url": "https://lab-four.example/elm-drift",
+            "owner": "Lab Four",
+            "date": "2026-08",
+            "access_tier": "fetch",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "features": [
+            "noise cancelling",
+            "battery life"
+          ],
+          "claim_confidence": 0.7
+        },
+        {
+          "claim": "It folds into a small pouch.",
+          "source_cluster_id": "forum-four",
+          "provenance": {
+            "url": "https://forum-four.example/elm-drift",
+            "owner": "Forum Four",
+            "date": "2026-08",
+            "access_tier": "fetch",
+            "source_class": "community_forum"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "features": [],
+          "claim_confidence": 0.7
+        }
+      ],
+      "recurrence_over_clusters": 2,
+      "filter_results": [
+        {
+          "kind": "must_have",
+          "rule": "folds small",
+          "result": "ok",
+          "detail": "It folds flat.",
+          "source_url": "https://lab-four.example/elm-drift",
+          "access_tier": "fetch"
+        }
+      ]
+    },
+    {
+      "product": "Cedar Calm",
+      "maker": "Cedar",
+      "durable_ids": {
+        "model_no": "CC3"
+      },
+      "evidence": [
+        {
+          "claim": "It blocks steady engine noise and ran for 15 hours.",
+          "source_cluster_id": "lab-three",
+          "provenance": {
+            "url": "https://lab-three.example/cedar-calm",
+            "owner": "Lab Three",
+            "date": "2026-08",
+            "access_tier": "fetch",
+            "source_class": "professional_review"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "features": [
+            "noise cancelling",
+            "battery life"
+          ],
+          "claim_confidence": 0.7
+        },
+        {
+          "claim": "Users find it light.",
+          "source_cluster_id": "forum-three",
+          "provenance": {
+            "url": "https://forum-three.example/cedar-calm",
+            "owner": "Forum Three",
+            "date": "2026-08",
+            "access_tier": "fetch",
+            "source_class": "community_forum"
+          },
+          "independence_flag": true,
+          "affiliate_or_sponsored_flag": false,
+          "features": [
+            "comfort"
+          ],
+          "claim_confidence": 0.7
+        }
+      ],
+      "recurrence_over_clusters": 2,
+      "filter_results": [
+        {
+          "kind": "must_have",
+          "rule": "folds small",
+          "result": "ok",
+          "detail": "It folds flat.",
+          "source_url": "https://lab-three.example/cedar-calm",
+          "access_tier": "fetch"
+        },
+        {
+          "kind": "recall",
+          "result": "breaks",
+          "detail": "Recalled for a fire risk of the battery.",
+          "source_url": "https://recalls.example/notice-1",
+          "access_tier": "fetch"
+        }
+      ]
+    }
+  ],
+  "shortlist": [
+    {
+      "product": "Alder Quiet 5",
+      "maker": "Alder",
+      "fundamentals_card": {
+        "summary": "The quietest of the three, with a battery for a week of trips.",
+        "fundamentals_score": 0.82,
+        "fundamentals": [
+          {
+            "dimension": "noise cancelling",
+            "finding": "Blocks steady engine noise.",
+            "level": 5
+          },
+          {
+            "dimension": "battery life",
+            "finding": "Ran for 31 hours.",
+            "level": 4
+          },
+          {
+            "dimension": "comfort",
+            "finding": "No pressure after two hours.",
+            "level": 3
+          }
+        ]
+      },
+      "counterevidence": []
+    },
+    {
+      "product": "Birch Hush",
+      "maker": "Birch",
+      "fundamentals_card": {
+        "summary": "Nearly as quiet, for 99 USD less.",
+        "fundamentals_score": 0.7,
+        "fundamentals": [
+          {
+            "dimension": "noise cancelling",
+            "finding": "Blocks most of the engine noise.",
+            "level": 4
+          },
+          {
+            "dimension": "battery life",
+            "finding": "Ran for 24 hours.",
+            "level": 3
+          },
+          {
+            "dimension": "comfort",
+            "finding": "Light, with no pressure after two hours.",
+            "level": 4
+          }
+        ]
+      },
+      "counterevidence": []
+    },
+    {
+      "product": "Elm Drift",
+      "maker": "Elm",
+      "fundamentals_card": {
+        "summary": "The longest battery, but it lets noise through.",
+        "fundamentals_score": 0.55,
+        "fundamentals": [
+          {
+            "dimension": "noise cancelling",
+            "finding": "Lets some engine noise through.",
+            "level": 2
+          },
+          {
+            "dimension": "battery life",
+            "finding": "Ran for 42 hours.",
+            "level": 5
+          }
+        ]
+      },
+      "counterevidence": []
+    },
+    {
+      "product": "Cedar Calm",
+      "maker": "Cedar",
+      "fundamentals_card": {
+        "summary": "Quiet, but recalled.",
+        "fundamentals_score": 0.6,
+        "fundamentals": [
+          {
+            "dimension": "noise cancelling",
+            "finding": "Blocks steady engine noise.",
+            "level": 4
+          },
+          {
+            "dimension": "battery life",
+            "finding": "Ran for 15 hours.",
+            "level": 2
+          },
+          {
+            "dimension": "comfort",
+            "finding": "Light.",
+            "level": 3
+          }
+        ]
+      },
+      "counterevidence": []
+    }
+  ],
+  "pick": {
+    "product": "Alder Quiet 5",
+    "maker": "Alder"
+  },
+  "runners_up": [
+    {
+      "product": "Birch Hush",
+      "maker": "Birch"
+    },
+    {
+      "product": "Elm Drift",
+      "maker": "Elm"
+    }
+  ],
+  "rationale": "It blocks the most engine noise, and the battery lasts for a week of trips.",
+  "value_assessment": {
+    "summary": "298 USD is within the limit. Birch Hush costs 99 USD less and is nearly as quiet."
+  },
+  "offers": [
+    {
+      "merchant": "ShopQ",
+      "product": "Alder Quiet 5",
+      "maker": "Alder",
+      "url": "https://shopq.example/alder-quiet-5",
+      "price": 298,
+      "currency": "USD",
+      "provenance_tier": "fetch",
+      "timestamp": "2026-12-01",
+      "offer_confidence": 0.7,
+      "verify_at_checkout": true
+    },
+    {
+      "merchant": "ShopR",
+      "product": "Birch Hush",
+      "maker": "Birch",
+      "url": "https://shopr.example/birch-hush",
+      "price": 199,
+      "currency": "USD",
+      "provenance_tier": "fetch",
+      "timestamp": "2026-12-01",
+      "offer_confidence": 0.7,
+      "verify_at_checkout": true
+    },
+    {
+      "merchant": "ShopS",
+      "product": "Elm Drift",
+      "maker": "Elm",
+      "url": "https://shops.example/elm-drift",
+      "price": 149,
+      "currency": "USD",
+      "provenance_tier": "fetch",
+      "timestamp": "2026-12-01",
+      "offer_confidence": 0.7,
+      "verify_at_checkout": true
+    }
+  ],
+  "search_universe": {
+    "queries_run": [
+      "quiet headphones that fold small",
+      "headphones forum",
+      "noise cancelling headphones test"
+    ],
+    "sources_hit": [
+      "https://lab-one.example/alder-quiet-5",
+      "https://forum-one.example/alder-quiet-5",
+      "https://lab-two.example/birch-hush",
+      "https://forum-two.example/birch-hush",
+      "https://lab-four.example/elm-drift",
+      "https://forum-four.example/elm-drift",
+      "https://lab-three.example/cedar-calm",
+      "https://forum-three.example/cedar-calm",
+      "https://shopq.example/alder-quiet-5",
+      "https://shopr.example/birch-hush",
+      "https://shops.example/elm-drift",
+      "https://recalls.example/notice-1"
+    ],
+    "sources_failed_or_blocked": [],
+    "fetches_used": 12,
+    "angles_swept": [
+      "roundup",
+      "requirement",
+      "community"
+    ]
+  },
+  "outcome": "RECOMMEND",
+  "reason_code": "NONE",
+  "confidence_overall": 0.7,
+  "recorded": {
+    "at": "2026-12-30T10:00:00.000Z",
+    "discern_version": "0.3.0",
+    "rules": "5a3b1e00"
+  }
+}

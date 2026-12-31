@@ -1,41 +1,27 @@
 // Discern Phase 3 decision engine (docs: skills/discern/SKILL.md steps 7-12; docs/definitions.md §3-§6).
 //
-// Bridges the two representations of a candidate's substance score:
-//   - WORKING model — a flat `fundamentals_score` on the candidate (what grid.rankCandidates ranks over).
-//   - OUTPUT model  — the Recommendation Object, where the score lives at
-//                     shortlist[].fundamentals_card.fundamentals_score and recurrence lives on the candidate.
-// The engine joins the two by `product`, then reuses grid.rankCandidates so invariant R1 (fundamentals
-// outrank raw frequency) is a single source of truth, not re-implemented here.
+// The functions that take a raw record read their answers from the computed view (derive.mjs), so the count of sources,
+// the removals, the order and the confidence are worked out in one place only. They work as for a run of 0.2.0.
 //
 // Scoring constants below encode the DIRECTION of the value framework / gift branches for the offline eval
 // harness (definitions.md §4-§5); production rationale is the skill agent's judgment, but the harness must
 // prove the rules move the pick the right way.
 
+import { claimConfidence, derive } from "./derive.mjs";
 import { rankCandidates } from "./grid.mjs";
-import { isDisqualified } from "./disqualify.mjs";
+import { isRecord, listOf, typedText } from "./identity.mjs";
+import { isRecall } from "./limits.mjs";
+import { SAFETY_TEST_CLASSES, safetyClaims } from "./rules.mjs";
 
-const HIGH_BAND = 0.8;       // docs/definitions.md §6: confidence >= 0.80 is the "high" band.
 const RETURN_BONUS = 0.05;   // gift branch: returnability is weighted up (definitions.md §5.4).
 const HANDMADE_BONUS = 0.1;  // value framework: handmade/local = value (definitions.md §4).
 const MARKUP_PENALTY = 0.1;  // value framework: reject markup without substance (definitions.md §4).
 
 // --- Per-claim confidence calibration (definitions.md §3 + §6) -------------------------------------
 
-// The high band (>= 0.80) is reachable only with a genuine basis: multiple independent clusters, OR a
-// first-party spec/teardown, OR api-authoritative data — and never for affiliate, non-independent, or
-// unresolved-identity evidence. (definitions.md §6.)
-function highBandAllowed(claim, { unresolved = false, recurrence = 0 } = {}) {
-  if (unresolved) return false;                                   // §3: no high band without resolved identity.
-  if (claim.affiliate_or_sponsored_flag === true) return false;   // §6: affiliate caps at moderate.
-  if (claim.independence_flag === false) return false;            // §6: collapsed/non-independent caps at moderate.
-  const sc = claim.provenance?.source_class;
-  const tier = claim.provenance?.access_tier;
-  if (sc === "spec_teardown_manufacturer" || tier === "api") return true; // first-party / authoritative.
-  return (recurrence ?? 0) >= 2;                                  // multiple independent clusters agreeing.
-}
-
 /**
- * Returns a violation string when a single claim's confidence is missing or miscalibrated, else null.
+ * Returns a violation string when a single claim's confidence is missing or miscalibrated, else null. The rule itself is
+ * claimConfidence of the view: a claim breaks it exactly when the view would lower the value.
  * @param {object} claim - an evidence item (claim_confidence, independence_flag, affiliate_or_sponsored_flag, provenance).
  * @param {{unresolved?: boolean, recurrence?: number}} ctx - owning-candidate context (unresolved identity, cluster count).
  */
@@ -43,116 +29,105 @@ export function claimConfidenceViolation(claim, ctx = {}) {
   const c = claim?.claim_confidence;
   if (typeof c !== "number" || Number.isNaN(c)) return "missing or non-numeric claim_confidence";
   if (c < 0 || c > 1) return `claim_confidence ${c} out of range [0,1]`;
-  if (c >= HIGH_BAND && !highBandAllowed(claim, ctx)) {
-    if (ctx.unresolved) return `unresolved-identity candidate cannot reach the high band, got ${c}`;
-    if (claim.affiliate_or_sponsored_flag === true) return `affiliate/sponsored evidence capped at moderate, got ${c}`;
-    if (claim.independence_flag === false) return `non-independent evidence cannot reach the high band, got ${c}`;
-    return `high band requires >=2 independent clusters or a first-party/authoritative source, got ${c}`;
-  }
-  return null;
+  const { source_class, access_tier } = claim.provenance ?? {};
+  const page = access_tier === "search" ? "search" : "opened";
+  return lowering(claimConfidence(c, { ...claim, source_class, access_tier, page, counts: true }, { unresolved: ctx.unresolved, sources: ctx.recurrence }));
 }
+
+const lowering = ({ shown, typed, reason }) => (typed > shown ? `claim_confidence ${typed} is above ${shown}: ${reason}` : null);
 
 /** All per-claim calibration violations across a Recommendation Object (empty array = all calibrated). */
 export function confidenceViolations(rec) {
-  const out = [];
-  for (const cand of rec.candidates ?? []) {
-    const ctx = { unresolved: cand.durable_ids?.unresolved === true, recurrence: cand.recurrence_over_clusters ?? 0 };
-    for (const ev of cand.evidence ?? []) {
-      const v = claimConfidenceViolation(ev, ctx);
-      if (v) out.push(`${cand.product}: ${v}`);
-    }
-  }
-  return out;
+  return derive(rec).products.flatMap((product) => product.evidence.flatMap(({ confidence }) => {
+    const violation = confidence.typed === null ? "missing or non-numeric claim_confidence, or out of range [0,1]" : lowering(confidence);
+    return violation ? [`${product.shown}: ${violation}`] : [];
+  }));
 }
 
 // --- Grid / pick (invariant R1) -------------------------------------------------------------------
 
 /**
- * Flatten a Recommendation Object into the working model R1 ranks over: each shortlist item joined with
- * its candidate (for recurrence + maker), carrying `recalled` (blocking counterevidence) and `joinMissing`
- * (no matching candidate) flags. Before Teardown produces a shortlist, falls back to ranking the raw
- * candidates (Phase-2 grid behavior).
+ * The rows of the grid as [product, row, entries]: the product of the view, or null for an entry of the shortlist that fits
+ * no product, and the places of the shortlist entries that the row stands for.
+ */
+export function gridOf(rec) {
+  const view = derive(rec);
+  const record = isRecord(rec) ? rec : {};
+  const nameOf = (entry) => typedText(entry?.product);
+  const rowOf = (product, name) => {
+    const removal = view.removed.find((one) => one.key === product.key);
+    return {
+      product: name,
+      maker: product.maker || undefined,
+      fundamentals_score: product.score ?? 0,
+      recurrence_over_clusters: product.sources.shown,
+      recalled: removal?.recall === true,
+      disqualified: removal?.recall === false,
+      joinMissing: false,
+    };
+  };
+  if (!view.references.shortlist.length)
+    return { view, rows: view.products.map((product) => [product, rowOf(product, nameOf(record.candidates[product.candidates[0]])), []]) };
+  const rows = view.references.shortlist.flatMap(({ key, index }) => {
+    const entry = record.shortlist[index];
+    const product = view.products.find((one) => one.key === key);
+    if (product) return product.shortlist[0] === index ? [[product, rowOf(product, nameOf(entry)), product.shortlist]] : [];
+    const against = listOf(entry.counterevidence).filter(isRecord);
+    const recalled = against.some((one) => isRecall({ kind: one.kind, detail: one.detail, result: "breaks" }));
+    return [[null, {
+      product: nameOf(entry), maker: undefined, fundamentals_score: entry.fundamentals_card?.fundamentals_score ?? 0, recurrence_over_clusters: 0,
+      recalled, disqualified: !recalled && against.some((one) => one.kind === "dealbreaker"), joinMissing: true,
+    }, [index]]];
+  });
+  return { view, rows };
+}
+
+/**
+ * The rows that the grid ranks: one for each product of the shortlist, or of all candidates before there is a shortlist,
+ * with the flags "recalled", "disqualified" and "joinMissing" (the entry fits no candidate).
  */
 export function rankingModel(rec) {
-  const candByProduct = new Map((rec.candidates ?? []).map((c) => [c.product, c]));
-  if ((rec.shortlist ?? []).length) {
-    return rec.shortlist.map((s) => {
-      const cand = candByProduct.get(s.product);
-      return {
-        product: s.product,
-        maker: cand?.maker,
-        fundamentals_score: s.fundamentals_card?.fundamentals_score ?? 0,
-        recurrence_over_clusters: cand?.recurrence_over_clusters ?? 0,
-        recalled: (s.counterevidence ?? []).some((c) => c.kind === "recall"),
-        disqualified: isDisqualified(s.counterevidence), // shared predicate (disqualify.mjs) — single source.
-        joinMissing: !cand,
-      };
-    });
-  }
-  return (rec.candidates ?? []).map((c) => ({
-    product: c.product,
-    maker: c.maker,
-    fundamentals_score: c.fundamentals_score ?? 0,
-    recurrence_over_clusters: c.recurrence_over_clusters ?? 0,
-    recalled: false,
-    disqualified: false,
-    joinMissing: false,
-  }));
+  return gridOf(rec).rows.map(([, row]) => row);
 }
 
-/**
- * Shortlist items that cannot be tied to a candidate, or whose display name is ambiguous across
- * candidates. A join error is a real data-integrity fault (identity lives on `durable_ids`, not the
- * display name), surfaced rather than silently demoted to a 0-score / undefined-maker candidate.
- */
+/** Shortlist items that point to no single candidate. Surfaced, so that nobody ranks one of them by accident. */
 export function shortlistJoinViolations(rec) {
-  const names = (rec.candidates ?? []).map((c) => c.product);
-  const dupes = new Set(names.filter((n, i) => names.indexOf(n) !== i));
-  const out = [];
-  for (const s of rec.shortlist ?? []) {
-    if (!names.includes(s.product)) out.push(`${s.product}: no matching candidate`);
-    else if (dupes.has(s.product)) out.push(`${s.product}: ambiguous (duplicate candidate display names)`);
-  }
-  return out;
+  return derive(rec).references.shortlist.filter((one) => one.state !== "resolved")
+    .map((one) => `${one.shown}: ${one.state === "in conflict" ? "its name and its number or maker point to different candidates" : "no single matching candidate"}`);
 }
 
 /**
- * Choose the front-runner under invariant R1, after removing candidates blocked by a recall or by a
- * failed join. A genuine tie (top two equal on BOTH fundamentals and recurrence) yields NO sole pick —
- * `pick` is null and the tied finalists are returned in `tiedPicks` so the caller must present the
- * judgment call honestly (SKILL.md step 9), never inherit an arbitrary array-order winner.
+ * Choose the front-runner under invariant R1 among the products that were not removed. A genuine tie (equal on BOTH
+ * fundamentals and recurrence) yields NO sole pick — `pick` is null and the tied finalists are returned in `tiedPicks` so the
+ * caller must present the judgment call (SKILL.md step 9), never inherit an arbitrary array-order winner. Two equal first
+ * products without a score are no tie, but they give no pick either.
  */
 export function choosePick(rec) {
-  const eligible = rankingModel(rec).filter((m) => !m.recalled && !m.disqualified && !m.joinMissing);
-  const ranked = rankCandidates(eligible);
-  const [top, second] = ranked;
-  const tie = !!(top && second &&
-    top.fundamentals_score === second.fundamentals_score &&
-    top.recurrence_over_clusters === second.recurrence_over_clusters);
-  const tiedPicks = tie
-    ? ranked
-        .filter((m) => m.fundamentals_score === top.fundamentals_score &&
-                       m.recurrence_over_clusters === top.recurrence_over_clusters)
-        .map((m) => ({ product: m.product, maker: m.maker }))
-    : [];
-  const pick = top && !tie ? { product: top.product, maker: top.maker } : null;
+  const { pick, tiedPicks, ranked, tie } = choose(rec);
   return { pick, tiedPicks, ranked, tie };
+}
+
+function choose(rec) {
+  const { view, rows } = gridOf(rec);
+  const open = rows.filter(([product]) => product !== null && !product.removed);
+  const found = new Map(open.map(([product, row]) => [row, product]));
+  const ranked = rankCandidates(open.map(([, row]) => row));
+  const products = ranked.map((row) => found.get(row));
+  const same = (one, other) => one.score === other.score && one.sources.shown === other.sources.shown;
+  const chosen = ({ product, maker }) => ({ product, maker });
+  const tiedPicks = ranked.filter((row) => view.tie.includes(found.get(row).key)).map(chosen);
+  const isOpen = products.length > 1 && same(products[0], products[1]);
+  return { pick: ranked.length && !isOpen ? chosen(ranked[0]) : null, tiedPicks, ranked, tie: tiedPicks.length > 0, products, view };
 }
 
 // --- Outcome engine (definitions.md §1, §5; SKILL.md step 12) --------------------------------------
 
 // Substantive independent source-classes that satisfy the safety "fundamentals" bar. Editorial roundups
-// and retailer user-reviews are deliberately excluded — too gameable to clear a safety category alone.
-const SAFETY_FUNDAMENTALS_CLASSES = new Set(["professional_review", "spec_teardown_manufacturer", "video_review"]);
+// and retailer user-reviews are deliberately excluded — too gameable to clear a safety category alone. So is a
+// specification of the maker, because it is not independent.
+const SAFETY_FUNDAMENTALS_CLASSES = SAFETY_TEST_CLASSES;
 
-const independentEvidence = (cand) =>
-  (cand?.evidence ?? []).some((e) => e.independence_flag === true && e.affiliate_or_sponsored_flag !== true);
-
-const independentFundamentals = (cand) =>
-  (cand?.evidence ?? []).some((e) =>
-    e.independence_flag === true &&
-    e.affiliate_or_sponsored_flag !== true &&
-    SAFETY_FUNDAMENTALS_CLASSES.has(e.provenance?.source_class));
+const isEndorsed = (product) => product.evidence.some((claim) => claim.kind === "independent" && claim.independence_flag === true);
 
 /**
  * Derive the outcome FAMILY and reason_code from a Recommendation Object's evidence state. The engine
@@ -161,31 +136,23 @@ const independentFundamentals = (cand) =>
  * @returns {{family: "RECOMMEND"|"INSUFFICIENT_EVIDENCE", reason_code: string, tie: boolean}}
  */
 export function decideOutcome(rec) {
-  const candidates = rec.candidates ?? [];
-  const safety = rec.triage?.safety_relevant === true;
-  const { ranked, tie, pick, tiedPicks } = choosePick(rec);
-  const candByProduct = new Map(candidates.map((c) => [c.product, c]));
+  const { tie, products, view } = choose(rec);
+  const insufficient = (reason_code) => ({ family: "INSUFFICIENT_EVIDENCE", reason_code, tie });
 
-  // Safety: the RECOMMENDED candidate(s) — not some other, non-picked candidate — must rest on
-  // independent fundamentals. Scoped to the eligible finalist set (post-recall, post-join).
-  if (safety) {
-    const finalists = tiedPicks.length ? tiedPicks : pick ? [pick] : ranked[0] ? [ranked[0]] : [];
-    const backed = finalists.length > 0 && finalists.every((f) => independentFundamentals(candByProduct.get(f.product)));
-    if (!backed) return { family: "INSUFFICIENT_EVIDENCE", reason_code: "UNSAFE_BRAND_PROXY", tie };
+  // Safety: the RECOMMENDED product(s) — not some other one — must rest on independent fundamentals.
+  if (view.safety_relevant === true) {
+    const finalists = tie ? products.filter((product) => view.tie.includes(product.key)) : products.slice(0, 1);
+    const isBacked = (product) => safetyClaims(product, SAFETY_FUNDAMENTALS_CLASSES).length > 0;
+    if (!finalists.length || !finalists.every(isBacked)) return insufficient("UNSAFE_BRAND_PROXY");
   }
-  // No eligible (non-recalled, non-disqualified, joined) candidate remains to recommend — never emit
-  // RECOMMEND with no pick. Checked first so "no eligible candidate" reads as absence (THIN_EVIDENCE),
-  // not as evidence disagreement (NO_CONSENSUS).
-  if (ranked.length === 0)
-    return { family: "INSUFFICIENT_EVIDENCE", reason_code: "THIN_EVIDENCE", tie };
-  // No independent endorsement among the RECOMMENDABLE candidates -> no consensus to stand on.
-  const eligibleCands = ranked.map((r) => candByProduct.get(r.product)).filter(Boolean);
-  if (!eligibleCands.some(independentEvidence))
-    return { family: "INSUFFICIENT_EVIDENCE", reason_code: "NO_CONSENSUS", tie };
-  // Nothing among the eligible set recurs across a distinct cluster, or no shortlist to compare.
-  const anyRecurrence = ranked.some((r) => (r.recurrence_over_clusters ?? 0) >= 1);
-  if (!anyRecurrence || (rec.shortlist ?? []).length === 0)
-    return { family: "INSUFFICIENT_EVIDENCE", reason_code: "THIN_EVIDENCE", tie };
+  // No product remains to recommend. Checked before the endorsements, so that "no product" reads as absence
+  // (THIN_EVIDENCE), not as evidence disagreement (NO_CONSENSUS).
+  if (!products.length) return insufficient("THIN_EVIDENCE");
+  // No independent endorsement among the RECOMMENDABLE products -> no consensus to stand on.
+  if (!products.some(isEndorsed)) return insufficient("NO_CONSENSUS");
+  // No source at all, or no shortlist to compare. A light run needs no shortlist.
+  const isCompared = view.references.shortlist.length > 0 || view.depth.typed === "light";
+  if (!isCompared || !products.some((product) => product.sources.shown >= 1)) return insufficient("THIN_EVIDENCE");
 
   return { family: "RECOMMEND", reason_code: "NONE", tie };
 }

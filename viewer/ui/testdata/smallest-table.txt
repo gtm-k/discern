@@ -1,0 +1,452 @@
+one rival
+
+===== 120 columns, page 1
+* Fan for a small room
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Yarrow Breeze by Yarrow
+Recommended
+Confidence: 0.71
+Price of the pick: 39 USD at Shop A (verify at checkout).
+
+Yarrow Breeze (pick) against Zinnia Fan
+  Better:      quiet at night
+
+We know 2 of 2 answers.
+
+Quiet at night (must). Enough: 35 dB or less at 2 metres
+  Yarrow Breeze (pick)        ████████████│████░░░░  4 good [1]
+  Zinnia Fan (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+  Yarrow Breeze (pick)        1 of 1 met  39 USD
+  Zinnia Fan (runner-up)      1 of 1 met  33 USD
+
+█ rests on independent pages that were opened  │ from here on it is enough
+[1] one independent source, page opened.
+
+Removed products
+  ✗ Thistle Air
+    Breaks the dealbreaker "no remote control". Page: https://thistle.example/air
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products),
+    www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 1 opened. Discern did not check who owns them.
+  - Newest page about the pick: 2026-10-05.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T180000Z-fan-for-a-small-room.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+                                   Fundamentals  Consensus  Evidence   Clean    
+pick       Yarrow Breeze · Yarrow  0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+runner-up  Zinnia Fan · Zinnia     0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+✗ removed  Thistle Air             —             2          0.72 ███░  —        
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no remote control". Page: https://thistle.example/air
+
+===== 100 columns, page 1
+* Fan for a small room
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Yarrow Breeze by Yarrow
+Recommended
+Confidence: 0.71
+Price of the pick: 39 USD at Shop A (verify at checkout).
+
+Yarrow Breeze (pick) against Zinnia Fan
+  Better:      quiet at night
+
+We know 2 of 2 answers.
+
+Quiet at night (must). Enough: 35 dB or less at 2 metres
+  Yarrow Breeze (pick)        ████████████│████░░░░  4 good [1]
+  Zinnia Fan (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+  Yarrow Breeze (pick)        1 of 1 met  39 USD
+  Zinnia Fan (runner-up)      1 of 1 met  33 USD
+
+█ rests on independent pages that were opened  │ from here on it is enough
+[1] one independent source, page opened.
+
+Removed products
+  ✗ Thistle Air
+    Breaks the dealbreaker "no remote control". Page: https://thistle.example/air
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls
+    (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars,
+    tires, child seats).
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 1 opened. Discern did not
+    check who owns them.
+  - Newest page about the pick: 2026-10-05.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page: /home/ann/discern/store/runs/20261224T180000Z-fan-for-a-small-room.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+                                   Fundamentals  Consensus  Evidence   Clean    
+pick       Yarrow Breeze · Yarrow  0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+runner-up  Zinnia Fan · Zinnia     0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+✗ removed  Thistle Air             —             2          0.72 ███░  —        
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no remote control". Page: https://thistle.example/air
+
+===== 80 columns, page 1
+* Fan for a small room
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Yarrow Breeze by Yarrow
+Recommended
+Confidence: 0.71
+Price of the pick: 39 USD at Shop A (verify at checkout).
+
+Yarrow Breeze (pick) against Zinnia Fan
+  Better:      quiet at night
+
+We know 2 of 2 answers.
+
+Quiet at night (must). Enough: 35 dB or less at 2 metres
+  Yarrow Breeze (pick)        ████████████│████░░░░  4 good [1]
+  Zinnia Fan (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+  Yarrow Breeze (pick)        1 of 1 met  39 USD
+  Zinnia Fan (runner-up)      1 of 1 met  33 USD
+
+█ rests on independent pages that were opened  │ from here on it is enough
+[1] one independent source, page opened.
+
+Removed products
+  ✗ Thistle Air
+    Breaks the dealbreaker "no remote control". Page:
+    https://thistle.example/air
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 1
+    opened. Discern did not check who owns them.
+  - Newest page about the pick: 2026-10-05.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T180000Z-fan-for-a-small-room.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+                                   Fundamentals  Consensus  Evidence   Clean    
+pick       Yarrow Breeze · Yarrow  0.86 ███░     0    ░░░░  0.90 ████  0.90 ████
+runner-up  Zinnia Fan · Zinnia     0.79 ███░     1    █░░░  0.81 ███░  0.90 ████
+✗ removed  Thistle Air             —             2          0.72 ███░  —        
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no remote control". Page:
+      https://thistle.example/air
+
+===== 75 columns, page 1
+* Fan for a small room
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Yarrow Breeze by Yarrow
+Recommended
+Confidence: 0.71
+Price of the pick: 39 USD at Shop A (verify at checkout).
+
+Yarrow Breeze (pick) against Zinnia Fan
+  Better:      quiet at night
+
+We know 2 of 2 answers.
+
+Quiet at night (must). Enough: 35 dB or less at 2 metres
+  Yarrow Breeze (pick)        ████████████│████░░░░  4 good [1]
+  Zinnia Fan (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+  Yarrow Breeze (pick)        1 of 1 met  39 USD
+  Zinnia Fan (runner-up)      1 of 1 met  33 USD
+
+█ rests on independent pages that were opened  │ from here on it is enough
+[1] one independent source, page opened.
+
+Removed products
+  ✗ Thistle Air
+    Breaks the dealbreaker "no remote control". Page:
+    https://thistle.example/air
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 1
+    opened. Discern did not check who owns them.
+  - Newest page about the pick: 2026-10-05.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T180000Z-fan-for-a-small-room.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Yarrow Breeze · Yarrow (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Zinnia Fan · Zinnia (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Thistle Air (✗ removed)
+  Fund — · Cons 2 · Evid 0.72 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no remote control". Page:
+      https://thistle.example/air
+
+===== 74 columns, page 1
+* Fan for a small room
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Yarrow Breeze by Yarrow
+Recommended
+Confidence: 0.71
+Price of the pick: 39 USD at Shop A (verify at checkout).
+
+Yarrow Breeze (pick) against Zinnia Fan
+  Better:      quiet at night
+
+We know 2 of 2 answers.
+
+Quiet at night (must)
+Enough: 35 dB or less at 2 metres
+ Yarrow Breeze (pick)
+ ████████████│████░░░░  4 good [1]
+ Zinnia Fan (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+ Yarrow Breeze (pick)
+ 1 of 1 met  39 USD
+ Zinnia Fan (runner-up)
+ 1 of 1 met  33 USD
+
+█ rests on independent pages that were opened  │ from here on it is enough
+[1] one independent source, page opened.
+
+Removed products
+  ✗ Thistle Air
+    Breaks the dealbreaker "no remote control". Page:
+    https://thistle.example/air
+
+Facts
+  - Recall: Discern does not check this. Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine,
+    medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).
+  - Sources: 2 counted as independent (site-a.example, site-b.example), 1
+    opened. Discern did not check who owns them.
+  - Newest page about the pick: 2026-10-05.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/20261224T180000Z-fan-for-a-small-room.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Yarrow Breeze · Yarrow (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Zinnia Fan · Zinnia (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Thistle Air (✗ removed)
+  Fund — · Cons 2 · Evid 0.72 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no remote control". Page:
+      https://thistle.example/air
+
+===== 60 columns, page 1
+* Fan for a small room
+WARNING (record only): 1 offer names no product.
+  - 1 offer names no product.
+
+Pick: Yarrow Breeze by Yarrow
+Recommended
+Confidence: 0.71
+Price of the pick: 39 USD at Shop A (verify at checkout).
+
+Yarrow Breeze (pick) against Zinnia Fan
+  Better:      quiet at night
+
+We know 2 of 2 answers.
+
+Quiet at night (must)
+Enough: 35 dB or less at 2 metres
+ Yarrow Breeze (pick)
+ ████████████│████░░░░  4 good [1]
+ Zinnia Fan (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+ Yarrow Breeze (pick)
+ 1 of 1 met  39 USD
+ Zinnia Fan (runner-up)
+ 1 of 1 met  33 USD
+
+█ rests on independent pages that were opened
+│ from here on it is enough
+[1] one independent source, page opened.
+
+Removed products
+  ✗ Thistle Air
+    Breaks the dealbreaker "no remote control". Page:
+    https://thistle.example/air
+
+Facts
+  - Recall: Discern does not check this. Look yourself
+    before you buy: www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food, medicine, medical
+    devices), www.nhtsa.gov/recalls (cars, tires, child
+    seats).
+  - Sources: 2 counted as independent (site-a.example,
+    site-b.example), 1 opened. Discern did not check who
+    owns them.
+  - Newest page about the pick: 2026-10-05.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T180000Z-fan-for-a-small-room.html
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Yarrow Breeze · Yarrow (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 · Clean 0.90
+Zinnia Fan · Zinnia (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 · Clean 0.90
+Thistle Air (✗ removed)
+  Fund — · Cons 2 · Evid 0.72 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no remote control". Page:
+      https://thistle.example/air
+
+===== 40 columns, page 1
+* Fan for a small room
+WARNING (record only): 1 offer names no
+product.
+  - 1 offer names no product.
+
+Pick: Yarrow Breeze by Yarrow
+Recommended
+Confidence: 0.71
+Price of the pick: 39 USD at Shop A
+(verify at checkout).
+
+Yarrow Breeze (pick) against Zinnia Fan
+  Better:      quiet at night
+
+We know 2 of 2 answers.
+
+Quiet at night (must)
+Enough: 35 dB or less at 2 metres
+ Yarrow Breeze (pick)
+ ████████████│████░░░░  4 good [1]
+ Zinnia Fan (runner-up)
+ ████████████│░░░░░░░░  3 meets [1]
+
+Hard limits and price seen
+ Yarrow Breeze (pick)
+ 1 of 1 met  39 USD
+ Zinnia Fan (runner-up)
+ 1 of 1 met  33 USD
+
+█ rests on independent pages that were
+  opened
+│ from here on it is enough
+[1] one independent source, page opened.
+
+Removed products
+  ✗ Thistle Air
+    Breaks the dealbreaker "no remote
+    control". Page:
+    https://thistle.example/air
+
+Facts
+  - Recall: Discern does not check this.
+    Look yourself before you buy:
+    www.cpsc.gov/Recalls (consumer
+    products), www.fda.gov (food,
+    medicine, medical devices),
+    www.nhtsa.gov/recalls (cars, tires,
+    child seats).
+  - Sources: 2 counted as independent
+    (site-a.example, site-b.example), 1
+    opened. Discern did not check who
+    owns them.
+  - Newest page about the pick:
+    2026-10-05.
+  - Helper returns: none recorded.
+  - Research depth: standard.
+  - Safety product: no.
+  - Limits from your profile: none
+    recorded.
+
+Visual page:
+/home/ann/discern/store/runs/
+20261224T180000Z-fan-for-a-small-room.ht
+ml
+
+All products
+3 considered · 2 not removed · 1 removed
+dealbreaker rules:
+  - no remote control
+
+Yarrow Breeze · Yarrow (pick)
+  Fund 0.86 · Cons 0 · Evid 0.90 ·
+  Clean 0.90
+Zinnia Fan · Zinnia (runner-up)
+  Fund 0.79 · Cons 1 · Evid 0.81 ·
+  Clean 0.90
+Thistle Air (✗ removed)
+  Fund — · Cons 2 · Evid 0.72 · Clean —
+    ↳ rule: no remote control
+    ↳ Breaks the dealbreaker "no remote
+      control". Page:
+      https://thistle.example/air

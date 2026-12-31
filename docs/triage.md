@@ -15,18 +15,21 @@ source-classes Harvest covers, whether Teardown runs, and how many candidates re
 
 ## Depth decision
 
-Compute a depth from the signals (deterministic, then allow one-step manual override):
+Read the depth from this table. The first line that fits wins:
 
-- **deep** — `stakes=high` OR `reversibility=hard`, AND `commoditization` ≠ commodity.
-  Full Harvest (all source-classes), Teardown on the full shortlist, ≥3 candidates compared, sourcing
-  across multiple merchants.
-- **standard** — `stakes=medium`, or high-stakes but commodity. Core source-classes, Teardown on the top
-  2–3, light sourcing.
-- **light** — `stakes=low` AND `commoditization=commodity` AND `reversibility=easy`. One or two
-  source-classes, skip Teardown (note that it was skipped), single best-value pick.
+| Signals | Depth | What it means |
+|---|---|---|
+| low stakes, commodity, easy to return, not a safety product | light | One or two source-classes, no Teardown (note that it was skipped), the shortlist can be empty (`[]`), single best-value pick. |
+| not a commodity, and high stakes or hard to return | deep | Full Harvest (all source-classes), Teardown on the full shortlist, 3 or more candidates compared, sourcing across multiple merchants. |
+| all others | standard | Core source-classes, Teardown on the top 2–3, light sourcing. |
 
-**Safety override:** if `safety_relevant=true`, depth is at least **standard** and the brand-as-proxy
-shortcut is disabled regardless of the above (see definitions.md → brand-as-proxy and Decision outcomes).
+A signal that is not recorded counts with its middle value: `medium` stakes, `moderate` reversibility, `mixed`
+commoditization, no safety product.
+
+More depth than the table is always fine. One step less needs a reason in `depth_reason`. Two steps less is not permitted, not even with a reason.
+
+**Safety override:** a safety product (`safety_relevant=true`) never has light depth, and the brand-as-proxy shortcut is
+disabled for it regardless of the above (see definitions.md → brand-as-proxy and Decision outcomes).
 
 ## Worked examples
 

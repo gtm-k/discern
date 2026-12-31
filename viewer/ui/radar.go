@@ -9,6 +9,8 @@ package ui
 import (
 	"math"
 	"strings"
+
+	"discern/viewer/store"
 )
 
 // brailleDots maps a sub-cell dot position (dx in 0..1, dy in 0..3) to its bit in
@@ -92,7 +94,7 @@ func (c *brailleCanvas) String() string {
 }
 
 // radarSeries is one polygon: a label and the four axis values (each 0..1, in the
-// axis order fundamentals, consensus, evidence, clean).
+// axis order fundamentals, consensus, evidence, clean). NaN is a value that is not recorded.
 type radarSeries struct {
 	Label string
 	V     [4]float64
@@ -122,16 +124,20 @@ func axisVertex(cx, cy, radius, v float64, i int) (int, int) {
 	return int(math.Round(x)), int(math.Round(y))
 }
 
-// drawPolygon plots the 4-vertex polygon for one series onto the canvas.
+// drawPolygon plots the 4-vertex polygon for one series onto the canvas. A value that is not
+// recorded has no vertex and no line to it: the center would say that it is zero.
 func drawPolygon(c *brailleCanvas, cx, cy, radius float64, v [4]float64) {
-	var pts [4][2]int
-	for i := 0; i < 4; i++ {
-		x, y := axisVertex(cx, cy, radius, clamp01(v[i]), i)
-		pts[i] = [2]int{x, y}
-	}
 	for i := 0; i < 4; i++ {
 		j := (i + 1) % 4
-		c.line(pts[i][0], pts[i][1], pts[j][0], pts[j][1])
+		if math.IsNaN(v[i]) {
+			continue
+		}
+		x0, y0 := axisVertex(cx, cy, radius, clamp01(v[i]), i)
+		c.Set(x0, y0)
+		if !math.IsNaN(v[j]) {
+			x1, y1 := axisVertex(cx, cy, radius, clamp01(v[j]), j)
+			c.line(x0, y0, x1, y1)
+		}
 	}
 }
 
@@ -165,4 +171,113 @@ func absInt(n int) int {
 		return -n
 	}
 	return n
+}
+
+// hasRadar reports whether a comparison has a pick and a rival to draw.
+func hasRadar(c *store.Comparison) bool {
+	return c != nil && len(c.RadarDefault.Series) >= 2 && findItem(c, c.RadarDefault.Series[0]) != nil && len(eligibleRivals(c)) > 0
+}
+
+const drawingWidth = 24 // columns of the drawing
+
+// radar adds the radar of the pick and one rival, the four values of both as text, and every removed
+// product, because a drawing must not hide a removal. The key r goes to this part, and the head of the screen can then be out
+// of the window. So the state and the heading stand above the drawing again. The labels and the marks are the ones of the table.
+func (s *sheet) radar(m Model) {
+	c, f := m.comparison, m.run.Features
+	rivals := eligibleRivals(c)
+	pick, rival := *findItem(c, c.RadarDefault.Series[0]), rivals[m.rivalIdx%len(rivals)]
+
+	s.part()
+	s.radarAt = len(s.lines)
+	s.state(f)
+	if f != nil {
+		s.text(0, span{f.Heading, s.strong})
+	}
+	if s.width >= drawingWidth {
+		s.add(strings.Split(radarGrid(seriesOf(pick), seriesOf(rival), drawingWidth, 12), "\n")...)
+		s.text(2, plain("axes: ↑Fundamentals →Consensus ↓Evidence ←Clean"))
+	} else { // a drawing that is cut would look like a product with less consensus
+		s.text(0, plain("The window is too narrow for the drawing."))
+	}
+	product := func(sign string, it store.CompareItem) {
+		r := rowOf(it, f)
+		s.text(4, plain("  "+sign+" "), span{r.product, s.nameStyle(r)}, plain(r.behind()))
+		s.text(4, plain("    "+radarValues(it)))
+	}
+	product("◆", pick)
+	s.rivalAt = len(s.lines)
+	product("◇", rival)
+	s.rivalEnd = len(s.lines)
+
+	s.part()
+	first, unresolved := true, pick.DurableUnresolved || rival.DurableUnresolved
+	for _, it := range c.Items {
+		if it.Status != "disqualified" {
+			continue
+		}
+		if first {
+			s.text(0, plain("removed:"))
+			first = false
+		}
+		reason := ""
+		if it.DisqualifiedReason != nil {
+			reason = " — " + *it.DisqualifiedReason
+		}
+		unresolved = unresolved || it.DurableUnresolved
+		r := rowOf(it, f)
+		s.text(4, plain("  ✗ "), span{besides(r.product), s.nameStyle(r)}, plain(r.marks+reason))
+	}
+	if unresolved {
+		s.text(4, plain(unresolvedKey))
+	}
+}
+
+// radarValues gives the four values of a product as text.
+func radarValues(it store.CompareItem) string {
+	var all []string
+	for i, v := range seriesOf(it).V {
+		value := rowOf(it, nil).values[i]
+		if math.IsNaN(v) {
+			value = "not recorded"
+		}
+		all = append(all, axisTitles[i]+" "+value)
+	}
+	return strings.Join(all, " · ")
+}
+
+// seriesOf maps an item's scores to the 4-axis radar vector.
+func seriesOf(it store.CompareItem) radarSeries {
+	none := math.NaN()
+	return radarSeries{
+		Label: it.Product,
+		V: [4]float64{
+			valOr(it.Scores.Fundamentals, none),
+			valOr(it.Scores.ConsensusNorm, none),
+			it.Scores.Evidence,
+			valOr(it.Scores.Clean, none),
+		},
+	}
+}
+
+// eligibleRivals is the set the radar rival can cycle over: shortlisted, non-pick,
+// non-disqualified items (those with a plottable fundamentals axis).
+func eligibleRivals(c *store.Comparison) []store.CompareItem {
+	out := make([]store.CompareItem, 0, len(c.Items))
+	for _, it := range c.Items {
+		if it.Status == "runner_up" || it.Status == "eligible" {
+			out = append(out, it)
+		}
+	}
+	return out
+}
+
+// findItem returns the item with the given product name, or nil.
+func findItem(c *store.Comparison, product string) *store.CompareItem {
+	for i := range c.Items {
+		if c.Items[i].Product == product {
+			return &c.Items[i]
+		}
+	}
+	return nil
 }

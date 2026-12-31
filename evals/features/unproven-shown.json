@@ -1,0 +1,86 @@
+{
+  "format": 1,
+  "id": "20261224T182000Z-helmet-for-a-child",
+  "need": "Helmet for a child",
+  "state": "warning",
+  "files": {
+    "report": "04125f75ffcf448e9d0a535042126b78f2f40e27fbe9971aa162a22dff9d65cd",
+    "compare": "0b335c9cd341992724576052a46b9851cda8bc060f3457e8ae613bc8f345566a"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "WARNING: No page of an independent test of \"Lotus Shell\" was opened.",
+    "broken": [
+      { "part": "safety.opened", "about": "pick", "text": "No page of an independent test of \"Lotus Shell\" was opened." }
+    ]
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "Not recommended" },
+  "policy": "unproven",
+  "withheld": false,
+  "pick": null,
+  "confidence": 0.41,
+  "heading": "Not recommended: Lotus Shell by Lotus",
+  "labels": [
+    { "key": "p1", "product": "Lotus Shell", "maker": "Lotus", "label": "not recommended" },
+    { "key": "p2", "product": "Myrtle Cap", "maker": "Myrtle", "label": "runner-up" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: www.cpsc.gov/Recalls (consumer products), www.fda.gov (food, medicine, medical devices), www.nhtsa.gov/recalls (cars, tires, child seats).",
+    "Sources: 1 counted as independent (site-b.example), 0 opened. Also 1 from the maker. Discern did not check who owns them.",
+    "Newest page about the pick: 2026-08-30.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": { "shown": 1, "opened": 0, "stated": 1, "paid": 0, "maker": 1 },
+  "price": "28 USD at Shop A (verify at checkout)",
+  "table": {
+    "known": "We know 4 of 4 answers. 1 of them rests on a search result only.",
+    "bar_key": "█ rests on independent pages that were opened  ▒ rests on weaker evidence  │ from here on it is enough",
+    "key": "[1] one independent source, page opened. [maker] a page of the maker, no independent page opened. [search] seen only in a search result.",
+    "more": "",
+    "features": [
+      { "name": "Easy to adjust", "mark": "must", "enough": "1 wheel that a child can turn" },
+      { "name": "Cool in summer", "mark": "", "enough": "8 openings or more" }
+    ],
+    "products": [
+      {
+        "key": "p2",
+        "product": "Myrtle Cap",
+        "maker": "Myrtle",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "Easy to adjust", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "Myrtle Cap, easy to adjust: 4 good [1]. \"A child of six could turn it.\" site-a.example, 2026-10-05, opened." },
+          { "feature": "Cool in summer", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "Myrtle Cap, cool in summer: 3 meets [1]. \"Eight openings.\" site-b.example, 2026-09-12, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "35 USD"
+      },
+      {
+        "key": "p1",
+        "product": "Lotus Shell",
+        "maker": "Lotus",
+        "label": "not recommended",
+        "cells": [
+          { "feature": "Easy to adjust", "level": 3, "word": "meets", "tag": "search", "text": "3 meets [search]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "Lotus Shell, easy to adjust: 3 meets [search]. \"One wheel at the back.\" site-b.example, 2026-08-30, seen only in a search result." },
+          { "feature": "Cool in summer", "level": 4, "word": "good", "tag": "maker", "text": "4 good [maker]", "bar": 16, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░", "behind": "Lotus Shell, cool in summer: 4 good [maker]. \"Twelve openings.\" lotus.example, 2026-03-11, opened." }
+        ],
+        "limits": "1 of 1 met",
+        "price": "28 USD"
+      }
+    ],
+    "against": [
+      {
+        "rival": "p1",
+        "lines": [
+          "Myrtle Cap (runner-up) against Lotus Shell",
+          "  Maybe better: easy to adjust (Lotus Shell has only a search result)",
+          "  Maybe worse: cool in summer (Lotus Shell has only a page of the maker)"
+        ]
+      }
+    ]
+  },
+  "removed": [],
+  "note": ""
+}

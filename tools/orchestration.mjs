@@ -13,15 +13,15 @@
 // Contract boundary (the repeating bug-cluster lesson): subagent output is untrusted (LLM-produced), so
 // validateSubagentResult schema-validates every return against schemas/subagent-output.schema.json — which
 // $refs the recommendation-object $defs, so subagent and final contracts are one source of truth. Invalid
-// output is REJECTED; the orchestrator discards + records it (never fabricates around a gap). When no tier
-// is usable, or budgets are exhausted before any credible evidence, the honest terminal is
-// INSUFFICIENT_EVIDENCE / reason_code INSUFFICIENT_ACCESS — never a fabricated pick.
+// output is REJECTED (tools/returns.mjs still prints each recall and each broken limit in it), and a gap is
+// recorded, never fabricated around. When no tier is usable, or budgets are exhausted before any credible
+// evidence, the honest terminal is INSUFFICIENT_EVIDENCE / reason_code INSUFFICIENT_ACCESS — never a
+// fabricated pick.
 
 import { readFileSync } from "node:fs";
+import { createRequire } from "node:module";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import Ajv2020 from "ajv/dist/2020.js";
-import addFormats from "ajv-formats";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 
@@ -140,31 +140,38 @@ export function createGovernor(budgets = {}, universe = emptyUniverse()) {
 
 // --- Subagent output validation (the contract boundary) --------------------------------------------
 
-const ajv = new Ajv2020({ allErrors: true, strict: false });
-addFormats(ajv);
-const recSchema = JSON.parse(readFileSync(join(root, "schemas/recommendation-object.schema.json"), "utf8"));
-const subSchema = JSON.parse(readFileSync(join(root, "schemas/subagent-output.schema.json"), "utf8"));
-ajv.addSchema(recSchema); // registered under its $id so subSchema's cross-file $refs resolve.
-ajv.addSchema(subSchema);
-const SUB_ID = subSchema.$id;
-const subValidators = {
-  harvester: ajv.compile({ $ref: `${SUB_ID}#/$defs/harvester_output` }),
-  teardown: ajv.compile({ $ref: `${SUB_ID}#/$defs/teardown_output` }),
-  sourcing: ajv.compile({ $ref: `${SUB_ID}#/$defs/sourcing_output` }),
-};
+const KINDS = ["harvester", "teardown", "sourcing"];
+let subValidators;
+
+/**
+ * Loads the packages and compiles the schemas, one time and only when the first return is tested. So this file also loads
+ * without packages. require() and not import(), so that a test of a return gives its answer at once.
+ */
+function loadValidators() {
+  const require = createRequire(import.meta.url);
+  const [Ajv2020, addFormats] = [require("ajv/dist/2020.js"), require("ajv-formats")];
+  const ajv = new Ajv2020({ allErrors: true, strict: false });
+  addFormats(ajv);
+  const [recSchema, subSchema] = ["recommendation-object", "subagent-output"]
+    .map((name) => JSON.parse(readFileSync(join(root, "schemas", `${name}.schema.json`), "utf8")));
+  ajv.addSchema(recSchema); // registered under its $id so subSchema's cross-file $refs resolve.
+  ajv.addSchema(subSchema);
+  return Object.fromEntries(KINDS.map((kind) => [kind, ajv.compile({ $ref: `${subSchema.$id}#/$defs/${kind}_output` })]));
+}
 
 /**
  * Validate one subagent return against its envelope schema. Returns [] when valid, else a list of
  * violation strings. Fail-closed: an unknown subagent kind or a non-object payload is rejected before any
- * deref, so a misrouted or garbled return can never be silently accepted.
+ * deref, so a misrouted or garbled return can never be silently accepted. Throws MODULE_NOT_FOUND without packages.
  * @param {"harvester"|"teardown"|"sourcing"} kind
  * @param {object} payload
  */
 export function validateSubagentResult(kind, payload) {
-  const v = subValidators[kind];
-  if (!v) return [`unknown subagent kind "${kind}" (fail-closed)`];
+  if (!KINDS.includes(kind)) return [`unknown subagent kind "${kind}" (fail-closed)`];
   if (payload === null || typeof payload !== "object" || Array.isArray(payload))
     return [`subagent "${kind}" returned a non-object payload (fail-closed)`];
+  subValidators ??= loadValidators();
+  const v = subValidators[kind];
   if (v(payload)) return [];
   return (v.errors || []).map((e) => `${e.instancePath || "/"} ${e.message}`);
 }

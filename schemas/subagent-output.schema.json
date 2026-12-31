@@ -21,6 +21,11 @@
         "angles_swept": { "type": "array", "items": { "type": "string", "enum": ["roundup","requirement","community","catalog"] } }
       }
     },
+    "caveats": {
+      "description": "What the buyer must know about a page of this return, for example that a visitor's comment spoke to an AI agent. The main agent copies each one into caveats of the record.",
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
     "harvester_output": {
       "type": "object",
       "additionalProperties": false,
@@ -32,6 +37,7 @@
           "type": "array",
           "items": { "$ref": "recommendation-object.schema.json#/$defs/candidate" }
         },
+        "caveats": { "$ref": "#/$defs/caveats" },
         "search_universe_delta": { "$ref": "#/$defs/universe_delta" }
       },
       "allOf": [
@@ -52,6 +58,22 @@
           "type": "array",
           "items": { "$ref": "recommendation-object.schema.json#/$defs/shortlist_item" }
         },
+        "candidate_additions": {
+          "description": "Claims and limit results that the teardown found for a product. product and maker tie the entry to a candidate of the record; the product can also be new.",
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["product", "maker"],
+            "properties": {
+              "product": { "type": "string", "minLength": 1 },
+              "maker": { "type": "string", "minLength": 1 },
+              "evidence": { "type": "array", "items": { "$ref": "recommendation-object.schema.json#/$defs/evidence" } },
+              "filter_results": { "type": "array", "items": { "$ref": "recommendation-object.schema.json#/$defs/filter_result" } }
+            }
+          }
+        },
+        "caveats": { "$ref": "#/$defs/caveats" },
         "search_universe_delta": { "$ref": "#/$defs/universe_delta" }
       },
       "allOf": [
@@ -72,6 +94,11 @@
           "type": "array",
           "items": { "$ref": "recommendation-object.schema.json#/$defs/offer" }
         },
+        "candidate_additions": {
+          "description": "Only for a recall that a page names. The form is the one of a teardown return.",
+          "$ref": "#/$defs/teardown_output/properties/candidate_additions"
+        },
+        "caveats": { "$ref": "#/$defs/caveats" },
         "search_universe_delta": { "$ref": "#/$defs/universe_delta" }
       },
       "allOf": [

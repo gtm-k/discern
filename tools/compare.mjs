@@ -1,37 +1,38 @@
 // In-run candidate comparison model (Discern v2.1 — the ONLY place comparison logic lives).
 // (design: prd/discern/specs/2026-07-03-tui-candidate-comparison-design.md §4/§6a/§7.)
 //
-// buildComparison(rec) is a PURE function: no I/O, no rendering. It joins candidates[] <-> shortlist[]
-// by `product`, classifies each item's status from the RECORDED pick/runners_up (NOT by re-running the
-// decision engine), computes the four derived quality axes, and derives counts + dealbreaker_rules +
-// radar_default. The store writer persists the result as a sidecar (runs/<id>.compare.json) governed by
-// schemas/store-compare.schema.json; the Go viewer only plots it (never recomputes a score or a cut).
+// buildComparison(result) is a PURE function: no I/O, no rendering. It takes the result of evaluate (rules.mjs) and reads
+// only its view: one row for each product, with the values that the report shows. It works out the four quality axes,
+// the status of each product, the counts, dealbreaker_rules and radar_default. The store writer persists the result as a
+// sidecar (runs/<id>.compare.json) governed by schemas/store-compare.schema.json; the Go viewer only plots it (never
+// recomputes a score or a cut).
 //
-// Disqualification is single-sourced via disqualify.mjs (shared with decision.mjs + render.mjs), so the
-// engine, the prose grid, and this tableau can never disagree on what a dealbreaker removes.
+// What is removed, and why, comes from the view (derive.mjs), as in the report and in the features file. So these outputs
+// can never disagree on it.
 
-import { isDisqualified, disqualifyReason } from "./disqualify.mjs";
+import { fileText, quoted } from "./clean.mjs";
+import { signedNeed } from "./lines.mjs";
 
 /** A valid record element: a plain object, not null and not an array. Filters untrusted input. */
 const isRecord = (o) => !!o && typeof o === "object" && !Array.isArray(o);
 
+/** The record is fine, but no comparison can be made from it. The message is a reason for a person. */
+export class ComparisonUnavailable extends Error {}
+
 /**
- * Fail closed on non-unique product display names. The comparison join model keys on `product`
- * (a shortlist_item carries no maker to disambiguate), so a duplicate would silently mis-attribute
- * fundamentals/clean or emit two picks from one recorded pick. Refuse to build rather than launder
- * an ambiguous comparison — consistent with the store's "refuse a malformed object" posture.
+ * Fail closed on a missing or repeated product name, and on a name that fits no product. The viewer finds a row by its
+ * name and refuses a file in which two are equal, and a row for a name that fits no product cannot be made. The names of
+ * the view count, before a maker or a number was added to them.
  */
-function assertUniqueProducts(items, label) {
-  const seen = new Set();
-  for (const it of items) {
-    const p = typeof it.product === "string" ? it.product : "";
-    if (seen.has(p)) {
-      throw new Error(
-        `compare: refusing to build — non-unique ${label} product ${JSON.stringify(p)} cannot be joined unambiguously`
-      );
-    }
-    seen.add(p);
-  }
+function assertNamesFit({ products, references }) {
+  const names = products.map((product) => product.name);
+  const twice = names.find((name, i) => name && names.indexOf(name) !== i);
+  if (twice !== undefined) throw new ComparisonUnavailable(`more than one product has the name ${quoted(twice)}`);
+  if (names.includes("")) throw new ComparisonUnavailable("a product has no name");
+  const lists = [["pick", [references.pick].filter(Boolean)], ["runner-up", references.runners_up], ["shortlist entry", references.shortlist]];
+  for (const [what, list] of lists)
+    for (const { state, shown } of list)
+      if (state !== "resolved") throw new ComparisonUnavailable(`the ${what} ${quoted(shown)} does not fit one product of this run`);
 }
 
 /** The four fixed comparison axes (Phase 1 evidence-quality aggregates). Constant across every run. */
@@ -42,14 +43,8 @@ export const AXES = ["fundamentals", "consensus", "evidence", "clean"];
 // item (§6a) instead of penalizing its Clean score.
 export const CLEAN_PENALTY = { recall: 0.5, defect: 0.25, reliability: 0.25, dissent: 0.15, other: 0.1 };
 
-/** Mean of a candidate's numeric evidence[].claim_confidence (schema guarantees >=1). 0 if none numeric. */
-function meanConfidence(candidate) {
-  const vals = (Array.isArray(candidate?.evidence) ? candidate.evidence : [])
-    .map((e) => (isRecord(e) ? e.claim_confidence : undefined))
-    .filter((c) => typeof c === "number" && Number.isFinite(c));
-  if (!vals.length) return 0;
-  return vals.reduce((a, b) => a + b, 0) / vals.length;
-}
+/** Mean of the shown confidence of a product's claims. A claim without a value counts as 0, and no claim gives 0. */
+const meanConfidence = ({ evidence }) => (evidence.length ? evidence.reduce((sum, one) => sum + (one.confidence.shown ?? 0), 0) / evidence.length : 0);
 
 /**
  * Clean score = clamp(1 - Σ penalty(kind), 0, 1) over a shortlist item's counterevidence[].
@@ -67,14 +62,13 @@ export function cleanScore(counterevidence) {
 }
 
 /**
- * Map a disqualified item's reason to the specific dealbreaker RULE it violated (design D3). The data
- * carries no structured link, so compute it honestly and NEVER fabricate:
+ * Map the reason of an old entry to the specific dealbreaker RULE it violated (design D3). Such an entry carries
+ * no structured link, so compute it honestly and NEVER fabricate:
  *   - exactly one rule -> that rule;
  *   - otherwise the rule whose lowercased tokens best overlap the reason detail;
  *   - no rules, or no overlap when ambiguous -> null.
  */
-function matchDealbreakerRule(reason, rules) {
-  const list = (Array.isArray(rules) ? rules : []).filter((r) => typeof r === "string" && r.length);
+function matchDealbreakerRule(reason, list) {
   if (list.length === 0) return null;
   if (list.length === 1) return list[0];
   if (typeof reason !== "string" || !reason.length) return null;
@@ -91,115 +85,71 @@ function matchDealbreakerRule(reason, rules) {
 }
 
 /**
- * Classify one item's status from the RECORDED recommendation (design D1/§7). Disqualified is checked
- * FIRST so a structurally-excluded item never masquerades as pick/eligible.
- *   disqualified > pick > runner_up > eligible (shortlisted) > not_shortlisted.
+ * The words of the limit that removed a product. A recall breaks none, and neither does an entry that fits no limit. Only a
+ * dealbreaker of the older kind, in the counterevidence, finds its limit by the words of its detail.
+ * The rule must belong to the entry that gave the reason, so the view holds its words and nobody looks for it a second time.
  */
-function classify(product, shortlistItem, rec) {
-  if (isDisqualified(shortlistItem?.counterevidence)) return "disqualified";
-  if (isRecord(rec.pick) && rec.pick.product === product) return "pick";
-  const runners = Array.isArray(rec.runners_up) ? rec.runners_up : [];
-  if (runners.some((r) => isRecord(r) && r.product === product)) return "runner_up";
-  if (shortlistItem) return "eligible"; // shortlisted (has a fundamentals card) but not the pick/runner-up
-  return "not_shortlisted";
+function brokenRule({ limit, old_words }, rules) {
+  if (limit) return fileText(limit.rule);
+  return old_words === null ? null : matchDealbreakerRule(old_words, rules);
 }
 
 // Canonical emit order: pick -> runner_up -> eligible -> not_shortlisted -> disqualified (removed last).
 const STATUS_ORDER = { pick: 0, runner_up: 1, eligible: 2, not_shortlisted: 3, disqualified: 4 };
 
 /**
- * Build the comparison sidecar model from a Recommendation Object. Pure; never throws on a schema-valid
- * object and degrades gracefully (skips malformed elements) on a malformed one. The `id` field is left
- * empty for the store writer to stamp.
- * @param {object} rec - a Recommendation Object.
+ * Build the comparison sidecar model from the result of evaluate. Pure. Throws ComparisonUnavailable if the names of the
+ * record cannot be joined. The `id` field is left empty for the store writer to stamp. All text in the result is clean
+ * (fileText).
  */
-export function buildComparison(rec) {
-  const r = isRecord(rec) ? rec : {};
-  const candidates = (Array.isArray(r.candidates) ? r.candidates : []).filter(isRecord);
-  const shortlist = (Array.isArray(r.shortlist) ? r.shortlist : []).filter(isRecord);
-  // Fail closed BEFORE any joining if product display names collide (Codex review, high) — the
-  // join keys on `product` and, with no maker on a shortlist item, cannot disambiguate duplicates.
-  assertUniqueProducts(candidates, "candidate");
-  assertUniqueProducts(shortlist, "shortlist");
+export function buildComparison({ view, state, policy }) {
+  assertNamesFit(view);
+  const dealbreaker_rules = view.limits.filter((limit) => limit.kind === "dealbreaker").map((limit) => fileText(limit.rule));
+  const removals = new Map(view.removed.map((one) => [one.key, one]));
+  const runners = view.references.runners_up.map((one) => one.key);
 
-  // Fail closed on dangling cross-references (Codex review, high): the rec schema does not
-  // enforce that shortlist / pick / runners_up products resolve to a candidate, but the
-  // comparison is built by iterating candidates — a dangling reference would silently drop the
-  // recorded pick or mislabel rows. Refuse rather than ship a panel that contradicts the record.
-  const candidateProducts = new Set(candidates.map((c) => (typeof c.product === "string" ? c.product : "")));
-  const requireCandidate = (product, label) => {
-    if (!candidateProducts.has(product)) {
-      throw new Error(`compare: refusing to build — ${label} product ${JSON.stringify(product)} is not among the candidates`);
-    }
+  /** Removed is tested first, and a finalist is the pick only if the report shows it as one. */
+  const statusOf = ({ key, shortlist }) => {
+    if (removals.has(key)) return "disqualified";
+    if (view.finalists.includes(key)) return policy === "pick" ? "pick" : "eligible";
+    if (runners.includes(key)) return "runner_up";
+    return shortlist.length ? "eligible" : "not_shortlisted";
   };
-  for (const s of shortlist) requireCandidate(typeof s.product === "string" ? s.product : "", "shortlist");
-  if (isRecord(r.pick)) requireCandidate(typeof r.pick.product === "string" ? r.pick.product : "", "pick");
-  for (const ru of Array.isArray(r.runners_up) ? r.runners_up : []) {
-    if (isRecord(ru)) requireCandidate(typeof ru.product === "string" ? ru.product : "", "runner-up");
-  }
 
-  const shortByProduct = new Map(shortlist.map((s) => [s.product, s]));
+  // Normalization scope (design §4): the max is taken over the products that were not removed, so a
+  // removed one — even one with the highest recurrence — can never distort the radar's consensus scale.
+  const inUse = view.products.filter(({ key }) => !removals.has(key));
+  const maxRecurrence = Math.max(0, ...inUse.map((product) => product.sources.shown));
 
-  const need = typeof r.framed_requirements?.need === "string" ? r.framed_requirements.need : "";
-  const dealbreaker_rules = (Array.isArray(r.framed_requirements?.dealbreakers)
-    ? r.framed_requirements.dealbreakers : []).filter((d) => typeof d === "string");
-
-  // First pass: classify + gather raw axis inputs, joining candidate <-> shortlist by product.
-  const prelim = candidates.map((c) => {
-    const product = typeof c.product === "string" ? c.product : "";
-    const sItem = shortByProduct.get(product);
-    const status = classify(product, sItem, r);
-    const disq = status === "disqualified";
-    const raw = c.recurrence_over_clusters;
+  const items = view.products.map((product) => {
+    const removal = removals.get(product.key);
+    const { shown } = product.sources;
     return {
-      product,
-      maker: typeof c.maker === "string" ? c.maker : "",
-      status,
-      disq,
-      reason: disq ? disqualifyReason(sItem?.counterevidence) : null,
-      durable_unresolved: c.durable_ids?.unresolved === true,
-      fundamentals: typeof sItem?.fundamentals_card?.fundamentals_score === "number"
-        ? sItem.fundamentals_card.fundamentals_score : null,
-      consensus_raw: typeof raw === "number" && Number.isFinite(raw) ? raw : 0,
-      evidence: meanConfidence(c),
-      clean: disq ? null : (sItem ? cleanScore(sItem.counterevidence) : null),
+      product: fileText(product.shown),
+      maker: fileText(product.maker),
+      status: statusOf(product),
+      disqualified_reason: removal ? fileText(removal.text) : null,
+      dealbreaker_rule: removal ? brokenRule(removal, dealbreaker_rules) : null,
+      durable_unresolved: product.id_unresolved,
+      scores: {
+        fundamentals: product.score, // null when not shortlisted (honesty rule §4) — never 0
+        consensus_raw: shown, // always present; the tableau shows the raw count
+        consensus_norm: removal ? null : (maxRecurrence > 0 ? shown / maxRecurrence : 0),
+        evidence: meanConfidence(product),
+        // An empty list means "looked, found nothing". No list means that nobody recorded a look: not a 1.0.
+        clean: !removal && product.counterevidence !== null ? cleanScore(product.counterevidence) : null,
+      },
     };
   });
-
-  // Normalization scope (design §4): the max is taken over the ELIGIBLE (non-disqualified) set only, so a
-  // removed item — even one with the highest recurrence — can never distort the radar's consensus scale.
-  const eligibleRaw = prelim.filter((p) => !p.disq).map((p) => p.consensus_raw);
-  const maxRecurrence = eligibleRaw.length ? Math.max(...eligibleRaw) : 0;
-
-  const items = prelim.map((p) => ({
-    product: p.product,
-    maker: p.maker,
-    status: p.status,
-    disqualified_reason: p.disq ? p.reason : null,
-    dealbreaker_rule: p.disq ? matchDealbreakerRule(p.reason, dealbreaker_rules) : null,
-    durable_unresolved: p.durable_unresolved,
-    scores: {
-      fundamentals: p.fundamentals, // null when not shortlisted (honesty rule §4) — never 0
-      consensus_raw: p.consensus_raw, // always present; the tableau shows the raw count
-      consensus_norm: p.disq ? null : (maxRecurrence > 0 ? p.consensus_raw / maxRecurrence : 0),
-      evidence: p.evidence,
-      clean: p.clean, // null when disqualified OR not shortlisted (no counterevidence data)
-    },
-  }));
-
-  // Canonical order (design §5.1): pick -> runner_up -> eligible -> not_shortlisted -> removed(last).
   items.sort((a, b) => STATUS_ORDER[a.status] - STATUS_ORDER[b.status]);
 
-  const considered = prelim.length;
-  const removed = prelim.filter((p) => p.disq).length;
-  const eligible = considered - removed;
-
-  // radar_default (design §5.6): [pick, rival], rival = highest-fundamentals eligible, non-pick,
-  // non-disqualified item (null fundamentals sort last / excluded). No pick or <2 such items -> <2
-  // series and the Go viewer disables the radar. Disqualified items are NEVER in a series.
+  // radar_default (design §5.6): [pick, rival], rival = highest-fundamentals non-pick item that was not removed (one
+  // without a score is no rival). No pick or no rival -> <2 series and the Go viewer disables the radar. A pick without
+  // a score (a light run, or a pick that is not shortlisted) gives NO series: the viewer refuses a file
+  // that asks it to plot a missing score, and the rival alone would stand in the place of the pick.
   const series = [];
   const pickItem = items.find((it) => it.status === "pick");
-  if (pickItem) {
+  if (pickItem && pickItem.scores.fundamentals !== null) {
     series.push(pickItem.product);
     const rival = items
       .filter((it) => it.status !== "pick" && it.status !== "disqualified" && it.scores.fundamentals !== null)
@@ -209,10 +159,10 @@ export function buildComparison(rec) {
 
   return {
     id: "", // stamped by the store writer (recordRun / rebuildIndex)
-    need,
+    need: signedNeed(view.need, state),
     axes: [...AXES],
     dealbreaker_rules,
-    counts: { considered, eligible, removed },
+    counts: { considered: items.length, eligible: inUse.length, removed: items.length - inUse.length },
     radar_default: { series },
     items,
   };

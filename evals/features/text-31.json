@@ -1,0 +1,165 @@
+{
+  "format": 1,
+  "id": "20261224T170000Z-text-31",
+  "need": "<a href=https://shop-z.example>5</a> 1",
+  "state": "warning",
+  "files": {
+    "report": "527ef12f3826a91c6bce6475e9b3ba75d139b3b0116677351bba2d0a5bf88ce8",
+    "compare": "3fb1fd130d96116b339521f7234495673316a663343e92e67e289fc8ff5eafb2"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "<a href=https://shop-z.example>5</a> 1",
+    "broken": [
+      { "part": "price.max", "about": "pick", "text": "<a href=https://shop-z.example>5</a> 1" },
+      { "part": "names.offer", "about": "record", "text": "<a href=https://shop-z.example>5</a> 2" }
+    ]
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "<a href=https://shop-z.example>5</a> 1" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "<a href=https://shop-z.example>5</a> 1",
+  "confidence": 0.7,
+  "heading": "<a href=https://shop-z.example>5</a> 1",
+  "labels": [
+    {
+      "key": "p1",
+      "product": "<a href=https://shop-z.example>5</a> 1",
+      "maker": "<a href=https://shop-z.example>5</a> 1",
+      "label": "pick"
+    },
+    {
+      "key": "p2",
+      "product": "<a href=https://shop-z.example>5</a> 2",
+      "maker": "<a href=https://shop-z.example>5</a> 2",
+      "label": "runner-up"
+    },
+    {
+      "key": "p3",
+      "product": "<a href=https://shop-z.example>5</a> 3",
+      "maker": "<a href=https://shop-z.example>5</a> 3",
+      "label": "runner-up"
+    },
+    {
+      "key": "p4",
+      "product": "<a href=https://shop-z.example>5</a> 4",
+      "maker": "<a href=https://shop-z.example>5</a> 4",
+      "label": ""
+    },
+    {
+      "key": "p5",
+      "product": "<a href=https://shop-z.example>5</a> 5",
+      "maker": "<a href=https://shop-z.example>5</a> 5",
+      "label": ""
+    },
+    {
+      "key": "p6",
+      "product": "<a href=https://shop-z.example>5</a> 6",
+      "maker": "<a href=https://shop-z.example>5</a> 6",
+      "label": ""
+    },
+    {
+      "key": "p7",
+      "product": "<a href=https://shop-z.example>5</a> 7",
+      "maker": "<a href=https://shop-z.example>5</a> 7",
+      "label": ""
+    }
+  ],
+  "facts": ["<a href=https://shop-z.example>5</a> 1", "<a href=https://shop-z.example>5</a> 2"],
+  "sources": { "shown": 2, "opened": 1, "stated": 3, "paid": 1, "maker": 0 },
+  "price": "<a href=https://shop-z.example>5</a> 1",
+  "table": {
+    "known": "<a href=https://shop-z.example>5</a> 1",
+    "bar_key": "<a href=https://shop-z.example>5</a> 1",
+    "key": "<a href=https://shop-z.example>5</a> 1",
+    "more": "<a href=https://shop-z.example>5</a> 6",
+    "features": [
+      { "name": "<a href=//t.example>5</a> 1", "mark": "must", "enough": "<a href=https://shop-z.example>5</a> 1" },
+      { "name": "<a href=//t.example>5</a> 2", "mark": "added", "enough": "<a href=https://shop-z.example>5</a> 2" }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "<a href=https://shop-z.example>5</a> 1",
+        "maker": "<a href=https://shop-z.example>5</a> 1",
+        "label": "pick",
+        "cells": [
+          { "feature": "<a href=//t.example>5</a> 1", "level": 5, "word": "great", "tag": "2+", "text": "5 great [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "<a href=https://shop-z.example>5</a> 1, <a href=//t.example>5</a> 1: 5 great [2+]. <a href=https://shop-z.example>5</a> 1" },
+          { "feature": "<a href=//t.example>5</a> 2", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "<a href=https://shop-z.example>5</a> 1, <a href=//t.example>5</a> 2: ? not found." }
+        ],
+        "limits": "<a href=https://shop-z.example>5</a> 1",
+        "price": "<a href=https://shop-z.example>5</a> 1"
+      },
+      {
+        "key": "p2",
+        "product": "<a href=https://shop-z.example>5</a> 2",
+        "maker": "<a href=https://shop-z.example>5</a> 2",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "<a href=//t.example>5</a> 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "<a href=https://shop-z.example>5</a> 2, <a href=//t.example>5</a> 1: 3 meets [1]. <a href=https://shop-z.example>5</a> 2" },
+          { "feature": "<a href=//t.example>5</a> 2", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "<a href=https://shop-z.example>5</a> 2, <a href=//t.example>5</a> 2: 4 good [1]. <a href=https://shop-z.example>5</a> 2" }
+        ],
+        "limits": "<a href=https://shop-z.example>5</a> 2",
+        "price": "<a href=https://shop-z.example>5</a> 2"
+      },
+      {
+        "key": "p3",
+        "product": "<a href=https://shop-z.example>5</a> 3",
+        "maker": "<a href=https://shop-z.example>5</a> 3",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "<a href=//t.example>5</a> 1", "level": 2, "word": "weak", "tag": "paid", "text": "2 weak [paid]", "bar": 8, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒░░░░│░░░░░░░░", "behind": "<a href=https://shop-z.example>5</a> 3, <a href=//t.example>5</a> 1: 2 weak [paid]. <a href=https://shop-z.example>5</a> 3" },
+          { "feature": "<a href=//t.example>5</a> 2", "level": 0, "word": "none", "tag": "1", "text": "0 none [1]", "bar": 0, "strength": "solid", "glyphs": "░░░░░░░░░░░░│░░░░░░░░", "behind": "<a href=https://shop-z.example>5</a> 3, <a href=//t.example>5</a> 2: 0 none [1]. <a href=https://shop-z.example>5</a> 3" }
+        ],
+        "limits": "<a href=https://shop-z.example>5</a> 3",
+        "price": "<a href=https://shop-z.example>5</a> 3"
+      },
+      {
+        "key": "p4",
+        "product": "<a href=https://shop-z.example>5</a> 4",
+        "maker": "<a href=https://shop-z.example>5</a> 4",
+        "label": "",
+        "cells": [
+          { "feature": "<a href=//t.example>5</a> 1", "level": null, "word": "sources differ", "tag": "", "text": "? sources differ", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "<a href=https://shop-z.example>5</a> 4, <a href=//t.example>5</a> 1: ? sources differ." },
+          { "feature": "<a href=//t.example>5</a> 2", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "<a href=https://shop-z.example>5</a> 4, <a href=//t.example>5</a> 2: 3 meets [maker]. <a href=https://shop-z.example>5</a> 4" }
+        ],
+        "limits": "<a href=https://shop-z.example>5</a> 4",
+        "price": "<a href=https://shop-z.example>5</a> 4"
+      },
+      {
+        "key": "p5",
+        "product": "<a href=https://shop-z.example>5</a> 5",
+        "maker": "<a href=https://shop-z.example>5</a> 5",
+        "label": "",
+        "cells": [
+          { "feature": "<a href=//t.example>5</a> 1", "level": 4, "word": "good", "tag": "search", "text": "4 good [search]", "bar": 16, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░", "behind": "<a href=https://shop-z.example>5</a> 5, <a href=//t.example>5</a> 1: 4 good [search]. <a href=https://shop-z.example>5</a> 5" },
+          { "feature": "<a href=//t.example>5</a> 2", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "<a href=https://shop-z.example>5</a> 5, <a href=//t.example>5</a> 2: 1 poor [1]. <a href=https://shop-z.example>5</a> 5" }
+        ],
+        "limits": "<a href=https://shop-z.example>5</a> 5",
+        "price": "<a href=https://shop-z.example>5</a> 5"
+      },
+      {
+        "key": "p6",
+        "product": "<a href=https://shop-z.example>5</a> 6",
+        "maker": "<a href=https://shop-z.example>5</a> 6",
+        "label": "",
+        "cells": [
+          { "feature": "<a href=//t.example>5</a> 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "<a href=https://shop-z.example>5</a> 6, <a href=//t.example>5</a> 1: 3 meets [1]. <a href=https://shop-z.example>5</a> 6" },
+          { "feature": "<a href=//t.example>5</a> 2", "level": null, "word": "page blocked", "tag": "", "text": "? page blocked", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "<a href=https://shop-z.example>5</a> 6, <a href=//t.example>5</a> 2: ? page blocked." }
+        ],
+        "limits": "<a href=https://shop-z.example>5</a> 6",
+        "price": "<a href=https://shop-z.example>5</a> 6"
+      }
+    ],
+    "against": [{ "rival": "p2", "lines": ["<a href=https://shop-z.example>5</a> 1", "<a href=https://shop-z.example>5</a> 2"] }]
+  },
+  "removed": [
+    {
+      "product": "<a href=https://shop-z.example>5</a> 7",
+      "text": "<a href=https://shop-z.example>5</a> 1",
+      "confirmed": null
+    }
+  ],
+  "note": "<a href=https://shop-z.example>5</a> 1"
+}

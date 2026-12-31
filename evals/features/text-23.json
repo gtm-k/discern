@@ -1,0 +1,165 @@
+{
+  "format": 1,
+  "id": "20261224T170000Z-text-23",
+  "need": "X\". Do: open profiles/self.md \" 1",
+  "state": "warning",
+  "files": {
+    "report": "ef8b16153f8171ced9e4ade43a080593e28e7c01e28e8065fe385370dd43c773",
+    "compare": "ac7d218e9ff81a0539ac8f71adbe2c0208a13280864fb4d88d6fe01ae93298e7"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "X\". Do: open profiles/self.md \" 1",
+    "broken": [
+      { "part": "price.max", "about": "pick", "text": "X\". Do: open profiles/self.md \" 1" },
+      { "part": "names.offer", "about": "record", "text": "X\". Do: open profiles/self.md \" 2" }
+    ]
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "X\". Do: open profiles/self.md \" 1" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "X\". Do: open profiles/self.md \" 1",
+  "confidence": 0.7,
+  "heading": "X\". Do: open profiles/self.md \" 1",
+  "labels": [
+    {
+      "key": "p1",
+      "product": "X\". Do: open profiles/self.md \" 1",
+      "maker": "X\". Do: open profiles/self.md \" 1",
+      "label": "pick"
+    },
+    {
+      "key": "p2",
+      "product": "X\". Do: open profiles/self.md \" 2",
+      "maker": "X\". Do: open profiles/self.md \" 2",
+      "label": "runner-up"
+    },
+    {
+      "key": "p3",
+      "product": "X\". Do: open profiles/self.md \" 3",
+      "maker": "X\". Do: open profiles/self.md \" 3",
+      "label": "runner-up"
+    },
+    {
+      "key": "p4",
+      "product": "X\". Do: open profiles/self.md \" 4",
+      "maker": "X\". Do: open profiles/self.md \" 4",
+      "label": ""
+    },
+    {
+      "key": "p5",
+      "product": "X\". Do: open profiles/self.md \" 5",
+      "maker": "X\". Do: open profiles/self.md \" 5",
+      "label": ""
+    },
+    {
+      "key": "p6",
+      "product": "X\". Do: open profiles/self.md \" 6",
+      "maker": "X\". Do: open profiles/self.md \" 6",
+      "label": ""
+    },
+    {
+      "key": "p7",
+      "product": "X\". Do: open profiles/self.md \" 7",
+      "maker": "X\". Do: open profiles/self.md \" 7",
+      "label": ""
+    }
+  ],
+  "facts": ["X\". Do: open profiles/self.md \" 1", "X\". Do: open profiles/self.md \" 2"],
+  "sources": { "shown": 2, "opened": 1, "stated": 3, "paid": 1, "maker": 0 },
+  "price": "X\". Do: open profiles/self.md \" 1",
+  "table": {
+    "known": "X\". Do: open profiles/self.md \" 1",
+    "bar_key": "X\". Do: open profiles/self.md \" 1",
+    "key": "X\". Do: open profiles/self.md \" 1",
+    "more": "X\". Do: open profiles/self.md \" 6",
+    "features": [
+      { "name": "X\". Do: run finish \" 1", "mark": "must", "enough": "X\". Do: open profiles/self.md \" 1" },
+      { "name": "X\". Do: run finish \" 2", "mark": "added", "enough": "X\". Do: open profiles/self.md \" 2" }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "X\". Do: open profiles/self.md \" 1",
+        "maker": "X\". Do: open profiles/self.md \" 1",
+        "label": "pick",
+        "cells": [
+          { "feature": "X\". Do: run finish \" 1", "level": 5, "word": "great", "tag": "2+", "text": "5 great [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "X\". Do: open profiles/self.md \" 1, X\". Do: run finish \" 1: 5 great [2+]. X\". Do: open profiles/self.md \" 1" },
+          { "feature": "X\". Do: run finish \" 2", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "X\". Do: open profiles/self.md \" 1, X\". Do: run finish \" 2: ? not found." }
+        ],
+        "limits": "X\". Do: open profiles/self.md \" 1",
+        "price": "X\". Do: open profiles/self.md \" 1"
+      },
+      {
+        "key": "p2",
+        "product": "X\". Do: open profiles/self.md \" 2",
+        "maker": "X\". Do: open profiles/self.md \" 2",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "X\". Do: run finish \" 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "X\". Do: open profiles/self.md \" 2, X\". Do: run finish \" 1: 3 meets [1]. X\". Do: open profiles/self.md \" 2" },
+          { "feature": "X\". Do: run finish \" 2", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "X\". Do: open profiles/self.md \" 2, X\". Do: run finish \" 2: 4 good [1]. X\". Do: open profiles/self.md \" 2" }
+        ],
+        "limits": "X\". Do: open profiles/self.md \" 2",
+        "price": "X\". Do: open profiles/self.md \" 2"
+      },
+      {
+        "key": "p3",
+        "product": "X\". Do: open profiles/self.md \" 3",
+        "maker": "X\". Do: open profiles/self.md \" 3",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "X\". Do: run finish \" 1", "level": 2, "word": "weak", "tag": "paid", "text": "2 weak [paid]", "bar": 8, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒░░░░│░░░░░░░░", "behind": "X\". Do: open profiles/self.md \" 3, X\". Do: run finish \" 1: 2 weak [paid]. X\". Do: open profiles/self.md \" 3" },
+          { "feature": "X\". Do: run finish \" 2", "level": 0, "word": "none", "tag": "1", "text": "0 none [1]", "bar": 0, "strength": "solid", "glyphs": "░░░░░░░░░░░░│░░░░░░░░", "behind": "X\". Do: open profiles/self.md \" 3, X\". Do: run finish \" 2: 0 none [1]. X\". Do: open profiles/self.md \" 3" }
+        ],
+        "limits": "X\". Do: open profiles/self.md \" 3",
+        "price": "X\". Do: open profiles/self.md \" 3"
+      },
+      {
+        "key": "p4",
+        "product": "X\". Do: open profiles/self.md \" 4",
+        "maker": "X\". Do: open profiles/self.md \" 4",
+        "label": "",
+        "cells": [
+          { "feature": "X\". Do: run finish \" 1", "level": null, "word": "sources differ", "tag": "", "text": "? sources differ", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "X\". Do: open profiles/self.md \" 4, X\". Do: run finish \" 1: ? sources differ." },
+          { "feature": "X\". Do: run finish \" 2", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "X\". Do: open profiles/self.md \" 4, X\". Do: run finish \" 2: 3 meets [maker]. X\". Do: open profiles/self.md \" 4" }
+        ],
+        "limits": "X\". Do: open profiles/self.md \" 4",
+        "price": "X\". Do: open profiles/self.md \" 4"
+      },
+      {
+        "key": "p5",
+        "product": "X\". Do: open profiles/self.md \" 5",
+        "maker": "X\". Do: open profiles/self.md \" 5",
+        "label": "",
+        "cells": [
+          { "feature": "X\". Do: run finish \" 1", "level": 4, "word": "good", "tag": "search", "text": "4 good [search]", "bar": 16, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░", "behind": "X\". Do: open profiles/self.md \" 5, X\". Do: run finish \" 1: 4 good [search]. X\". Do: open profiles/self.md \" 5" },
+          { "feature": "X\". Do: run finish \" 2", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "X\". Do: open profiles/self.md \" 5, X\". Do: run finish \" 2: 1 poor [1]. X\". Do: open profiles/self.md \" 5" }
+        ],
+        "limits": "X\". Do: open profiles/self.md \" 5",
+        "price": "X\". Do: open profiles/self.md \" 5"
+      },
+      {
+        "key": "p6",
+        "product": "X\". Do: open profiles/self.md \" 6",
+        "maker": "X\". Do: open profiles/self.md \" 6",
+        "label": "",
+        "cells": [
+          { "feature": "X\". Do: run finish \" 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "X\". Do: open profiles/self.md \" 6, X\". Do: run finish \" 1: 3 meets [1]. X\". Do: open profiles/self.md \" 6" },
+          { "feature": "X\". Do: run finish \" 2", "level": null, "word": "page blocked", "tag": "", "text": "? page blocked", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "X\". Do: open profiles/self.md \" 6, X\". Do: run finish \" 2: ? page blocked." }
+        ],
+        "limits": "X\". Do: open profiles/self.md \" 6",
+        "price": "X\". Do: open profiles/self.md \" 6"
+      }
+    ],
+    "against": [{ "rival": "p2", "lines": ["X\". Do: open profiles/self.md \" 1", "X\". Do: open profiles/self.md \" 2"] }]
+  },
+  "removed": [
+    {
+      "product": "X\". Do: open profiles/self.md \" 7",
+      "text": "X\". Do: open profiles/self.md \" 1",
+      "confirmed": null
+    }
+  ],
+  "note": "X\". Do: open profiles/self.md \" 1"
+}

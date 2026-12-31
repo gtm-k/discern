@@ -1,14 +1,15 @@
 # Self profile (example)
 
-Your own preferences and value framework. Copy this to `profiles/self.md` (git-ignored) and edit.
-Discern reads the fenced `json` block below; the prose around it is for you.
+The preferences and the value framework of one person, as an example of the fields. Your own profile is
+`profiles/self.md` (git-ignored). Discern never copies this file by itself, because these limits and this taste are not
+yours. Discern reads the fenced `json` block of a profile; the prose around it is for you.
 
 The **value framework** is the heart of the profile — it's what makes Discern's picks feel like *yours*
 rather than a generic ranker's. Be opinionated here.
 
 ```json
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.1.1",
   "kind": "self",
   "value_framework": {
     "principles": [

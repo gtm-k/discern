@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "id": "20261224T160000Z-night-light-for-a-hall",
+  "need": "Night light for a hall",
+  "state": "warning",
+  "files": { "report": "8d9779c2a70d8494284cb56f7e95e7f9dbe2b84424e5765c5cde4461d96fab97", "compare": null },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "WARNING: Discern could not test this record.",
+    "broken": [{ "part": "check.failed", "about": "pick", "text": "Discern could not test this record." }]
+  },
+  "outcome": { "code": "RECOMMEND", "words": "Not tested" },
+  "policy": "failed",
+  "withheld": true,
+  "pick": null,
+  "confidence": null,
+  "heading": "Not tested: Ivy Night Light",
+  "labels": null,
+  "facts": [],
+  "sources": null,
+  "price": null,
+  "table": null,
+  "removed": [],
+  "note": "Discern could not test this record."
+}

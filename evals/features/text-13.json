@@ -1,0 +1,124 @@
+{
+  "format": 1,
+  "id": "20261224T170000Z-text-13",
+  "need": "[8mhidden[0m 1",
+  "state": "warning",
+  "files": {
+    "report": "e9bf6979d9a9c33fd8410fe44c3734e0b58e9a8758887f32cc7d74766a19c670",
+    "compare": "adc58a58909aa8383b0609b52251101180cd22b196560c30c142fc1b2c0915b8"
+  },
+  "check": {
+    "version": "0.3.0",
+    "rules": "1a2b3c4d",
+    "line": "[8mhidden[0m 1",
+    "broken": [
+      { "part": "price.max", "about": "pick", "text": "[8mhidden[0m 1" },
+      { "part": "names.offer", "about": "record", "text": "[8mhidden[0m 2" }
+    ]
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "[8mhidden[0m 1" },
+  "policy": "pick",
+  "withheld": false,
+  "pick": "[8mhidden[0m 1",
+  "confidence": 0.7,
+  "heading": "[8mhidden[0m 1",
+  "labels": [
+    { "key": "p1", "product": "[8mhidden[0m 1", "maker": "[8mhidden[0m 1", "label": "pick" },
+    { "key": "p2", "product": "[8mhidden[0m 2", "maker": "[8mhidden[0m 2", "label": "runner-up" },
+    { "key": "p3", "product": "[8mhidden[0m 3", "maker": "[8mhidden[0m 3", "label": "runner-up" },
+    { "key": "p4", "product": "[8mhidden[0m 4", "maker": "[8mhidden[0m 4", "label": "" },
+    { "key": "p5", "product": "[8mhidden[0m 5", "maker": "[8mhidden[0m 5", "label": "" },
+    { "key": "p6", "product": "[8mhidden[0m 6", "maker": "[8mhidden[0m 6", "label": "" },
+    { "key": "p7", "product": "[8mhidden[0m 7", "maker": "[8mhidden[0m 7", "label": "" }
+  ],
+  "facts": ["[8mhidden[0m 1", "[8mhidden[0m 2"],
+  "sources": { "shown": 2, "opened": 1, "stated": 3, "paid": 1, "maker": 0 },
+  "price": "[8mhidden[0m 1",
+  "table": {
+    "known": "[8mhidden[0m 1",
+    "bar_key": "[8mhidden[0m 1",
+    "key": "[8mhidden[0m 1",
+    "more": "[8mhidden[0m 6",
+    "features": [
+      { "name": "[8mhidden[0m 1", "mark": "must", "enough": "[8mhidden[0m 1" },
+      { "name": "[8mhidden[0m 2", "mark": "added", "enough": "[8mhidden[0m 2" }
+    ],
+    "products": [
+      {
+        "key": "p1",
+        "product": "[8mhidden[0m 1",
+        "maker": "[8mhidden[0m 1",
+        "label": "pick",
+        "cells": [
+          { "feature": "[8mhidden[0m 1", "level": 5, "word": "great", "tag": "2+", "text": "5 great [2+]", "bar": 20, "strength": "solid", "glyphs": "████████████│████████", "behind": "[8mhidden[0m 1, [8mhidden[0m 1: 5 great [2+]. [8mhidden[0m 1" },
+          { "feature": "[8mhidden[0m 2", "level": null, "word": "not found", "tag": "", "text": "? not found", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "[8mhidden[0m 1, [8mhidden[0m 2: ? not found." }
+        ],
+        "limits": "[8mhidden[0m 1",
+        "price": "[8mhidden[0m 1"
+      },
+      {
+        "key": "p2",
+        "product": "[8mhidden[0m 2",
+        "maker": "[8mhidden[0m 2",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "[8mhidden[0m 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "[8mhidden[0m 2, [8mhidden[0m 1: 3 meets [1]. [8mhidden[0m 2" },
+          { "feature": "[8mhidden[0m 2", "level": 4, "word": "good", "tag": "1", "text": "4 good [1]", "bar": 16, "strength": "solid", "glyphs": "████████████│████░░░░", "behind": "[8mhidden[0m 2, [8mhidden[0m 2: 4 good [1]. [8mhidden[0m 2" }
+        ],
+        "limits": "[8mhidden[0m 2",
+        "price": "[8mhidden[0m 2"
+      },
+      {
+        "key": "p3",
+        "product": "[8mhidden[0m 3",
+        "maker": "[8mhidden[0m 3",
+        "label": "runner-up",
+        "cells": [
+          { "feature": "[8mhidden[0m 1", "level": 2, "word": "weak", "tag": "paid", "text": "2 weak [paid]", "bar": 8, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒░░░░│░░░░░░░░", "behind": "[8mhidden[0m 3, [8mhidden[0m 1: 2 weak [paid]. [8mhidden[0m 3" },
+          { "feature": "[8mhidden[0m 2", "level": 0, "word": "none", "tag": "1", "text": "0 none [1]", "bar": 0, "strength": "solid", "glyphs": "░░░░░░░░░░░░│░░░░░░░░", "behind": "[8mhidden[0m 3, [8mhidden[0m 2: 0 none [1]. [8mhidden[0m 3" }
+        ],
+        "limits": "[8mhidden[0m 3",
+        "price": "[8mhidden[0m 3"
+      },
+      {
+        "key": "p4",
+        "product": "[8mhidden[0m 4",
+        "maker": "[8mhidden[0m 4",
+        "label": "",
+        "cells": [
+          { "feature": "[8mhidden[0m 1", "level": null, "word": "sources differ", "tag": "", "text": "? sources differ", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "[8mhidden[0m 4, [8mhidden[0m 1: ? sources differ." },
+          { "feature": "[8mhidden[0m 2", "level": 3, "word": "meets", "tag": "maker", "text": "3 meets [maker]", "bar": 12, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│░░░░░░░░", "behind": "[8mhidden[0m 4, [8mhidden[0m 2: 3 meets [maker]. [8mhidden[0m 4" }
+        ],
+        "limits": "[8mhidden[0m 4",
+        "price": "[8mhidden[0m 4"
+      },
+      {
+        "key": "p5",
+        "product": "[8mhidden[0m 5",
+        "maker": "[8mhidden[0m 5",
+        "label": "",
+        "cells": [
+          { "feature": "[8mhidden[0m 1", "level": 4, "word": "good", "tag": "search", "text": "4 good [search]", "bar": 16, "strength": "weak", "glyphs": "▒▒▒▒▒▒▒▒▒▒▒▒│▒▒▒▒░░░░", "behind": "[8mhidden[0m 5, [8mhidden[0m 1: 4 good [search]. [8mhidden[0m 5" },
+          { "feature": "[8mhidden[0m 2", "level": 1, "word": "poor", "tag": "1", "text": "1 poor [1]", "bar": 4, "strength": "solid", "glyphs": "████░░░░░░░░│░░░░░░░░", "behind": "[8mhidden[0m 5, [8mhidden[0m 2: 1 poor [1]. [8mhidden[0m 5" }
+        ],
+        "limits": "[8mhidden[0m 5",
+        "price": "[8mhidden[0m 5"
+      },
+      {
+        "key": "p6",
+        "product": "[8mhidden[0m 6",
+        "maker": "[8mhidden[0m 6",
+        "label": "",
+        "cells": [
+          { "feature": "[8mhidden[0m 1", "level": 3, "word": "meets", "tag": "1", "text": "3 meets [1]", "bar": 12, "strength": "solid", "glyphs": "████████████│░░░░░░░░", "behind": "[8mhidden[0m 6, [8mhidden[0m 1: 3 meets [1]. [8mhidden[0m 6" },
+          { "feature": "[8mhidden[0m 2", "level": null, "word": "page blocked", "tag": "", "text": "? page blocked", "bar": null, "strength": "none", "glyphs": "············│········", "behind": "[8mhidden[0m 6, [8mhidden[0m 2: ? page blocked." }
+        ],
+        "limits": "[8mhidden[0m 6",
+        "price": "[8mhidden[0m 6"
+      }
+    ],
+    "against": [{ "rival": "p2", "lines": ["[8mhidden[0m 1", "[8mhidden[0m 2"] }]
+  },
+  "removed": [{ "product": "[8mhidden[0m 7", "text": "[8mhidden[0m 1", "confirmed": null }],
+  "note": "[8mhidden[0m 1"
+}

@@ -7,7 +7,7 @@ Recipient profiles build up over time (`occasion_history` avoids repeat gifts) s
 
 ```json
 {
-  "schema_version": "0.1.0",
+  "schema_version": "0.1.1",
   "kind": "recipient",
   "name": "Mom",
   "relationship": "mother",
@@ -23,7 +23,7 @@ Recipient profiles build up over time (`occasion_history` avoids repeat gifts) s
     "markup_tolerance": "moderate"
   },
   "hard_filters": [
-    { "dimension": "allergy", "rule": "no wool (sensitive skin)", "applies_to_gifts": true }
+    { "dimension": "allergy", "rule": "no wool", "applies_to_gifts": true }
   ],
   "preferences": [
     { "dimension": "color", "preference": "warm neutrals", "weight": "medium" }
@@ -36,6 +36,7 @@ Recipient profiles build up over time (`occasion_history` avoids repeat gifts) s
 ```
 
 ### Notes
+- Write a limit without its reason ("no wool"), because the text of a limit is stored with each run.
 - The recipient's `hard_filters` (e.g. an allergy) DO apply to their gifts — that's the point of
   `applies_to_gifts: true`.
 - `value_framework` here is the *recipient's* taste as you understand it, not yours.

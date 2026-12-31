@@ -1,5 +1,5 @@
 {
-  "description": "Decision-engine outcomes (Phase 3). 'genuine-tie': two candidates equal on fundamentals AND recurrence — surface the judgment call (tie=true, no sole pick), never fabricate a winner. 'recall-demotes-pick': the top candidate by R1 carries a recall and cannot be the pick; the clean runner-up wins. 'all-recalled': every shortlisted candidate is recalled — no eligible pick remains, so the outcome is INSUFFICIENT_EVIDENCE, never a RECOMMEND with a null pick. 'safety-bypass': a safety category whose front-runner rests on brand-proxy/affiliate must return UNSAFE_BRAND_PROXY even when a DIFFERENT, non-picked candidate has independent fundamentals. 'join-miss': a shortlist item with no matching candidate is a data-integrity error that must be surfaced, not silently ranked. Logic fixture — consumed by tools/test-logic.mjs.",
+  "description": "Decision-engine outcomes (Phase 3). 'genuine-tie': two candidates equal on fundamentals AND recurrence — surface the judgment call (tie=true, no sole pick), never fabricate a winner. 'recall-demotes-pick': the top candidate by R1 carries a recall and cannot be the pick; the clean runner-up wins. 'all-recalled': every shortlisted candidate is recalled — no eligible pick remains, so the outcome is INSUFFICIENT_EVIDENCE, never a RECOMMEND with a null pick. 'safety-bypass': a safety category whose front-runner rests on brand-proxy/affiliate must return UNSAFE_BRAND_PROXY even when a DIFFERENT, non-picked candidate has independent fundamentals. 'join-miss': a shortlist item with no matching candidate is a data-integrity error that must be surfaced, not silently ranked. 'light-run-without-shortlist': a light run skips the teardown, so a missing shortlist is no reason for THIN_EVIDENCE. 'safety-independent-test': a safety product with an independent test can be recommended. This record fits the record schema, and tools/test-logic.mjs also tests it with other values of independence_flag. Logic fixture — consumed by tools/test-logic.mjs.",
   "cases": [
     {
       "name": "genuine-tie",
@@ -225,6 +225,47 @@
           { "product": "BoardY", "fundamentals_card": { "summary": "Tactile, hot-swap.", "fundamentals_score": 0.80, "fundamentals": [ { "dimension": "switch", "finding": "Tactile" } ] } },
           { "product": "BoardZ", "fundamentals_card": { "summary": "Tactile, hot-swap.", "fundamentals_score": 0.80, "fundamentals": [ { "dimension": "switch", "finding": "Tactile" } ] } }
         ]
+      }
+    },
+    {
+      "name": "light-run-without-shortlist",
+      "expect": { "family": "RECOMMEND", "reason_code": "NONE", "tie": false },
+      "rec": {
+        "beneficiary": { "type": "self" },
+        "framed_requirements": { "need": "a plain kitchen timer" },
+        "triage": { "stakes": "low", "commoditization": "commodity", "reversibility": "easy", "depth": "light", "safety_relevant": false },
+        "candidates": [
+          {
+            "product": "TimerA", "maker": "MakerA", "durable_ids": { "model_no": "T-1" },
+            "evidence": [ { "claim": "Loud and easy to read", "source_cluster_id": "m1", "provenance": { "url": "https://example.com/t", "owner": "ReviewT", "access_tier": "fetch", "source_class": "professional_review" }, "independence_flag": true, "affiliate_or_sponsored_flag": false, "claim_confidence": 0.7 } ],
+            "recurrence_over_clusters": 1
+          }
+        ]
+      }
+    },
+    {
+      "name": "safety-independent-test",
+      "expect": { "family": "RECOMMEND", "reason_code": "NONE", "tie": false, "pick": "HeaterA" },
+      "rec": {
+        "beneficiary": { "type": "self" },
+        "framed_requirements": { "need": "a space heater for a small room" },
+        "triage": { "stakes": "high", "depth": "standard", "safety_relevant": true },
+        "candidates": [
+          {
+            "product": "HeaterA", "maker": "MakerH", "durable_ids": { "model_no": "H-1" },
+            "evidence": [ { "claim": "The case stays cool in the test", "source_cluster_id": "h1", "provenance": { "url": "https://example.com/h", "owner": "ReviewH", "access_tier": "fetch", "source_class": "professional_review" }, "independence_flag": true, "affiliate_or_sponsored_flag": false, "claim_confidence": 0.7 } ],
+            "recurrence_over_clusters": 1
+          }
+        ],
+        "shortlist": [
+          { "product": "HeaterA", "fundamentals_card": { "summary": "Cool case, tip switch.", "fundamentals_score": 0.80, "fundamentals": [ { "dimension": "safety", "finding": "Tip switch" } ] } }
+        ],
+        "pick": { "product": "HeaterA", "maker": "MakerH" },
+        "rationale": "An independent test found that the case stays cool.",
+        "value_assessment": { "summary": "It does what the need asks for." },
+        "search_universe": { "queries_run": ["space heater test"], "sources_hit": ["https://example.com/h"], "fetches_used": 1 },
+        "outcome": "RECOMMEND",
+        "confidence_overall": 0.7
       }
     }
   ]

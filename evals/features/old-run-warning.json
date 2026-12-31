@@ -1,0 +1,40 @@
+{
+  "format": 1,
+  "id": "2026-03-05-gate-for-the-stairs",
+  "need": "Gate for the stairs",
+  "state": "warning",
+  "files": {
+    "report": "7b7d731c27953ff65a5278a5f6acda2a7a9099ba9024087b7f991e60f06c2239",
+    "compare": "9738a20836e3e09a9507a301eb58f3c23aeade6a64b7095a5d2f2fea53efa41e"
+  },
+  "check": {
+    "version": "0.2.0",
+    "rules": "",
+    "line": "WARNING: The record names no independent test of \"Acacia Gate\".",
+    "broken": [{ "part": "safety.test", "about": "pick", "text": "The record names no independent test of \"Acacia Gate\"." }]
+  },
+  "outcome": { "code": "RECOMMEND_WITH_CAVEATS", "words": "Not recommended" },
+  "policy": "unproven",
+  "withheld": true,
+  "pick": null,
+  "confidence": 0.58,
+  "heading": "Not recommended: Acacia Gate by Acacia",
+  "labels": [
+    { "key": "p1", "product": "Acacia Gate", "maker": "Acacia", "label": "not recommended" },
+    { "key": "p2", "product": "Balsam Guard", "maker": "Balsam", "label": "runner-up" }
+  ],
+  "facts": [
+    "Recall: Discern does not check this. Look yourself before you buy: the site of the product safety agency of your country.",
+    "Older run: products that it ruled out can show as eligible. Read the caveats.",
+    "Sources: 2 counted as independent (site-a.example, site-b.example), 1 opened. The agent stated 3. Also 1 from the maker. Discern did not check who owns them.",
+    "Newest page about the pick: 2026-02-20.",
+    "Helper returns: none recorded.",
+    "Research depth: standard.",
+    "Limits from your profile: none recorded."
+  ],
+  "sources": { "shown": 2, "opened": 1, "stated": 3, "paid": 0, "maker": 1 },
+  "price": null,
+  "table": null,
+  "removed": [],
+  "note": "This run has no shared feature list."
+}
