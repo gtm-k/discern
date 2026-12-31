@@ -815,7 +815,7 @@ test("a run file that was renamed to small letters and changed", () => {
       for (const name of [`${id}.compare.json`, `${id}.features.compare.json`, `checks/${id}.json`]) rmSync(inRuns(dir, name));
       assert.deepEqual(as(dir, () => rebuildIndex({ storeDir: dir })).problems, []);
       assert.ok(as(dir, () => rowsFit(dir))[0].compare);
-    } else assert.deepEqual([left, problems], [[NO_CHECKS(small), ...[".compare.json", ".features.compare.json", ".md"].map((end) => `No run belongs to this file: runs/${id}${end}`)], []]);
+    } else assert.deepEqual([left, problems], [[NO_CHECKS(small), ...[".compare.json", ".features.compare.json", ".html", ".md"].map((end) => `No run belongs to this file: runs/${id}${end}`)], []]);
   }
 });
 
