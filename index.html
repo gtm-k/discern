@@ -334,6 +334,8 @@ table.cmp thead .col-d{color:var(--signal-ink);font-family:var(--display);font-w
 }
 .tableau .need{font-size:.86rem;color:var(--term-ink)}
 .tableau .counts{font-size:.74rem;color:var(--term-dim);margin-top:.2rem}
+#sample-chart{margin:1.2rem 0 0;font:.8rem/1.45 ui-monospace,"Cascadia Code",Menlo,Consolas,monospace;white-space:pre}
+.tableau:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
 .t-grid{width:100%;min-width:560px;border-collapse:collapse;margin-top:1.4rem}
 .t-grid caption{position:absolute;left:-9999px}
 .t-grid th,.t-grid td{padding:.5rem .55rem;text-align:left;vertical-align:middle}
@@ -466,7 +468,7 @@ tr.removed .t-name{text-decoration:line-through;text-decoration-color:var(--term
 <section class="hero" aria-labelledby="hero-h">
   <div class="hero-inner">
     <div class="hero-copy">
-      <span class="eyebrow" data-reveal>agentic-commerce skill · v0.2.0</span>
+      <span class="eyebrow" data-reveal>agentic-commerce skill · v0.3.0</span>
       <h1 id="hero-h" data-reveal>Find the <em>genuinely best</em> product for a specific person.</h1>
       <p class="hero-sub" data-reveal>Not whatever ranks highest, reviews loudest, or pays the most commission. Discern runs a disciplined buying method and shows every step of its work.</p>
       <div class="hero-outcome" data-reveal>
@@ -481,23 +483,23 @@ tr.removed .t-name{text-decoration:line-through;text-decoration-color:var(--term
     </div>
 
     <!-- signature: instrument readout -->
-    <aside class="readout" data-reveal aria-label="Example recommendation readout">
+    <aside class="readout" data-reveal aria-label="Sample recommendation, invented data">
       <div class="readout-top">
-        <span class="readout-title">Recommendation object</span>
+        <span class="readout-title">Sample data</span>
         <span class="dot-row" aria-hidden="true"><i></i><i></i><i></i></span>
       </div>
       <div class="outcome-line">
         <span class="outcome-tag">RECOMMEND</span>
-        <span class="outcome-conf">overall confidence <b>high · <span class="count" data-count="0.82">0.82</span></b></span>
+        <span class="outcome-conf">overall confidence <b>moderate · <span class="count" data-count="0.70">0.70</span></b></span>
       </div>
-      <div class="ruler" role="img" aria-label="Sony WH-1000XM5 fundamentals 0.86, the pick; Bose QuietComfort Ultra 0.82, runner-up.">
+      <div class="ruler" role="img" aria-label="Sample data. Alder Quiet 5 fundamentals 0.82, the pick; Birch Hush 0.70, runner-up.">
         <div class="ruler-row">
-          <div class="ruler-head"><span class="mk pick-mk">◄ pick</span> <span class="who">Sony WH-1000XM5</span></div>
-          <div class="ruler-bar"><span class="gauge is-pick" data-w="86"><span></span></span><span class="ruler-val">.86</span></div>
+          <div class="ruler-head"><span class="mk pick-mk">◄ pick</span> <span class="who">Alder Quiet 5</span></div>
+          <div class="ruler-bar"><span class="gauge is-pick" data-w="82"><span></span></span><span class="ruler-val">.82</span></div>
         </div>
         <div class="ruler-row">
-          <div class="ruler-head"><span class="mk">▲ r-up</span> <span class="who">Bose QC Ultra</span></div>
-          <div class="ruler-bar"><span class="gauge" data-w="82"><span></span></span><span class="ruler-val">.82</span></div>
+          <div class="ruler-head"><span class="mk">▲ r-up</span> <span class="who">Birch Hush</span></div>
+          <div class="ruler-bar"><span class="gauge" data-w="70"><span></span></span><span class="ruler-val">.70</span></div>
         </div>
         <div class="ruler-scale" aria-hidden="true">
           <span style="left:0%">0</span><span style="left:50%">.5</span><span style="left:100%">1</span>
@@ -530,12 +532,12 @@ tr.removed .t-name{text-decoration:line-through;text-decoration-color:var(--term
       <div class="pillar" data-reveal>
         <span class="vs">independence <em>over</em> volume</span>
         <h3>Echo counts as one signal</h3>
-        <p>Syndicated and affiliate listicles that copy each other collapse to a <strong>single</strong> signal — visibility can't masquerade as quality. Union-find independence clustering, with affiliate down-weighting.</p>
+        <p>Syndicated and affiliate listicles that copy each other collapse to a <strong>single</strong> signal — visibility can't masquerade as quality. A paid page does not count as an independent source. It shows beside the number.</p>
       </div>
       <div class="pillar" data-reveal>
         <span class="vs">substance <em>over</em> marketing</span>
         <h3>A teardown, not a vibe</h3>
-        <p>A dedicated step weighs chips, materials, and genuine value propositions — not spin. Handmade or local <em>is</em> value; "good enough" can beat "best."</p>
+        <p>A dedicated step weighs chips, materials, and genuine value propositions — not spin. Handmade or local work counts as value if your profile says so; "good enough" can beat "best."</p>
       </div>
       <div class="pillar" data-reveal>
         <span class="vs">value <em>≠</em> price <em>≠</em> markup</span>
@@ -581,7 +583,7 @@ tr.removed .t-name{text-decoration:line-through;text-decoration-color:var(--term
             <td>ignored</td>
             <td>filtered, then forgotten</td>
             <td>soft-honored</td>
-            <td class="col-d">structurally disqualified — can't win on merit</td>
+            <td class="col-d">removed, with the reason shown</td>
           </tr>
           <tr>
             <th scope="row">Price</th>
@@ -618,7 +620,7 @@ tr.removed .t-name{text-decoration:line-through;text-decoration-color:var(--term
       <li class="step" data-reveal><span class="n">03</span><h3>Harvest</h3><p>Sweep many sources across roundup, requirement, and community angles.</p></li>
       <li class="step" data-reveal><span class="n">04</span><h3>Cluster</h3><p>Collapse copied and affiliate echo — recurrence, not volume.</p></li>
       <li class="step" data-reveal><span class="n">05</span><h3>Teardown</h3><p>Weigh the fundamentals: chips, materials, real value.</p></li>
-      <li class="step" data-reveal><span class="n">06</span><h3>Filter</h3><p>Apply your preferences; dealbreakers disqualify, structurally.</p></li>
+      <li class="step" data-reveal><span class="n">06</span><h3>Filter</h3><p>Apply your preferences; a product that breaks a hard limit is removed.</p></li>
       <li class="step is-gate" data-reveal><span class="n">07</span><h3>Value gate</h3><p>Decide on value-per-dollar — price enters here, and only here.</p></li>
       <li class="step" data-reveal><span class="n">08</span><h3>Source</h3><p>Find the best offer; scraped prices flagged verify-at-checkout.</p></li>
     </ol>
@@ -642,69 +644,43 @@ tr.removed .t-name{text-decoration:line-through;text-decoration-color:var(--term
     <div class="section-head decide-head" data-reveal>
       <div>
         <span class="eyebrow">See it decide</span>
-        <h2 id="decide-h">The full considered set, on four derived axes.</h2>
+        <h2 id="decide-h">Each feature you care about, side by side.</h2>
       </div>
     </div>
 
-    <p class="axis-note" data-reveal>A scannable tableau over <em>every</em> candidate — nothing considered is hidden. Bars are drawn on the same <span class="mono">0→1</span> scale the engine scored them on. This is the bundled example run, rendered by the Go viewer.</p>
+    <p class="axis-note" data-reveal>Sample data, rendered. The products, sources and prices are invented.</p>
 
-    <div class="tableau" data-reveal>
-      <div class="need">Over-ear noise-cancelling headphones for travel and focus</div>
-      <div class="counts">2 considered · 2 eligible · 0 removed</div>
+    <div class="tableau" tabindex="0" role="region" aria-label="Sample comparison. On a narrow screen it scrolls sideways.">
+      <pre id="sample-chart" role="img" aria-label="Sample data. Alder Quiet 5, Noise cancelling: 5 great [1]. Birch Hush, Noise cancelling: 4 good [1]. Elm Drift, Noise cancelling: 2 weak [1]. Alder Quiet 5, Battery life: 4 good [1]. Birch Hush, Battery life: 3 meets [1]. Elm Drift, Battery life: 5 great [1]. Alder Quiet 5, Comfort: 3 meets [1]. Birch Hush, Comfort: 4 good [1]. Elm Drift, Comfort: ? not looked up.">We know 8 of 9 answers.
 
-      <table class="t-grid" id="tGrid">
-        <caption>Comparison of candidates across fundamentals, consensus, evidence, and clean-record axes</caption>
-        <thead>
-          <tr>
-            <th scope="col">&nbsp;</th>
-            <th scope="col">Product</th>
-            <th scope="col" class="num">Fundamentals</th>
-            <th scope="col" class="num">Consensus</th>
-            <th scope="col" class="num">Evidence</th>
-            <th scope="col" class="num">Clean</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr class="is-pick">
-            <td class="t-mark pick">◄ PICK</td>
-            <td class="t-name">Sony WH-1000XM5 <span class="maker">· Sony</span></td>
-            <td><div class="cell"><span class="v">.86</span><span class="metric" data-w="86"><span></span></span></div></td>
-            <td><div class="cell"><span class="v">2</span><span class="metric" data-w="100"><span></span></span></div></td>
-            <td><div class="cell"><span class="v">.77</span><span class="metric" data-w="77"><span></span></span></div></td>
-            <td><div class="cell"><span class="v">.75</span><span class="metric" data-w="75"><span></span></span></div></td>
-          </tr>
-          <tr class="is-rup">
-            <td class="t-mark rup">▲ runner-up</td>
-            <td class="t-name">Bose QuietComfort Ultra <span class="maker">· Bose</span></td>
-            <td><div class="cell"><span class="v">.82</span><span class="metric" data-w="82"><span></span></span></div></td>
-            <td><div class="cell"><span class="v">1</span><span class="metric" data-w="50"><span></span></span></div></td>
-            <td><div class="cell"><span class="v">.79</span><span class="metric" data-w="79"><span></span></span></div></td>
-            <td><div class="cell"><span class="v">1.00</span><span class="metric" data-w="100"><span></span></span></div></td>
-          </tr>
-          <tr class="removed">
-            <td class="t-mark">✗ REMOVED</td>
-            <td class="t-name">Acme Studio 3 <span class="maker">· Acme</span></td>
-            <td><div class="cell"><span class="v">.88</span><span class="metric" data-w="88"><span></span></span></div></td>
-            <td><div class="cell"><span class="v">3</span><span class="metric" data-w="100"><span></span></span></div></td>
-            <td><div class="cell"><span class="v">.80</span><span class="metric" data-w="80"><span></span></span></div></td>
-            <td><div class="cell"><span class="v">.90</span><span class="metric" data-w="90"><span></span></span></div></td>
-          </tr>
-          <tr class="t-note">
-            <td></td>
-            <td colspan="5"><span class="why"><span class="rule">↳ rule: must support LDAC</span> &nbsp;·&nbsp; SBC/AAC only — no LDAC codec &nbsp;<span class="rule">[dealbreaker]</span></span></td>
-          </tr>
-        </tbody>
-      </table>
+Alder Quiet 5 (pick) against Birch Hush
+  Better:      noise cancelling, battery life
+  Worse:       comfort
 
-      <p class="tableau-foot">A dealbreaker doesn't merely filter — it <b>disqualifies structurally</b>, and the cut stays visible with its scores intact and the rule shown, so nothing considered is invisible. <span style="opacity:.7">(The Acme row is illustrative; the bundled run has no dealbreakers.)</span></p>
+Noise cancelling (must). Enough: blocks steady engine noise
+  Alder Quiet 5 (pick)        ████████████│████████  5 great [1]
+  Birch Hush (runner-up)      ████████████│████░░░░  4 good [1]
+  Elm Drift (runner-up)       ████████░░░░│░░░░░░░░  2 weak [1]
+Battery life. Enough: 20 hours or more between charges
+  Alder Quiet 5 (pick)        ████████████│████░░░░  4 good [1]
+  Birch Hush (runner-up)      ████████████│░░░░░░░░  3 meets [1]
+  Elm Drift (runner-up)       ████████████│████████  5 great [1]
+Comfort. Enough: no pressure after two hours
+  Alder Quiet 5 (pick)        ████████████│░░░░░░░░  3 meets [1]
+  Birch Hush (runner-up)      ████████████│████░░░░  4 good [1]
+  Elm Drift (runner-up)       ············│········  ? not looked up
+
+Hard limits and price seen
+  Alder Quiet 5 (pick)        1 of 1 met  298 USD
+  Birch Hush (runner-up)      1 of 1 met  199 USD
+  Elm Drift (runner-up)       1 of 1 met  149 USD
+
+█ rests on independent pages that were opened  · Discern does not know
+│ from here on it is enough
+[1] one independent source, page opened. ? Discern does not know.</pre>
     </div>
 
-    <div class="legend" data-reveal>
-      <span><b>◄ PICK</b> leads on fundamentals + recurs most</span>
-      <span><b>▲ runner-up</b> close, fewer independent clusters</span>
-      <span><b>✗ removed</b> disqualified, scores kept visible</span>
-    </div>
-    <p class="axis-note" data-reveal style="margin-top:1.4rem">Markers use symbol <em>and</em> word — never color alone. The Node core computes every score once; the Go viewer only plots it. No decision logic is duplicated across the seam.</p>
+    <p class="axis-note" data-reveal style="margin-top:1.4rem">Each bar has its number and its word, so no meaning rests on color alone. A dotted bar means that Discern does not know. The viewer and the page show the same bars. <a href="sample.html">Sample data: open the visual page of this run</a></p>
   </div>
 </section>
 
@@ -714,46 +690,41 @@ tr.removed .t-name{text-decoration:line-through;text-decoration-color:var(--term
     <div class="section-head" data-reveal>
       <span class="eyebrow">Adopt it</span>
       <h2 id="adopt-h">Running in three steps.</h2>
-      <p>Discern is an agent skill, not a CLI binary — and it's AI-agnostic. Open the repo in any agent, and just ask; it reads AGENTS.md and runs the method.</p>
+      <p>Discern is an agent skill, not a CLI binary — and it's AI-agnostic. Open the folder in your agent and ask. Many agents read AGENTS.md, or a file of their own (for example GEMINI.md) that points to it. If yours answers a buying question without the method, tell it: Read AGENTS.md and follow it.</p>
     </div>
 
     <div class="steps3">
       <div class="qs" data-reveal>
         <span class="qn">step 01</span>
-        <h3>Clone &amp; gate</h3>
-        <p>Grab the repo and run the offline gate — it validates the schemas and every golden fixture.</p>
-        <div class="code" data-code><button class="copy" type="button">copy</button><span class="cmt"># Node tools + offline gate</span>
-git clone https://github.com/gtm-k/discern.git
+        <h3>Get it and ask</h3>
+        <p>Open the folder in your AI agent: Claude Code, Cursor, Codex, Gemini. Then ask in plain language.</p>
+        <div class="code" data-code><button class="copy" type="button">copy</button>git clone https://github.com/gtm-k/discern.git
 cd discern
-npm install
-npm test</div>
+<span class="cmt"># in your agent, plain language:</span>
+<span class="tok">Find me the best noise-cancelling</span>
+<span class="tok">headphones under $300.</span></div>
+        <p>Your first run starts without questions and uses neutral settings. For a gift your agent asks one question, about things that the person cannot use. After the result it can ask you a few questions and keep the answers in profiles/self.md on your computer.</p>
       </div>
 
       <div class="qs" data-reveal>
         <span class="qn">step 02</span>
-        <h3>Build the viewer</h3>
-        <p>One Go binary lists, filters, and reads runs — and plots the compare tableau.</p>
-        <div class="code" data-code><button class="copy" type="button">copy</button><span class="cmt"># from repo root</span>
-cd viewer
-go build -o discern-view .
-cd ..
-<span class="cmt"># see it now on the example run</span>
-viewer/discern-view --store store/example</div>
+        <h3>Save your runs</h3>
+        <p>With the packages, Discern saves each run and checks its data format.</p>
+        <div class="code" data-code><button class="copy" type="button">copy</button>npm install</div>
       </div>
 
       <div class="qs" data-reveal>
-        <span class="qn">step 03</span>
-        <h3>Just ask</h3>
-        <p>Open the repo in any AI agent — Claude Code, Cursor, Codex, Gemini. It reads AGENTS.md and knows what to do.</p>
-        <div class="code" data-code><button class="copy" type="button">copy</button><span class="cmt"># in your agent, plain language:</span>
-<span class="tok">Find me the best noise-cancelling</span>
-<span class="tok">headphones under $300.</span>
-<span class="cmt"># first run: Discern sets up your</span>
-<span class="cmt"># profile by chatting, then runs.</span></div>
+        <span class="qn">step 03, optional</span>
+        <h3>Build the viewer</h3>
+        <p>One Go program lists, filters and reads your runs in the terminal.</p>
+        <div class="code" data-code><button class="copy" type="button">copy</button>cd viewer
+go build -o discern-view .
+cd ..
+viewer/discern-view --store store/example</div>
       </div>
     </div>
 
-    <p class="adopt-note" data-reveal>Real profiles and live run history are git-ignored — only <code>*.example.md</code> and <code>store/example/</code> ship. Two toolchains, two gates, both green before any change: <code>npm test</code> and <code>go vet ./... &amp;&amp; go test ./... &amp;&amp; go build ./...</code>.</p>
+    <p class="adopt-note" data-reveal>The files of a run are saved on your computer. Your request goes to the AI service that runs your agent, and search words go to the sites that it searches. Git ignores your profile and your runs. Two toolchains, two gates, both green before any change: <code>npm test</code> and <code>go vet ./... &amp;&amp; go test ./... &amp;&amp; go build ./...</code>.</p>
 
     <div class="adopt-cta" data-reveal>
       <a class="btn btn-primary" href="https://github.com/gtm-k/discern" rel="noopener">Open the repo <span class="arr">→</span></a>
@@ -767,7 +738,7 @@ viewer/discern-view --store store/example</div>
 <footer class="foot">
   <div class="foot-inner">
     <div class="road">
-      <span class="tag">✅ v0.2.0 — research &amp; recommend.</span> The full eight-step method, the Recommendation Object contract, independence clustering, the teardown decision engine, value + gift switch, and a durable store with a Go TUI viewer.<br><br>
+      <span class="tag">✅ v0.3.0 — research &amp; recommend.</span> A comparison for each feature you care about, a check that tests each result before you see it, the full eight-step method, the Recommendation Object contract, independence clustering, the teardown decision engine, value + gift switch, and a durable store with a Go TUI viewer.<br><br>
       <b>🔜 Next:</b> checkout-prep, then agentic purchase — both consuming the same Recommendation Object. Semver stays pre-1.0 until purchasing ships.
     </div>
     <nav class="foot-links" aria-label="Resources">
